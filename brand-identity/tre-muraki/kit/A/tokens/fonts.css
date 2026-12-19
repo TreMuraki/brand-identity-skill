@@ -1,0 +1,9 @@
+:root {
+  --font-display: "Newsreader", sans-serif;
+  --font-display-weight: 400;
+  --font-display-tracking: 0.000em;
+  --font-display-variation: "opsz" 36;
+  --font-text: "Schibsted Grotesk", sans-serif;
+  --font-text-weight: 400;
+  --font-text-tracking: 0.000em;
+}

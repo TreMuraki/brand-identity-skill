@@ -50,7 +50,7 @@
         "type",
         "palette"
       ],
-      "inputs_sha256": "14bcb4c090a9928d7f21c1f983e0e641a5f6db464b43044e2cfd7787e1881bae"
+      "inputs_sha256": "c61522f3e0cbedc54a738f29a910aa34b18106fc78a3e44726ff1c590cd46963"
     }
   ],
   "audit": {
@@ -58,205 +58,26 @@
     "passed": true,
     "counts": {
       "gate": 0,
-      "warn": 11,
-      "info": 7
+      "warn": 1,
+      "info": 9
     },
     "findings": [
       {
-        "id": "palette.distinct.light.primary-accent",
+        "id": "palette.isoluminant.dark.primary-dark.accent",
         "component": "palette",
         "severity": "warn",
-        "measured": 9.64,
-        "threshold": 10.0,
-        "message": "light: primary #1e4a74 and accent #39668d are only CIEDE2000 9.6 apart; users may read one as the other",
+        "measured": 2.1,
+        "threshold": 12.0,
+        "message": "#6a9fd6 and #f18071 are both saturated (C* 33/50) with almost equal lightness (Delta L* 2.1); edges between them vibrate and text on either is unreadable",
         "suggested_fix": {
-          "change": "modes.light.primary",
-          "from": "#1e4a74",
-          "to": "#1b4771",
-          "how": "darken by OKLCH L -0.01, same hue"
-        },
-        "roles": [
-          "light.primary",
-          "light.accent"
-        ]
-      },
-      {
-        "id": "palette.distinct.light.info-accent",
-        "component": "palette",
-        "severity": "warn",
-        "measured": 9.21,
-        "threshold": 10.0,
-        "message": "light: info #087290 and accent #39668d are only CIEDE2000 9.2 apart; users may read one as the other",
-        "suggested_fix": {
-          "change": "modes.light.info",
-          "from": "#087290",
-          "to": "#167896",
-          "how": "lighten by OKLCH L +0.02, same hue"
-        },
-        "roles": [
-          "light.info",
-          "light.accent"
-        ]
-      },
-      {
-        "id": "palette.distinct.dark.primary-accent",
-        "component": "palette",
-        "severity": "warn",
-        "measured": 2.28,
-        "threshold": 10.0,
-        "message": "dark: primary #6a9fd6 and accent #6299cc are only CIEDE2000 2.3 apart; users may read one as the other",
-        "suggested_fix": {
-          "change": "modes.dark.primary",
-          "from": "#6a9fd6",
-          "to": "#85bcf4",
-          "how": "lighten by OKLCH L +0.09, same hue"
+          "change": "dark.accent",
+          "from": "#f18071",
+          "to": "#ffa697",
+          "how": "lighten by OKLCH L +0.10, same hue"
         },
         "roles": [
           "dark.primary",
           "dark.accent"
-        ]
-      },
-      {
-        "id": "palette.cvd.light.protan.primary-accent",
-        "component": "palette",
-        "severity": "warn",
-        "measured": 9.66,
-        "threshold": 10.0,
-        "message": "light: primary and accent collapse to CIEDE2000 9.7 for protanopia (#374c76 vs #55678f)",
-        "suggested_fix": {
-          "change": "modes.light.accent",
-          "from": "#39668d",
-          "to": "#3a678f",
-          "how": "never carry meaning by colour alone (icon/label); or lighten by OKLCH L +0.01, same hue"
-        },
-        "roles": [
-          "light.primary",
-          "light.accent"
-        ]
-      },
-      {
-        "id": "palette.cvd.light.deutan.primary-accent",
-        "component": "palette",
-        "severity": "warn",
-        "measured": 9.35,
-        "threshold": 10.0,
-        "message": "light: primary and accent collapse to CIEDE2000 9.3 for deutanopia (#2b4473 vs #4a5f8c)",
-        "suggested_fix": {
-          "change": "modes.light.accent",
-          "from": "#39668d",
-          "to": "#3c6990",
-          "how": "never carry meaning by colour alone (icon/label); or lighten by OKLCH L +0.01, same hue"
-        },
-        "roles": [
-          "light.primary",
-          "light.accent"
-        ]
-      },
-      {
-        "id": "palette.cvd.light.tritan.primary-accent",
-        "component": "palette",
-        "severity": "warn",
-        "measured": 9.41,
-        "threshold": 10.0,
-        "message": "light: primary and accent collapse to CIEDE2000 9.4 for tritanopia (#0a4f5f vs #306a7c)",
-        "suggested_fix": {
-          "change": "modes.light.accent",
-          "from": "#39668d",
-          "to": "#3c6990",
-          "how": "never carry meaning by colour alone (icon/label); or lighten by OKLCH L +0.01, same hue"
-        },
-        "roles": [
-          "light.primary",
-          "light.accent"
-        ]
-      },
-      {
-        "id": "palette.cvd.dark.protan.primary-accent",
-        "component": "palette",
-        "severity": "warn",
-        "measured": 2.27,
-        "threshold": 10.0,
-        "message": "dark: primary and accent collapse to CIEDE2000 2.3 for protanopia (#89a1d8 vs #849ace)",
-        "suggested_fix": {
-          "change": "modes.dark.accent",
-          "from": "#6299cc",
-          "to": "#4a81b2",
-          "how": "never carry meaning by colour alone (icon/label); or darken by OKLCH L -0.08, same hue"
-        },
-        "roles": [
-          "dark.primary",
-          "dark.accent"
-        ]
-      },
-      {
-        "id": "palette.cvd.dark.deutan.primary-accent",
-        "component": "palette",
-        "severity": "warn",
-        "measured": 2.13,
-        "threshold": 10.0,
-        "message": "dark: primary and accent collapse to CIEDE2000 2.1 for deutanopia (#7b96d5 vs #7690cb)",
-        "suggested_fix": {
-          "change": "modes.dark.accent",
-          "from": "#6299cc",
-          "to": "#4c82b4",
-          "how": "never carry meaning by colour alone (icon/label); or darken by OKLCH L -0.07, same hue"
-        },
-        "roles": [
-          "dark.primary",
-          "dark.accent"
-        ]
-      },
-      {
-        "id": "palette.cvd.dark.tritan.primary-accent",
-        "component": "palette",
-        "severity": "warn",
-        "measured": 2.24,
-        "threshold": 10.0,
-        "message": "dark: primary and accent collapse to CIEDE2000 2.2 for tritanopia (#60a5bc vs #589eb5)",
-        "suggested_fix": {
-          "change": "modes.dark.accent",
-          "from": "#6299cc",
-          "to": "#4c82b4",
-          "how": "never carry meaning by colour alone (icon/label); or darken by OKLCH L -0.07, same hue"
-        },
-        "roles": [
-          "dark.primary",
-          "dark.accent"
-        ]
-      },
-      {
-        "id": "palette.structure.lightness-range",
-        "component": "palette",
-        "severity": "warn",
-        "measured": 19.5,
-        "threshold": 25,
-        "message": "brand and action colours span only Delta L* 19.5; without a clear light/dark step between them the palette reads flat (lightness contrast is the strongest harmony predictor, O'Donovan 2011)",
-        "suggested_fix": {
-          "change": "brand/accent",
-          "how": "move the accent (not a locked brand colour) at least 25 L* away from the primary"
-        },
-        "roles": [
-          "brand",
-          "light.primary",
-          "light.accent"
-        ]
-      },
-      {
-        "id": "palette.structure.mid-lightness.brand-2",
-        "component": "palette",
-        "severity": "warn",
-        "measured": [
-          4.48,
-          4.68
-        ],
-        "threshold": 5.0,
-        "message": "#4a7ba7 is a mid-lightness trap: white 4.48:1, black 4.68:1; body text on it needs a darker or lighter derivative",
-        "suggested_fix": {
-          "change": "brand-2",
-          "how": "keep the brand colour for large areas/logo; put text on a derivative step of its scale"
-        },
-        "roles": [
-          "brand-2"
         ]
       },
       {
@@ -307,13 +128,46 @@
         "suggested_fix": {
           "change": "modes.dark.border",
           "from": "#51565b",
-          "to": "#6f7379",
+          "to": "#6f7479",
           "how": "use neutral-500 (same scale)",
-          "ratio_after": 3.74
+          "ratio_after": 3.78
         },
         "roles": [
           "dark.border",
           "dark.background"
+        ]
+      },
+      {
+        "id": "palette.structure.lightness-range",
+        "component": "palette",
+        "severity": "info",
+        "measured": [
+          30.5,
+          76.1
+        ],
+        "threshold": [
+          30,
+          85
+        ],
+        "message": "no brand/action colour is very light (L* >= 85) and none is very dark (L* <= 30); the neutrals carry the extremes, which is fine for most identities",
+        "suggested_fix": null,
+        "roles": [
+          "brand",
+          "light.primary",
+          "light.accent"
+        ]
+      },
+      {
+        "id": "palette.harmony.primary-accent",
+        "component": "palette",
+        "severity": "info",
+        "measured": -0.61,
+        "threshold": -0.3,
+        "message": "Ou-Luo two-colour model scores #1e4a74 + #c8362a at -0.61 (negative = less harmonious on a grey CRT test, no context): model signal only; the pairing table in references/pairing.md takes precedence",
+        "suggested_fix": null,
+        "roles": [
+          "light.primary",
+          "light.accent"
         ]
       },
       {
@@ -426,12 +280,36 @@
     ],
     "lockup": {
       "symbol_scale": 1.15
-    }
+    },
+    "misuse": [
+      {
+        "do": "stretch"
+      },
+      {
+        "do": "rotate"
+      },
+      {
+        "do": "recolour"
+      },
+      {
+        "do": "rearrange"
+      },
+      {
+        "svg": "logo/misuse-1.svg",
+        "label": "Never fill the cut character with a colour; it is the ground showing through."
+      },
+      {
+        "svg": "logo/misuse-2.svg",
+        "label": "Never frame the seal; the chamfer is its edge, not a border."
+      }
+    ]
   },
   "palette_build": {
-    "strategy": "mono",
+    "strategy": "complement",
+    "accent": "#c8362a",
     "light_bg": "#f5f4eb",
     "dark_bg": "#14181d",
+    "neutral_tint": "primary",
     "neutral_chroma": 0.012
   },
   "card": {

@@ -1,0 +1,185 @@
+{
+ "units": "wordmark: cap height 100, cap top y=0, baseline y=100, x from the pen origin; index = data-glyph",
+ "text": "Tre Muraki",
+ "glyphs": [
+  {
+   "index": 1,
+   "char": "T",
+   "x0": 2.85,
+   "x1": 97.45,
+   "pen_x": 0.0,
+   "advance": 92.63,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     41.82,
+     58.32
+    ]
+   ]
+  },
+  {
+   "index": 2,
+   "char": "r",
+   "x0": 94.89,
+   "x1": 149.27,
+   "pen_x": 91.46,
+   "advance": 56.57,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     105.18,
+     119.93
+    ]
+   ]
+  },
+  {
+   "index": 3,
+   "char": "e",
+   "x0": 151.97,
+   "x1": 210.95,
+   "pen_x": 146.86,
+   "advance": 68.1,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     151.99,
+     166.69
+    ]
+   ]
+  },
+  {
+   "index": 4,
+   "char": " ",
+   "x0": null,
+   "x1": null,
+   "pen_x": 213.8,
+   "advance": 32.19,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": []
+  },
+  {
+   "index": 5,
+   "char": "M",
+   "x0": 247.74,
+   "x1": 387.74,
+   "pen_x": 244.82,
+   "advance": 143.8,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     261.52,
+     268.15
+    ],
+    [
+     294.55,
+     312.33
+    ],
+    [
+     323.71,
+     330.62
+    ],
+    [
+     357.17,
+     373.73
+    ]
+   ]
+  },
+  {
+   "index": 6,
+   "char": "u",
+   "x0": 388.54,
+   "x1": 465.47,
+   "pen_x": 387.45,
+   "advance": 80.07,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     399.12,
+     413.94
+    ],
+    [
+     440.66,
+     455.47
+    ]
+   ]
+  },
+  {
+   "index": 7,
+   "char": "r",
+   "x0": 469.78,
+   "x1": 524.16,
+   "pen_x": 466.35,
+   "advance": 56.93,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     480.07,
+     494.82
+    ]
+   ]
+  },
+  {
+   "index": 8,
+   "char": "a",
+   "x0": 527.59,
+   "x1": 591.9,
+   "pen_x": 522.12,
+   "advance": 68.98,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     541.31,
+     554.99
+    ],
+    [
+     563.87,
+     578.69
+    ]
+   ]
+  },
+  {
+   "index": 9,
+   "char": "k",
+   "x0": 590.8,
+   "x1": 671.68,
+   "pen_x": 589.93,
+   "advance": 80.44,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     602.19,
+     617.01
+    ],
+    [
+     622.37,
+     640.45
+    ]
+   ]
+  },
+  {
+   "index": 10,
+   "char": "i",
+   "x0": 672.77,
+   "x1": 708.03,
+   "pen_x": 669.2,
+   "advance": 41.09,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     682.99,
+     697.81
+    ]
+   ]
+  }
+ ]
+}

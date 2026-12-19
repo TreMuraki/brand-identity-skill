@@ -22,13 +22,13 @@
     "textMuted": "#51565b",
     "primary": "#1e4a74",
     "onPrimary": "#ffffff",
-    "accent": "#39668d",
+    "accent": "#c8362a",
     "onAccent": "#ffffff",
     "link": "#376b9f",
     "focus": "#1e4a74",
-    "success": "#08795e",
+    "success": "#097962",
     "warning": "#8f5a06",
-    "danger": "#b4312b",
+    "danger": "#b1304e",
     "info": "#087290"
   },
   "oldFonts": {
@@ -197,5 +197,5 @@
     "full": "a-seal-rule/full.png",
     "header": "a-seal-rule/header.png"
   },
-  "appliedAt": "2026-12-19T12:07:03.742Z"
+  "appliedAt": "2026-12-19T12:27:24.647Z"
 }

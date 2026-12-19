@@ -1,0 +1,210 @@
+{
+  "schema": "brand-identity/site-apply@1",
+  "createdAt": "2026-12-19T12:46:59+00:00",
+  "source": "site",
+  "url": "https://tremuraki.webflow.io",
+  "current": {
+    "desktop": "site/current/desktop.png",
+    "mobile": "site/current/mobile.png",
+    "full": "site/current/full.png",
+    "header": "site/current/header.png"
+  },
+  "sets": {
+    "A": {
+      "name": "Ink on Laid Paper",
+      "dir": "site/a-ink-on-laid-paper",
+      "shots": {
+        "desktop": "site/a-ink-on-laid-paper/desktop.png",
+        "mobile": "site/a-ink-on-laid-paper/mobile.png",
+        "full": "site/a-ink-on-laid-paper/full.png",
+        "header": "site/a-ink-on-laid-paper/header.png"
+      },
+      "layoutStress": {
+        "desktop": 0,
+        "mobile": 0
+      },
+      "fontsLoaded": true,
+      "logo": {
+        "desktop": "full-color.svg",
+        "mobile": null
+      },
+      "notes": [],
+      "findings": [
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "desktop: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-logo-kept-mobile",
+          "component": "site",
+          "severity": "info",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: site logo not replaced (no logo found on this page)",
+          "suggested_fix": null
+        }
+      ]
+    },
+    "B": {
+      "name": "Paper and Stamp",
+      "dir": "site/b-paper-and-stamp",
+      "shots": {
+        "desktop": "site/b-paper-and-stamp/desktop.png",
+        "mobile": "site/b-paper-and-stamp/mobile.png",
+        "full": "site/b-paper-and-stamp/full.png",
+        "header": "site/b-paper-and-stamp/header.png"
+      },
+      "layoutStress": {
+        "desktop": 0,
+        "mobile": 0
+      },
+      "fontsLoaded": true,
+      "logo": {
+        "desktop": "full-color.svg",
+        "mobile": null
+      },
+      "notes": [],
+      "findings": [
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "desktop: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-logo-kept-mobile",
+          "component": "site",
+          "severity": "info",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: site logo not replaced (no logo found on this page)",
+          "suggested_fix": null
+        }
+      ]
+    },
+    "C": {
+      "name": "Night Ledger",
+      "dir": "site/c-night-ledger",
+      "shots": {
+        "desktop": "site/c-night-ledger/desktop.png",
+        "mobile": "site/c-night-ledger/mobile.png",
+        "full": "site/c-night-ledger/full.png",
+        "header": "site/c-night-ledger/header.png"
+      },
+      "layoutStress": {
+        "desktop": 0,
+        "mobile": 0
+      },
+      "fontsLoaded": true,
+      "logo": {
+        "desktop": "full-color.svg",
+        "mobile": null
+      },
+      "notes": [],
+      "findings": [
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "desktop: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-logo-kept-mobile",
+          "component": "site",
+          "severity": "info",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: site logo not replaced (no logo found on this page)",
+          "suggested_fix": null
+        }
+      ]
+    },
+    "D": {
+      "name": "Celadon and Seal",
+      "dir": "site/d-celadon-and-seal",
+      "shots": {
+        "desktop": "site/d-celadon-and-seal/desktop.png",
+        "mobile": "site/d-celadon-and-seal/mobile.png",
+        "full": "site/d-celadon-and-seal/full.png",
+        "header": "site/d-celadon-and-seal/header.png"
+      },
+      "layoutStress": {
+        "desktop": 0,
+        "mobile": 0
+      },
+      "fontsLoaded": true,
+      "logo": {
+        "desktop": "full-color.svg",
+        "mobile": null
+      },
+      "notes": [],
+      "findings": [
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "desktop: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-logo-kept-mobile",
+          "component": "site",
+          "severity": "info",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: site logo not replaced (no logo found on this page)",
+          "suggested_fix": null
+        }
+      ]
+    }
+  }
+}

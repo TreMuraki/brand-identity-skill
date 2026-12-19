@@ -1,0 +1,291 @@
+{
+  "schema": "brand-identity/identity@1",
+  "brand": {
+    "name": "Tre Muraki",
+    "tagline": "Websites with a person in them.",
+    "languages": [
+      "en"
+    ],
+    "doc_lang": "en",
+    "sector": "Brand and web design studio for wellness practices, extending later to independent financial advice",
+    "numbers": true,
+    "copy": {
+      "sentence": {
+        "en": "I build brands and websites that sound like the people behind them, because trust starts when someone feels they've met you."
+      },
+      "nav": [
+        "Work",
+        "Studio",
+        "Services",
+        "Journal"
+      ],
+      "cta": "Start a project"
+    }
+  },
+  "components": {
+    "logo": {
+      "mode": "new",
+      "status": "proposed",
+      "source": null,
+      "sha256": null
+    },
+    "type": {
+      "mode": "new",
+      "status": "proposed",
+      "source": null,
+      "sha256": null
+    },
+    "palette": {
+      "mode": "new",
+      "status": "proposed",
+      "source": null,
+      "sha256": null
+    }
+  },
+  "derived": [
+    {
+      "file": "card.png",
+      "requires": [
+        "logo",
+        "type",
+        "palette"
+      ],
+      "inputs_sha256": "0abec2bb819192d6bd4bbaf932c633ad5f47137efa1b5a41a2b954fff5f15afd"
+    }
+  ],
+  "audit": {
+    "schema": "brand-identity/audit@1",
+    "passed": true,
+    "counts": {
+      "gate": 0,
+      "warn": 2,
+      "info": 7
+    },
+    "findings": [
+      {
+        "id": "palette.contrast.light.border-on-background",
+        "component": "palette",
+        "severity": "info",
+        "measured": 1.36,
+        "threshold": 3.0,
+        "message": "light: border #d5d3c6 on background #f5f4eb is 1.36:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.light.border",
+          "from": "#d5d3c6",
+          "to": "#8e8d80",
+          "how": "darken by OKLCH L -0.22, same hue",
+          "ratio_after": 3.03
+        },
+        "roles": [
+          "light.border",
+          "light.background"
+        ]
+      },
+      {
+        "id": "palette.contrast.dark.border-on-background",
+        "component": "palette",
+        "severity": "info",
+        "measured": 1.79,
+        "threshold": 3.0,
+        "message": "dark: border #483e3d on background #16130f is 1.79:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.dark.border",
+          "from": "#483e3d",
+          "to": "#79716f",
+          "how": "use neutral-500 (same scale)",
+          "ratio_after": 3.88
+        },
+        "roles": [
+          "dark.border",
+          "dark.background"
+        ]
+      },
+      {
+        "id": "palette.harmony.primary-accent",
+        "component": "palette",
+        "severity": "info",
+        "measured": -0.65,
+        "threshold": -0.3,
+        "message": "Ou-Luo two-colour model scores #1a1714 + #c8362a at -0.65 (negative = less harmonious on a grey CRT test, no context): model signal only; the pairing table in references/pairing.md takes precedence",
+        "suggested_fix": null,
+        "roles": [
+          "light.primary",
+          "light.accent"
+        ]
+      },
+      {
+        "id": "type.display.coverage.en_Latn.extended",
+        "component": "type",
+        "severity": "info",
+        "measured": "101/102",
+        "threshold": "100% auxiliary + punctuation",
+        "message": "Newsreader lacks English auxiliary/punctuation characters: ʻ",
+        "suggested_fix": "fine if the brand never writes them (loanwords, names); else another family"
+      },
+      {
+        "id": "type.display.web-weight",
+        "component": "type",
+        "severity": "info",
+        "measured": 105,
+        "threshold": null,
+        "message": "Newsreader: ~105 KB WOFF2 for the brief's characters (one variable file, all weights; estimate)",
+        "suggested_fix": null
+      },
+      {
+        "id": "type.text.web-weight",
+        "component": "type",
+        "severity": "info",
+        "measured": 39,
+        "threshold": null,
+        "message": "Schibsted Grotesk: ~39 KB WOFF2 for the brief's characters (one variable file, all weights; estimate)",
+        "suggested_fix": null
+      },
+      {
+        "id": "logo.thin-feature",
+        "component": "logo",
+        "severity": "info",
+        "measured": {
+          "stroke_px2": 0.52,
+          "gap_px2": 0.09
+        },
+        "threshold": ">= 1 px = 4.2 units (heuristic, uncalibrated)",
+        "message": "symbol at 24 px (min size): strokes/gaps thinner than 1 px (lost 0.52 px², clogged 0.09 px²); symbol-small.svg covers small sizes",
+        "suggested_fix": "add symbol_small_svg for small sizes, or raise logo.min_size.px (or thicken the thin part / widen the gap)"
+      },
+      {
+        "id": "cohesion.sets-close",
+        "component": "cohesion",
+        "severity": "warn",
+        "measured": [
+          "A–B",
+          "A–C",
+          "A–D",
+          "B–C",
+          "B–D"
+        ],
+        "threshold": "2 axes, 2 steps",
+        "message": "sets too alike on the axes: A–B, A–C, A–D, B–C, B–D differ by 2+ steps on fewer than 2 axes (heuristic)",
+        "suggested_fix": null
+      },
+      {
+        "id": "cohesion.no-default-free-set",
+        "component": "cohesion",
+        "severity": "warn",
+        "measured": null,
+        "threshold": null,
+        "message": "every set uses at least one AI-defaults item; build one set without any",
+        "suggested_fix": null
+      }
+    ],
+    "defaults": {
+      "matched": [
+        "cream-ground",
+        "logo-negative-space"
+      ]
+    }
+  },
+  "palette": "palette.json",
+  "set": {
+    "id": "B",
+    "name": "Paper and Stamp",
+    "recommended": false,
+    "mechanism": "A printed page and the stamp on it: warm black does all the reading and one red does all the pointing, with no third colour to dilute either.",
+    "expression_move": "The single red, on an otherwise black page.",
+    "differs_by": "All three reference sites lead on a chromatic colour and build a palette around it. This identity holds one hue only, which is the strongest way to own a red that the warm-colour shelf is otherwise crowded with."
+  },
+  "axes": {
+    "warm_cool": 0,
+    "classic_contemporary": -2,
+    "quiet_loud": -2,
+    "friend_authority": 1
+  },
+  "type": {
+    "pairing_mode": "contrast",
+    "display": {
+      "family": "Newsreader",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "location": {
+        "wght": 500,
+        "opsz": 36
+      }
+    },
+    "text": {
+      "family": "Schibsted Grotesk",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "location": {
+        "wght": 400
+      }
+    }
+  },
+  "logo": {
+    "type": "symbol+wordmark",
+    "concept": "A seal block with the tree character of the founder's surname cut clean out of it, one corner chamfered where a carver's blade would leave the stone.",
+    "symbol": "logo/symbol.svg",
+    "wordmark": {
+      "text": "Tre Muraki",
+      "case": "as-is",
+      "tracking": -8
+    },
+    "colors": {
+      "block": "primary"
+    },
+    "defect": null,
+    "tags": [
+      "negative-space"
+    ],
+    "lockup": {
+      "symbol_scale": 1.15
+    }
+  },
+  "palette_build": {
+    "strategy": "mono",
+    "accent": "#c8362a",
+    "light_bg": "#f5f4eb",
+    "dark_bg": "#16130f",
+    "neutral_tint": "accent",
+    "neutral_chroma": 0.014
+  },
+  "card": {
+    "ground": "light"
+  },
+  "defaults_used": [
+    {
+      "id": "cream-ground",
+      "why": "the measured ground of the current site, kept under a refresh brief."
+    },
+    {
+      "id": "logo-negative-space",
+      "why": "a hanko is cut, not printed: the removed material is the object being referenced. Carried unchanged from the approved identity."
+    }
+  ],
+  "rationale": [
+    {
+      "claim": "One hue plus a tinted neutral is the smallest palette the colour literature rates well; one and more than three both rate lower.",
+      "evidence": "strong"
+    },
+    {
+      "claim": "Warm black #1a1714 reads 16.17:1 on the cream, the widest lightness structure of the four.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "Seal red at #c8362a measures 15.5 from Casa Momo's accent and 18.8 from Monument's oxblood, both borderline rather than clear.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "Holding one hue makes the red an asset rather than a decoration, but leaves nothing to carry a second tone when the finance work needs one.",
+      "evidence": "judgement"
+    }
+  ]
+}

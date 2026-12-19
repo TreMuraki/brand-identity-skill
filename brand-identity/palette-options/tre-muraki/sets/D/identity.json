@@ -1,0 +1,380 @@
+{
+  "schema": "brand-identity/identity@1",
+  "brand": {
+    "name": "Tre Muraki",
+    "tagline": "Websites with a person in them.",
+    "languages": [
+      "en"
+    ],
+    "doc_lang": "en",
+    "sector": "Brand and web design studio for wellness practices, extending later to independent financial advice",
+    "numbers": true,
+    "copy": {
+      "sentence": {
+        "en": "I build brands and websites that sound like the people behind them, because trust starts when someone feels they've met you."
+      },
+      "nav": [
+        "Work",
+        "Studio",
+        "Services",
+        "Journal"
+      ],
+      "cta": "Start a project"
+    }
+  },
+  "components": {
+    "logo": {
+      "mode": "new",
+      "status": "proposed",
+      "source": null,
+      "sha256": null
+    },
+    "type": {
+      "mode": "new",
+      "status": "proposed",
+      "source": null,
+      "sha256": null
+    },
+    "palette": {
+      "mode": "new",
+      "status": "proposed",
+      "source": null,
+      "sha256": null
+    }
+  },
+  "derived": [
+    {
+      "file": "card.png",
+      "requires": [
+        "logo",
+        "type",
+        "palette"
+      ],
+      "inputs_sha256": "db6455cd3668aae673556cc8771f81c020c3cfb916c2553441ec5a1c44508d0d"
+    }
+  ],
+  "audit": {
+    "schema": "brand-identity/audit@1",
+    "passed": true,
+    "counts": {
+      "gate": 0,
+      "warn": 4,
+      "info": 10
+    },
+    "findings": [
+      {
+        "id": "palette.contrast.light.link-on-text",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 2.91,
+        "threshold": 3.0,
+        "message": "light: link #4f6b5c on text #151e19 is 2.91:1, below 3.0:1 (links distinguishable from body text without underline (WCAG G183); WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.light.link",
+          "from": "#4f6b5c",
+          "to": "#638372",
+          "how": "use primary-600 (same scale)",
+          "ratio_after": 4.08
+        },
+        "roles": [
+          "light.link",
+          "light.text"
+        ]
+      },
+      {
+        "id": "palette.cvd.dark.protan.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 7.74,
+        "threshold": 10.0,
+        "message": "dark: primary and accent collapse to CIEDE2000 7.7 for protanopia (#a09c8d vs #9b926f)",
+        "suggested_fix": {
+          "change": "modes.dark.accent",
+          "from": "#f18071",
+          "to": "#e37465",
+          "how": "never carry meaning by colour alone (icon/label); or darken by OKLCH L -0.04, same hue"
+        },
+        "roles": [
+          "dark.primary",
+          "dark.accent"
+        ]
+      },
+      {
+        "id": "palette.contrast.light.border-on-background",
+        "component": "palette",
+        "severity": "info",
+        "measured": 1.38,
+        "threshold": 3.0,
+        "message": "light: border #cec4b2 on background #ece5d8 is 1.38:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.light.border",
+          "from": "#cec4b2",
+          "to": "#8b8271",
+          "how": "darken by OKLCH L -0.21, same hue",
+          "ratio_after": 3.03
+        },
+        "roles": [
+          "light.border",
+          "light.background"
+        ]
+      },
+      {
+        "id": "palette.contrast.dark.link-on-text",
+        "component": "palette",
+        "severity": "info",
+        "measured": 2.57,
+        "threshold": 3.0,
+        "message": "dark: link #7ea18e on text #f1f4f2 is 2.57:1, below 3.0:1 (underline links in dark mode (WCAG G183: without underline a link needs 3:1 against body text); WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.dark.link",
+          "from": "#7ea18e",
+          "to": "#638372",
+          "how": "use primary-600 (same scale)",
+          "ratio_after": 3.78
+        },
+        "roles": [
+          "dark.link",
+          "dark.text"
+        ]
+      },
+      {
+        "id": "palette.contrast.dark.border-on-background",
+        "component": "palette",
+        "severity": "info",
+        "measured": 2.39,
+        "threshold": 3.0,
+        "message": "dark: border #4f5853 on background #161a17 is 2.39:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.dark.border",
+          "from": "#4f5853",
+          "to": "#6d7571",
+          "how": "use neutral-500 (same scale)",
+          "ratio_after": 3.71
+        },
+        "roles": [
+          "dark.border",
+          "dark.background"
+        ]
+      },
+      {
+        "id": "palette.structure.lightness-range",
+        "component": "palette",
+        "severity": "info",
+        "measured": [
+          42.7,
+          75.7
+        ],
+        "threshold": [
+          30,
+          85
+        ],
+        "message": "no brand/action colour is very light (L* >= 85) and none is very dark (L* <= 30); the neutrals carry the extremes, which is fine for most identities",
+        "suggested_fix": null,
+        "roles": [
+          "brand",
+          "light.primary",
+          "light.accent"
+        ]
+      },
+      {
+        "id": "palette.structure.greyscale.brand-1-brand-3",
+        "component": "palette",
+        "severity": "info",
+        "measured": 3.1,
+        "threshold": 15.0,
+        "message": "#4f6b5c and #c8362a differ by only Delta L* 3.1; side by side in a logo they merge in greyscale/one-colour print",
+        "suggested_fix": null,
+        "roles": [
+          "brand-1",
+          "brand-3"
+        ]
+      },
+      {
+        "id": "palette.harmony.primary-accent",
+        "component": "palette",
+        "severity": "info",
+        "measured": -0.96,
+        "threshold": -0.3,
+        "message": "Ou-Luo two-colour model scores #4f6b5c + #c8362a at -0.96 (negative = less harmonious on a grey CRT test, no context): model signal only; the pairing table in references/pairing.md takes precedence",
+        "suggested_fix": null,
+        "roles": [
+          "light.primary",
+          "light.accent"
+        ]
+      },
+      {
+        "id": "type.display.coverage.en_Latn.extended",
+        "component": "type",
+        "severity": "info",
+        "measured": "101/102",
+        "threshold": "100% auxiliary + punctuation",
+        "message": "Newsreader lacks English auxiliary/punctuation characters: ʻ",
+        "suggested_fix": "fine if the brand never writes them (loanwords, names); else another family"
+      },
+      {
+        "id": "type.display.web-weight",
+        "component": "type",
+        "severity": "info",
+        "measured": 105,
+        "threshold": null,
+        "message": "Newsreader: ~105 KB WOFF2 for the brief's characters (one variable file, all weights; estimate)",
+        "suggested_fix": null
+      },
+      {
+        "id": "type.text.web-weight",
+        "component": "type",
+        "severity": "info",
+        "measured": 39,
+        "threshold": null,
+        "message": "Schibsted Grotesk: ~39 KB WOFF2 for the brief's characters (one variable file, all weights; estimate)",
+        "suggested_fix": null
+      },
+      {
+        "id": "logo.thin-feature",
+        "component": "logo",
+        "severity": "info",
+        "measured": {
+          "stroke_px2": 0.52,
+          "gap_px2": 0.09
+        },
+        "threshold": ">= 1 px = 4.2 units (heuristic, uncalibrated)",
+        "message": "symbol at 24 px (min size): strokes/gaps thinner than 1 px (lost 0.52 px², clogged 0.09 px²); symbol-small.svg covers small sizes",
+        "suggested_fix": "add symbol_small_svg for small sizes, or raise logo.min_size.px (or thicken the thin part / widen the gap)"
+      },
+      {
+        "id": "cohesion.sets-close",
+        "component": "cohesion",
+        "severity": "warn",
+        "measured": [
+          "A–B",
+          "A–C",
+          "A–D",
+          "B–C",
+          "B–D"
+        ],
+        "threshold": "2 axes, 2 steps",
+        "message": "sets too alike on the axes: A–B, A–C, A–D, B–C, B–D differ by 2+ steps on fewer than 2 axes (heuristic)",
+        "suggested_fix": null
+      },
+      {
+        "id": "cohesion.no-default-free-set",
+        "component": "cohesion",
+        "severity": "warn",
+        "measured": null,
+        "threshold": null,
+        "message": "every set uses at least one AI-defaults item; build one set without any",
+        "suggested_fix": null
+      }
+    ],
+    "defaults": {
+      "matched": [
+        "cream-ground",
+        "logo-negative-space"
+      ]
+    }
+  },
+  "palette": "palette.json",
+  "set": {
+    "id": "D",
+    "name": "Celadon and Seal",
+    "recommended": false,
+    "mechanism": "Glazed ceramic and the stamp pressed into it: a low-chroma celadon carries the surfaces, a warmer stone replaces the cream, and the seal red stays the only saturated thing on the page.",
+    "expression_move": "The celadon surfaces.",
+    "differs_by": "The warm red to brown band is occupied by all three reference sites, measured within 13 of each other. This identity moves the signature into green, which none of the three uses, while keeping a warm ground so it does not read clinical."
+  },
+  "axes": {
+    "warm_cool": 1,
+    "classic_contemporary": -2,
+    "quiet_loud": -1,
+    "friend_authority": 0
+  },
+  "type": {
+    "pairing_mode": "contrast",
+    "display": {
+      "family": "Newsreader",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "location": {
+        "wght": 500,
+        "opsz": 36
+      }
+    },
+    "text": {
+      "family": "Schibsted Grotesk",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "location": {
+        "wght": 400
+      }
+    }
+  },
+  "logo": {
+    "type": "symbol+wordmark",
+    "concept": "A seal block with the tree character of the founder's surname cut clean out of it, one corner chamfered where a carver's blade would leave the stone.",
+    "symbol": "logo/symbol.svg",
+    "wordmark": {
+      "text": "Tre Muraki",
+      "case": "as-is",
+      "tracking": -8
+    },
+    "colors": {
+      "block": "primary"
+    },
+    "defect": null,
+    "tags": [
+      "negative-space"
+    ],
+    "lockup": {
+      "symbol_scale": 1.15
+    }
+  },
+  "palette_build": {
+    "strategy": "complement",
+    "accent": "#c8362a",
+    "light_bg": "#ece5d8",
+    "dark_bg": "#161a17",
+    "neutral_tint": "primary",
+    "neutral_chroma": 0.016
+  },
+  "card": {
+    "ground": "light"
+  },
+  "defaults_used": [
+    {
+      "id": "cream-ground",
+      "why": "the stone ground continues the measured #f5f4eb of the current site, warmed and dropped in lightness so the celadon has somewhere to sit."
+    },
+    {
+      "id": "logo-negative-space",
+      "why": "a hanko is cut, not printed: the removed material is the object being referenced. Carried unchanged from the approved identity."
+    }
+  ],
+  "rationale": [
+    {
+      "claim": "Celadon #4f6b5c clears every reference colour by dE2000 28.9 or more and sits in an empty hue sector.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "Celadon and the seal red measure 43.8 apart, so the pairing separates cleanly despite being green and red.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "At chroma 0.041 the celadon reads as a tinted neutral rather than a colour, which is what keeps green and red from reading as a holiday pairing.",
+      "evidence": "judgement"
+    },
+    {
+      "claim": "The warmest and softest of the four, and the furthest from the brief's measured inheritance, since the current site holds no green.",
+      "evidence": "judgement"
+    }
+  ]
+}

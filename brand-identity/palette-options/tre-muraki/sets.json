@@ -1,0 +1,529 @@
+{
+  "schema": "brand-identity/sets@1",
+  "sets": [
+    {
+      "identity": {
+        "set": {
+          "id": "A",
+          "name": "Ink on Laid Paper",
+          "recommended": true,
+          "mechanism": "Ink blue does the structural work and a seal red appears only where a stamp would, so the page reads as a document that has been signed.",
+          "expression_move": "The red stamp against the blue.",
+          "differs_by": "Monument.tv leads on oxblood, Casa Momo on a clay accent, Serein Wealth on clay. This identity is the only one of the four led by a blue, which measures 30.8 or further from every colour the three use."
+        },
+        "axes": {
+          "warm_cool": -1,
+          "classic_contemporary": -2,
+          "quiet_loud": -1,
+          "friend_authority": 1
+        },
+        "type": {
+          "pairing_mode": "contrast",
+          "display": {
+            "family": "Newsreader",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              600
+            ],
+            "location": {
+              "wght": 500,
+              "opsz": 36
+            }
+          },
+          "text": {
+            "family": "Schibsted Grotesk",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              700
+            ],
+            "location": {
+              "wght": 400
+            }
+          }
+        },
+        "logo": {
+          "type": "symbol+wordmark",
+          "concept": "A seal block with the tree character of the founder's surname cut clean out of it, one corner chamfered where a carver's blade would leave the stone.",
+          "symbol": "logo/symbol.svg",
+          "wordmark": {
+            "text": "Tre Muraki",
+            "case": "as-is",
+            "tracking": -8
+          },
+          "colors": {
+            "block": "primary"
+          },
+          "defect": null,
+          "tags": [
+            "negative-space"
+          ],
+          "lockup": {
+            "symbol_scale": 1.15
+          }
+        },
+        "palette_build": {
+          "strategy": "complement",
+          "accent": "#c8362a",
+          "light_bg": "#f5f4eb",
+          "dark_bg": "#14181d",
+          "neutral_tint": "primary",
+          "neutral_chroma": 0.012
+        },
+        "card": {
+          "ground": "light"
+        },
+        "defaults_used": [
+          {
+            "id": "cream-ground",
+            "why": "site extract measured #f5f4eb as the existing ground on tremuraki.webflow.io; a refresh keeps it."
+          },
+          {
+            "id": "navy-primary",
+            "why": "site extract measured #0073ba as the only chromatic colour on the current site; #1e4a74 is that hue darkened, 15.4 from it. No gold accompanies it."
+          },
+          {
+            "id": "logo-negative-space",
+            "why": "a hanko is cut, not printed: the removed material is the object being referenced. Carried unchanged from the approved identity."
+          }
+        ],
+        "rationale": [
+          {
+            "claim": "Ink blue #1e4a74 clears every reference colour by dE2000 30.8 or more.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "The cream ground is the measured background of the current site at 0.97 confidence.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "Primary and accent stay 44.0 apart and separate under all three colour-blindness simulations.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "Blue structure with a red stamp is the most balanced of the four: enough colour for the studio, calm enough for financial material.",
+            "evidence": "judgement"
+          }
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Ink on Laid Paper",
+        "direction": "Ink blue carried from the current site's only chromatic colour, on the cream that site already uses, with a seal red reserved for the stamp.",
+        "brand": [
+          {
+            "id": "brand-1",
+            "hex": "#1e4a74"
+          },
+          {
+            "id": "brand-2",
+            "hex": "#9cc0dd"
+          },
+          {
+            "id": "brand-3",
+            "hex": "#c8362a"
+          }
+        ]
+      },
+      "symbol_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"10,10 90,10 90,76 76,90 10,90\" data-color=\"primary\"/><rect id=\"stem\" x=\"44\" y=\"18\" width=\"12\" height=\"64\" data-op=\"subtract\"/><rect id=\"bar\" x=\"20\" y=\"28\" width=\"60\" height=\"11\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"44,37 44,49 29,75 19,68\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"56,37 56,49 71,75 81,68\" data-op=\"subtract\"/></svg>",
+      "symbol_small_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"8,8 92,8 92,76 76,92 8,92\" data-color=\"primary\"/><rect id=\"stem\" x=\"42\" y=\"16\" width=\"16\" height=\"68\" data-op=\"subtract\"/><rect id=\"bar\" x=\"18\" y=\"26\" width=\"64\" height=\"14\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"42,38 42,52 26,78 14,70\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"58,38 58,52 74,78 86,70\" data-op=\"subtract\"/></svg>",
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    },
+    {
+      "identity": {
+        "set": {
+          "id": "B",
+          "name": "Paper and Stamp",
+          "recommended": false,
+          "mechanism": "A printed page and the stamp on it: warm black does all the reading and one red does all the pointing, with no third colour to dilute either.",
+          "expression_move": "The single red, on an otherwise black page.",
+          "differs_by": "All three reference sites lead on a chromatic colour and build a palette around it. This identity holds one hue only, which is the strongest way to own a red that the warm-colour shelf is otherwise crowded with."
+        },
+        "axes": {
+          "warm_cool": 0,
+          "classic_contemporary": -2,
+          "quiet_loud": -2,
+          "friend_authority": 1
+        },
+        "type": {
+          "pairing_mode": "contrast",
+          "display": {
+            "family": "Newsreader",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              600
+            ],
+            "location": {
+              "wght": 500,
+              "opsz": 36
+            }
+          },
+          "text": {
+            "family": "Schibsted Grotesk",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              700
+            ],
+            "location": {
+              "wght": 400
+            }
+          }
+        },
+        "logo": {
+          "type": "symbol+wordmark",
+          "concept": "A seal block with the tree character of the founder's surname cut clean out of it, one corner chamfered where a carver's blade would leave the stone.",
+          "symbol": "logo/symbol.svg",
+          "wordmark": {
+            "text": "Tre Muraki",
+            "case": "as-is",
+            "tracking": -8
+          },
+          "colors": {
+            "block": "primary"
+          },
+          "defect": null,
+          "tags": [
+            "negative-space"
+          ],
+          "lockup": {
+            "symbol_scale": 1.15
+          }
+        },
+        "palette_build": {
+          "strategy": "mono",
+          "accent": "#c8362a",
+          "light_bg": "#f5f4eb",
+          "dark_bg": "#16130f",
+          "neutral_tint": "accent",
+          "neutral_chroma": 0.014
+        },
+        "card": {
+          "ground": "light"
+        },
+        "defaults_used": [
+          {
+            "id": "cream-ground",
+            "why": "the measured ground of the current site, kept under a refresh brief."
+          },
+          {
+            "id": "logo-negative-space",
+            "why": "a hanko is cut, not printed: the removed material is the object being referenced. Carried unchanged from the approved identity."
+          }
+        ],
+        "rationale": [
+          {
+            "claim": "One hue plus a tinted neutral is the smallest palette the colour literature rates well; one and more than three both rate lower.",
+            "evidence": "strong"
+          },
+          {
+            "claim": "Warm black #1a1714 reads 16.17:1 on the cream, the widest lightness structure of the four.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "Seal red at #c8362a measures 15.5 from Casa Momo's accent and 18.8 from Monument's oxblood, both borderline rather than clear.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "Holding one hue makes the red an asset rather than a decoration, but leaves nothing to carry a second tone when the finance work needs one.",
+            "evidence": "judgement"
+          }
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Paper and Stamp",
+        "direction": "Warm black ink on cream with a single seal red. One hue, carrying every signal the brand needs.",
+        "brand": [
+          {
+            "id": "brand-1",
+            "hex": "#1a1714"
+          },
+          {
+            "id": "brand-2",
+            "hex": "#c8362a"
+          }
+        ]
+      },
+      "symbol_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"10,10 90,10 90,76 76,90 10,90\" data-color=\"primary\"/><rect id=\"stem\" x=\"44\" y=\"18\" width=\"12\" height=\"64\" data-op=\"subtract\"/><rect id=\"bar\" x=\"20\" y=\"28\" width=\"60\" height=\"11\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"44,37 44,49 29,75 19,68\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"56,37 56,49 71,75 81,68\" data-op=\"subtract\"/></svg>",
+      "symbol_small_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"8,8 92,8 92,76 76,92 8,92\" data-color=\"primary\"/><rect id=\"stem\" x=\"42\" y=\"16\" width=\"16\" height=\"68\" data-op=\"subtract\"/><rect id=\"bar\" x=\"18\" y=\"26\" width=\"64\" height=\"14\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"42,38 42,52 26,78 14,70\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"58,38 58,52 74,78 86,70\" data-op=\"subtract\"/></svg>",
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    },
+    {
+      "identity": {
+        "set": {
+          "id": "C",
+          "name": "Night Ledger",
+          "recommended": false,
+          "mechanism": "The document seen by lamplight: a blue-black ground carries a cream figure, and the seal red is the one thing that still burns at that depth.",
+          "expression_move": "The dark ground itself.",
+          "differs_by": "Casa Momo is the only reference working dark, and it does so on a near-black green with a butter figure. This identity takes a blue-black ground instead, which measures 12.2 from that one and reads colder and more formal."
+        },
+        "axes": {
+          "warm_cool": -1,
+          "classic_contemporary": -2,
+          "quiet_loud": 1,
+          "friend_authority": 2
+        },
+        "type": {
+          "pairing_mode": "contrast",
+          "display": {
+            "family": "Newsreader",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              600
+            ],
+            "location": {
+              "wght": 500,
+              "opsz": 36
+            }
+          },
+          "text": {
+            "family": "Schibsted Grotesk",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              700
+            ],
+            "location": {
+              "wght": 400
+            }
+          }
+        },
+        "logo": {
+          "type": "symbol+wordmark",
+          "concept": "A seal block with the tree character of the founder's surname cut clean out of it, one corner chamfered where a carver's blade would leave the stone.",
+          "symbol": "logo/symbol.svg",
+          "wordmark": {
+            "text": "Tre Muraki",
+            "case": "as-is",
+            "tracking": -8
+          },
+          "colors": {
+            "block": "primary"
+          },
+          "defect": null,
+          "tags": [
+            "negative-space"
+          ],
+          "lockup": {
+            "symbol_scale": 1.15
+          }
+        },
+        "palette_build": {
+          "strategy": "complement",
+          "accent": "#c8362a",
+          "light_bg": "#f5f4eb",
+          "dark_bg": "#11161d",
+          "neutral_tint": "primary",
+          "neutral_chroma": 0.016
+        },
+        "card": {
+          "ground": "dark"
+        },
+        "defaults_used": [
+          {
+            "id": "navy-primary",
+            "why": "the hue is the measured #0073ba of the current site, darkened; no gold accompanies it."
+          },
+          {
+            "id": "logo-negative-space",
+            "why": "a hanko is cut, not printed: the removed material is the object being referenced. Carried unchanged from the approved identity."
+          },
+          {
+            "id": "cream-ground",
+            "why": "the light-mode ground continues the measured #f5f4eb of the current site; this option leads on its dark ground, but the light mode keeps the inherited cream."
+          }
+        ],
+        "rationale": [
+          {
+            "claim": "A light warm figure on a dark cool ground is among the directions rated harmonious in the colour literature.",
+            "evidence": "strong"
+          },
+          {
+            "claim": "A dark ground pulls a hue toward its negative readings, so the ground is a strategic choice rather than a theme.",
+            "evidence": "strong"
+          },
+          {
+            "claim": "The blue-black ground measures 12.2 from Casa Momo's near-black green, far enough to read as a different decision.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "The most dramatic of the four and the hardest to carry into printed financial material, where a dark ground costs ink and legibility.",
+            "evidence": "judgement"
+          }
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Night Ledger",
+        "direction": "The same ink blue and seal red, inverted onto a blue-black ground with a cream figure.",
+        "brand": [
+          {
+            "id": "brand-1",
+            "hex": "#1e4a74"
+          },
+          {
+            "id": "brand-2",
+            "hex": "#9cc0dd"
+          },
+          {
+            "id": "brand-3",
+            "hex": "#c8362a"
+          }
+        ]
+      },
+      "symbol_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"10,10 90,10 90,76 76,90 10,90\" data-color=\"primary\"/><rect id=\"stem\" x=\"44\" y=\"18\" width=\"12\" height=\"64\" data-op=\"subtract\"/><rect id=\"bar\" x=\"20\" y=\"28\" width=\"60\" height=\"11\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"44,37 44,49 29,75 19,68\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"56,37 56,49 71,75 81,68\" data-op=\"subtract\"/></svg>",
+      "symbol_small_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"8,8 92,8 92,76 76,92 8,92\" data-color=\"primary\"/><rect id=\"stem\" x=\"42\" y=\"16\" width=\"16\" height=\"68\" data-op=\"subtract\"/><rect id=\"bar\" x=\"18\" y=\"26\" width=\"64\" height=\"14\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"42,38 42,52 26,78 14,70\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"58,38 58,52 74,78 86,70\" data-op=\"subtract\"/></svg>",
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    },
+    {
+      "identity": {
+        "set": {
+          "id": "D",
+          "name": "Celadon and Seal",
+          "recommended": false,
+          "mechanism": "Glazed ceramic and the stamp pressed into it: a low-chroma celadon carries the surfaces, a warmer stone replaces the cream, and the seal red stays the only saturated thing on the page.",
+          "expression_move": "The celadon surfaces.",
+          "differs_by": "The warm red to brown band is occupied by all three reference sites, measured within 13 of each other. This identity moves the signature into green, which none of the three uses, while keeping a warm ground so it does not read clinical."
+        },
+        "axes": {
+          "warm_cool": 1,
+          "classic_contemporary": -2,
+          "quiet_loud": -1,
+          "friend_authority": 0
+        },
+        "type": {
+          "pairing_mode": "contrast",
+          "display": {
+            "family": "Newsreader",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              600
+            ],
+            "location": {
+              "wght": 500,
+              "opsz": 36
+            }
+          },
+          "text": {
+            "family": "Schibsted Grotesk",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              700
+            ],
+            "location": {
+              "wght": 400
+            }
+          }
+        },
+        "logo": {
+          "type": "symbol+wordmark",
+          "concept": "A seal block with the tree character of the founder's surname cut clean out of it, one corner chamfered where a carver's blade would leave the stone.",
+          "symbol": "logo/symbol.svg",
+          "wordmark": {
+            "text": "Tre Muraki",
+            "case": "as-is",
+            "tracking": -8
+          },
+          "colors": {
+            "block": "primary"
+          },
+          "defect": null,
+          "tags": [
+            "negative-space"
+          ],
+          "lockup": {
+            "symbol_scale": 1.15
+          }
+        },
+        "palette_build": {
+          "strategy": "complement",
+          "accent": "#c8362a",
+          "light_bg": "#ece5d8",
+          "dark_bg": "#161a17",
+          "neutral_tint": "primary",
+          "neutral_chroma": 0.016
+        },
+        "card": {
+          "ground": "light"
+        },
+        "defaults_used": [
+          {
+            "id": "cream-ground",
+            "why": "the stone ground continues the measured #f5f4eb of the current site, warmed and dropped in lightness so the celadon has somewhere to sit."
+          },
+          {
+            "id": "logo-negative-space",
+            "why": "a hanko is cut, not printed: the removed material is the object being referenced. Carried unchanged from the approved identity."
+          }
+        ],
+        "rationale": [
+          {
+            "claim": "Celadon #4f6b5c clears every reference colour by dE2000 28.9 or more and sits in an empty hue sector.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "Celadon and the seal red measure 43.8 apart, so the pairing separates cleanly despite being green and red.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "At chroma 0.041 the celadon reads as a tinted neutral rather than a colour, which is what keeps green and red from reading as a holiday pairing.",
+            "evidence": "judgement"
+          },
+          {
+            "claim": "The warmest and softest of the four, and the furthest from the brief's measured inheritance, since the current site holds no green.",
+            "evidence": "judgement"
+          }
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Celadon and Seal",
+        "direction": "A muted celadon green on a warm stone ground, with the same seal red kept small.",
+        "brand": [
+          {
+            "id": "brand-1",
+            "hex": "#4f6b5c"
+          },
+          {
+            "id": "brand-2",
+            "hex": "#a9c0b2"
+          },
+          {
+            "id": "brand-3",
+            "hex": "#c8362a"
+          }
+        ]
+      },
+      "symbol_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"10,10 90,10 90,76 76,90 10,90\" data-color=\"primary\"/><rect id=\"stem\" x=\"44\" y=\"18\" width=\"12\" height=\"64\" data-op=\"subtract\"/><rect id=\"bar\" x=\"20\" y=\"28\" width=\"60\" height=\"11\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"44,37 44,49 29,75 19,68\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"56,37 56,49 71,75 81,68\" data-op=\"subtract\"/></svg>",
+      "symbol_small_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"8,8 92,8 92,76 76,92 8,92\" data-color=\"primary\"/><rect id=\"stem\" x=\"42\" y=\"16\" width=\"16\" height=\"68\" data-op=\"subtract\"/><rect id=\"bar\" x=\"18\" y=\"26\" width=\"64\" height=\"14\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"42,38 42,52 26,78 14,70\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"58,38 58,52 74,78 86,70\" data-op=\"subtract\"/></svg>",
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "display": {
+    "family": "Newsreader",
+    "file": "/root/.cache/brand-identity/fonts/instances/Newsreader-04564341f30a4170.ttf",
+    "location": {
+      "wght": 500,
+      "opsz": 36
+    },
+    "weights": [
+      400,
+      500,
+      600
+    ],
+    "features": []
+  },
+  "text": {
+    "family": "Schibsted Grotesk",
+    "file": "/root/.cache/brand-identity/fonts/instances/SchibstedGrotesk-f1a9a8bae41cc5f4.ttf",
+    "location": {
+      "wght": 400
+    },
+    "weights": [
+      400,
+      500,
+      700
+    ],
+    "features": []
+  }
+}

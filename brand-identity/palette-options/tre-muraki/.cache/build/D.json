@@ -1,0 +1,188 @@
+{
+ "inputs_sha256": "57c9f5c96aaaa09fd96365a8a55675645a16e233c5fd5fed3b7721e31b6cb5e5",
+ "findings": [
+  {
+   "id": "palette.contrast.light.link-on-text",
+   "component": "palette",
+   "severity": "warn",
+   "measured": 2.91,
+   "threshold": 3.0,
+   "message": "light: link #4f6b5c on text #151e19 is 2.91:1, below 3.0:1 (links distinguishable from body text without underline (WCAG G183); WCAG 2, no rounding)",
+   "suggested_fix": {
+    "change": "modes.light.link",
+    "from": "#4f6b5c",
+    "to": "#638372",
+    "how": "use primary-600 (same scale)",
+    "ratio_after": 4.08
+   },
+   "roles": [
+    "light.link",
+    "light.text"
+   ]
+  },
+  {
+   "id": "palette.cvd.dark.protan.primary-accent",
+   "component": "palette",
+   "severity": "warn",
+   "measured": 7.74,
+   "threshold": 10.0,
+   "message": "dark: primary and accent collapse to CIEDE2000 7.7 for protanopia (#a09c8d vs #9b926f)",
+   "suggested_fix": {
+    "change": "modes.dark.accent",
+    "from": "#f18071",
+    "to": "#e37465",
+    "how": "never carry meaning by colour alone (icon/label); or darken by OKLCH L -0.04, same hue"
+   },
+   "roles": [
+    "dark.primary",
+    "dark.accent"
+   ]
+  },
+  {
+   "id": "palette.contrast.light.border-on-background",
+   "component": "palette",
+   "severity": "info",
+   "measured": 1.38,
+   "threshold": 3.0,
+   "message": "light: border #cec4b2 on background #ece5d8 is 1.38:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
+   "suggested_fix": {
+    "change": "modes.light.border",
+    "from": "#cec4b2",
+    "to": "#8b8271",
+    "how": "darken by OKLCH L -0.21, same hue",
+    "ratio_after": 3.03
+   },
+   "roles": [
+    "light.border",
+    "light.background"
+   ]
+  },
+  {
+   "id": "palette.contrast.dark.link-on-text",
+   "component": "palette",
+   "severity": "info",
+   "measured": 2.57,
+   "threshold": 3.0,
+   "message": "dark: link #7ea18e on text #f1f4f2 is 2.57:1, below 3.0:1 (underline links in dark mode (WCAG G183: without underline a link needs 3:1 against body text); WCAG 2, no rounding)",
+   "suggested_fix": {
+    "change": "modes.dark.link",
+    "from": "#7ea18e",
+    "to": "#638372",
+    "how": "use primary-600 (same scale)",
+    "ratio_after": 3.78
+   },
+   "roles": [
+    "dark.link",
+    "dark.text"
+   ]
+  },
+  {
+   "id": "palette.contrast.dark.border-on-background",
+   "component": "palette",
+   "severity": "info",
+   "measured": 2.39,
+   "threshold": 3.0,
+   "message": "dark: border #4f5853 on background #161a17 is 2.39:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
+   "suggested_fix": {
+    "change": "modes.dark.border",
+    "from": "#4f5853",
+    "to": "#6d7571",
+    "how": "use neutral-500 (same scale)",
+    "ratio_after": 3.71
+   },
+   "roles": [
+    "dark.border",
+    "dark.background"
+   ]
+  },
+  {
+   "id": "palette.structure.lightness-range",
+   "component": "palette",
+   "severity": "info",
+   "measured": [
+    42.7,
+    75.7
+   ],
+   "threshold": [
+    30,
+    85
+   ],
+   "message": "no brand/action colour is very light (L* >= 85) and none is very dark (L* <= 30); the neutrals carry the extremes, which is fine for most identities",
+   "suggested_fix": null,
+   "roles": [
+    "brand",
+    "light.primary",
+    "light.accent"
+   ]
+  },
+  {
+   "id": "palette.structure.greyscale.brand-1-brand-3",
+   "component": "palette",
+   "severity": "info",
+   "measured": 3.1,
+   "threshold": 15.0,
+   "message": "#4f6b5c and #c8362a differ by only Delta L* 3.1; side by side in a logo they merge in greyscale/one-colour print",
+   "suggested_fix": null,
+   "roles": [
+    "brand-1",
+    "brand-3"
+   ]
+  },
+  {
+   "id": "palette.harmony.primary-accent",
+   "component": "palette",
+   "severity": "info",
+   "measured": -0.96,
+   "threshold": -0.3,
+   "message": "Ou-Luo two-colour model scores #4f6b5c + #c8362a at -0.96 (negative = less harmonious on a grey CRT test, no context): model signal only; the pairing table in references/pairing.md takes precedence",
+   "suggested_fix": null,
+   "roles": [
+    "light.primary",
+    "light.accent"
+   ]
+  },
+  {
+   "id": "type.display.coverage.en_Latn.extended",
+   "component": "type",
+   "severity": "info",
+   "measured": "101/102",
+   "threshold": "100% auxiliary + punctuation",
+   "message": "Newsreader lacks English auxiliary/punctuation characters: ʻ",
+   "suggested_fix": "fine if the brand never writes them (loanwords, names); else another family"
+  },
+  {
+   "id": "type.display.web-weight",
+   "component": "type",
+   "severity": "info",
+   "measured": 105,
+   "threshold": null,
+   "message": "Newsreader: ~105 KB WOFF2 for the brief's characters (one variable file, all weights; estimate)",
+   "suggested_fix": null
+  },
+  {
+   "id": "type.text.web-weight",
+   "component": "type",
+   "severity": "info",
+   "measured": 39,
+   "threshold": null,
+   "message": "Schibsted Grotesk: ~39 KB WOFF2 for the brief's characters (one variable file, all weights; estimate)",
+   "suggested_fix": null
+  },
+  {
+   "id": "logo.thin-feature",
+   "component": "logo",
+   "severity": "info",
+   "measured": {
+    "stroke_px2": 0.52,
+    "gap_px2": 0.09
+   },
+   "threshold": ">= 1 px = 4.2 units (heuristic, uncalibrated)",
+   "message": "symbol at 24 px (min size): strokes/gaps thinner than 1 px (lost 0.52 px², clogged 0.09 px²); symbol-small.svg covers small sizes",
+   "suggested_fix": "add symbol_small_svg for small sizes, or raise logo.min_size.px (or thicken the thin part / widen the gap)"
+  }
+ ],
+ "hits": [
+  "cream-ground",
+  "logo-negative-space"
+ ]
+}

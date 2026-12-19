@@ -1,0 +1,243 @@
+{
+  "schema": "brand-identity/site-apply@1",
+  "createdAt": "2026-12-19T12:37:41+00:00",
+  "source": "site",
+  "url": "https://tremuraki.webflow.io",
+  "current": {
+    "desktop": "site/current/desktop.png",
+    "mobile": "site/current/mobile.png",
+    "full": "site/current/full.png",
+    "header": "site/current/header.png"
+  },
+  "sets": {
+    "A": {
+      "name": "Newsreader and Schibsted Grotesk",
+      "dir": "site/a-newsreader-and-schibsted-grotesk",
+      "shots": {
+        "desktop": "site/a-newsreader-and-schibsted-grotesk/desktop.png",
+        "mobile": "site/a-newsreader-and-schibsted-grotesk/mobile.png",
+        "full": "site/a-newsreader-and-schibsted-grotesk/full.png",
+        "header": "site/a-newsreader-and-schibsted-grotesk/header.png"
+      },
+      "layoutStress": {
+        "desktop": 0,
+        "mobile": 0
+      },
+      "fontsLoaded": true,
+      "logo": {
+        "desktop": "full-color.svg",
+        "mobile": null
+      },
+      "notes": [],
+      "findings": [
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "desktop: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-logo-kept-mobile",
+          "component": "site",
+          "severity": "info",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: site logo not replaced (no logo found on this page)",
+          "suggested_fix": null
+        }
+      ]
+    },
+    "B": {
+      "name": "Literata alone",
+      "dir": "site/b-literata-alone",
+      "shots": {
+        "desktop": "site/b-literata-alone/desktop.png",
+        "mobile": "site/b-literata-alone/mobile.png",
+        "full": "site/b-literata-alone/full.png",
+        "header": "site/b-literata-alone/header.png"
+      },
+      "layoutStress": {
+        "desktop": 0,
+        "mobile": 1
+      },
+      "fontsLoaded": true,
+      "logo": {
+        "desktop": "full-color.svg",
+        "mobile": null
+      },
+      "notes": [],
+      "findings": [
+        {
+          "id": "site-layout-stress",
+          "component": "site",
+          "severity": "warn",
+          "measured": {
+            "desktop": 0,
+            "mobile": 1
+          },
+          "threshold": 0,
+          "message": "1 element(s) (desktop + mobile) overflow or gain lines with the new faces/logo (heuristic, uncalibrated): div \"AI-powered feature that helps \" 2->3 lines",
+          "suggested_fix": "look at the screenshots; x-height is already matched with size-adjust, so this is the face's width - consider a narrower text face or a looser site layout"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "desktop: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-logo-kept-mobile",
+          "component": "site",
+          "severity": "info",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: site logo not replaced (no logo found on this page)",
+          "suggested_fix": null
+        }
+      ]
+    },
+    "C": {
+      "name": "Source Serif and Source Sans",
+      "dir": "site/c-source-serif-and-source-sans",
+      "shots": {
+        "desktop": "site/c-source-serif-and-source-sans/desktop.png",
+        "mobile": "site/c-source-serif-and-source-sans/mobile.png",
+        "full": "site/c-source-serif-and-source-sans/full.png",
+        "header": "site/c-source-serif-and-source-sans/header.png"
+      },
+      "layoutStress": {
+        "desktop": 0,
+        "mobile": 1
+      },
+      "fontsLoaded": true,
+      "logo": {
+        "desktop": "full-color.svg",
+        "mobile": null
+      },
+      "notes": [],
+      "findings": [
+        {
+          "id": "site-layout-stress",
+          "component": "site",
+          "severity": "warn",
+          "measured": {
+            "desktop": 0,
+            "mobile": 1
+          },
+          "threshold": 0,
+          "message": "1 element(s) (desktop + mobile) overflow or gain lines with the new faces/logo (heuristic, uncalibrated): span \"System Integration\" 1->2 lines",
+          "suggested_fix": "look at the screenshots; x-height is already matched with size-adjust, so this is the face's width - consider a narrower text face or a looser site layout"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "desktop: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-logo-small-desktop",
+          "component": "site",
+          "severity": "info",
+          "measured": 0.48,
+          "threshold": 0.5,
+          "message": "desktop: the logo fills 48% of the site's logo box (aspect mismatch; heuristic)",
+          "suggested_fix": "a symbol or stacked variant in logo/build/ fits a square slot"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-logo-kept-mobile",
+          "component": "site",
+          "severity": "info",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: site logo not replaced (no logo found on this page)",
+          "suggested_fix": null
+        }
+      ]
+    },
+    "D": {
+      "name": "Spectral and Hanken Grotesk",
+      "dir": "site/d-spectral-and-hanken-grotesk",
+      "shots": {
+        "desktop": "site/d-spectral-and-hanken-grotesk/desktop.png",
+        "mobile": "site/d-spectral-and-hanken-grotesk/mobile.png",
+        "full": "site/d-spectral-and-hanken-grotesk/full.png",
+        "header": "site/d-spectral-and-hanken-grotesk/header.png"
+      },
+      "layoutStress": {
+        "desktop": 0,
+        "mobile": 0
+      },
+      "fontsLoaded": true,
+      "logo": {
+        "desktop": "full-color.svg",
+        "mobile": null
+      },
+      "notes": [],
+      "findings": [
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "desktop: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-logo-kept-mobile",
+          "component": "site",
+          "severity": "info",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: site logo not replaced (no logo found on this page)",
+          "suggested_fix": null
+        }
+      ]
+    }
+  }
+}

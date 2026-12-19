@@ -1,0 +1,30 @@
+{
+  "display": {
+    "family": "Literata",
+    "file": "/root/.cache/brand-identity/fonts/instances/Literata-1f1239b965d37069.ttf",
+    "location": {
+      "wght": 600,
+      "opsz": 36
+    },
+    "weights": [
+      400,
+      500,
+      600,
+      700
+    ],
+    "features": []
+  },
+  "text": {
+    "family": "Literata",
+    "file": "/root/.cache/brand-identity/fonts/instances/Literata-4b098dc08a1893bc.ttf",
+    "location": {
+      "wght": 400,
+      "opsz": 14
+    },
+    "weights": [
+      400,
+      500
+    ],
+    "features": []
+  }
+}

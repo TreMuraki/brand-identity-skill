@@ -1,0 +1,522 @@
+{
+  "schema": "brand-identity/sets@1",
+  "sets": [
+    {
+      "identity": {
+        "set": {
+          "id": "A",
+          "name": "Newsreader and Schibsted Grotesk",
+          "recommended": true,
+          "mechanism": "A screen-cut old-style serif carries the voice and a Scandinavian grotesque carries the reading, so the page looks set rather than typed.",
+          "expression_move": "The serif at headline size.",
+          "differs_by": "Monument.tv sets everything in one neo-grotesque and Serein Wealth pairs a vintage display with Geist. This pairing answers with an old-style serif, a class none of the three uses for headings."
+        },
+        "axes": {
+          "warm_cool": -1,
+          "classic_contemporary": -2,
+          "quiet_loud": -1,
+          "friend_authority": 1
+        },
+        "type": {
+          "pairing_mode": "contrast",
+          "display": {
+            "family": "Newsreader",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              600
+            ],
+            "location": {
+              "wght": 500,
+              "opsz": 36
+            }
+          },
+          "text": {
+            "family": "Schibsted Grotesk",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              700
+            ],
+            "location": {
+              "wght": 400
+            }
+          }
+        },
+        "logo": {
+          "type": "symbol+wordmark",
+          "concept": "A seal block with the tree character of the founder's surname cut clean out of it, one corner chamfered where a carver's blade would leave the stone.",
+          "symbol": "logo/symbol.svg",
+          "wordmark": {
+            "text": "Tre Muraki",
+            "case": "as-is",
+            "tracking": -8
+          },
+          "colors": {
+            "block": "primary"
+          },
+          "defect": null,
+          "tags": [
+            "negative-space"
+          ],
+          "lockup": {
+            "symbol_scale": 1.15
+          }
+        },
+        "palette_build": {
+          "strategy": "complement",
+          "accent": "#c8362a",
+          "light_bg": "#f5f4eb",
+          "dark_bg": "#14181d",
+          "neutral_tint": "primary",
+          "neutral_chroma": 0.012
+        },
+        "card": {
+          "ground": "light"
+        },
+        "defaults_used": [
+          {
+            "id": "cream-ground",
+            "why": "site extract measured #f5f4eb as the existing ground on tremuraki.webflow.io; carried unchanged from the approved identity so that only the type differs between these four."
+          },
+          {
+            "id": "logo-negative-space",
+            "why": "a hanko is cut, not printed; carried unchanged from the approved identity."
+          }
+        ],
+        "rationale": [
+          {
+            "claim": "Both families pass licence, English coverage and tabular figures with no warnings.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "Newsreader carries an optical-size axis, so the headline cut and the small cut are different drawings rather than one scaled.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "An old-style serif is the empty cell on the reference shelf.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "The widest tonal range of the four: the serif can go quiet for finance and loud for the studio.",
+            "evidence": "judgement"
+          }
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Ink on Laid Paper",
+        "direction": "The approved Seal and Rule palette, held fixed so that only the typefaces differ.",
+        "brand": [
+          {
+            "id": "brand-1",
+            "hex": "#1e4a74"
+          },
+          {
+            "id": "brand-2",
+            "hex": "#9cc0dd"
+          },
+          {
+            "id": "brand-3",
+            "hex": "#c8362a"
+          }
+        ]
+      },
+      "symbol_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"10,10 90,10 90,76 76,90 10,90\" data-color=\"primary\"/><rect id=\"stem\" x=\"44\" y=\"18\" width=\"12\" height=\"64\" data-op=\"subtract\"/><rect id=\"bar\" x=\"20\" y=\"28\" width=\"60\" height=\"11\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"44,37 44,49 29,75 19,68\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"56,37 56,49 71,75 81,68\" data-op=\"subtract\"/></svg>",
+      "symbol_small_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"8,8 92,8 92,76 76,92 8,92\" data-color=\"primary\"/><rect id=\"stem\" x=\"42\" y=\"16\" width=\"16\" height=\"68\" data-op=\"subtract\"/><rect id=\"bar\" x=\"18\" y=\"26\" width=\"64\" height=\"14\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"42,38 42,52 26,78 14,70\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"58,38 58,52 74,78 86,70\" data-op=\"subtract\"/></svg>",
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    },
+    {
+      "identity": {
+        "set": {
+          "id": "B",
+          "name": "Literata alone",
+          "recommended": false,
+          "mechanism": "One literary family does every job, its optical-size axis separating the headline cut from the reading cut, so the whole page reads as a single printed object.",
+          "expression_move": "The absence of a second face.",
+          "differs_by": "All three reference sites run two families. This identity runs one, which reads as a book rather than a website and is the lightest of the four to load."
+        },
+        "axes": {
+          "warm_cool": -1,
+          "classic_contemporary": -2,
+          "quiet_loud": -1,
+          "friend_authority": 1
+        },
+        "type": {
+          "pairing_mode": "single-family",
+          "display": {
+            "family": "Literata",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              600,
+              700
+            ],
+            "location": {
+              "wght": 600,
+              "opsz": 36
+            }
+          },
+          "text": {
+            "family": "Literata",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500
+            ],
+            "location": {
+              "wght": 400,
+              "opsz": 14
+            }
+          }
+        },
+        "logo": {
+          "type": "symbol+wordmark",
+          "concept": "A seal block with the tree character of the founder's surname cut clean out of it, one corner chamfered where a carver's blade would leave the stone.",
+          "symbol": "logo/symbol.svg",
+          "wordmark": {
+            "text": "Tre Muraki",
+            "case": "as-is",
+            "tracking": -8
+          },
+          "colors": {
+            "block": "primary"
+          },
+          "defect": null,
+          "tags": [
+            "negative-space"
+          ],
+          "lockup": {
+            "symbol_scale": 1.15
+          }
+        },
+        "palette_build": {
+          "strategy": "complement",
+          "accent": "#c8362a",
+          "light_bg": "#f5f4eb",
+          "dark_bg": "#14181d",
+          "neutral_tint": "primary",
+          "neutral_chroma": 0.012
+        },
+        "card": {
+          "ground": "light"
+        },
+        "defaults_used": [
+          {
+            "id": "cream-ground",
+            "why": "site extract measured #f5f4eb as the existing ground on tremuraki.webflow.io; carried unchanged from the approved identity so that only the type differs between these four."
+          },
+          {
+            "id": "logo-negative-space",
+            "why": "a hanko is cut, not printed; carried unchanged from the approved identity."
+          }
+        ],
+        "rationale": [
+          {
+            "claim": "Literata passes licence, coverage and tabular figures with no warnings.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "One variable file serves every role, the smallest web payload of the four options.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "Literata was drawn for long-form reading on screen, which suits a studio whose argument is made in prose.",
+            "evidence": "practice"
+          },
+          {
+            "claim": "One family gives the least tonal contrast; headlines must work by size and weight alone.",
+            "evidence": "judgement"
+          }
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Ink on Laid Paper",
+        "direction": "The approved Seal and Rule palette, held fixed so that only the typefaces differ.",
+        "brand": [
+          {
+            "id": "brand-1",
+            "hex": "#1e4a74"
+          },
+          {
+            "id": "brand-2",
+            "hex": "#9cc0dd"
+          },
+          {
+            "id": "brand-3",
+            "hex": "#c8362a"
+          }
+        ]
+      },
+      "symbol_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"10,10 90,10 90,76 76,90 10,90\" data-color=\"primary\"/><rect id=\"stem\" x=\"44\" y=\"18\" width=\"12\" height=\"64\" data-op=\"subtract\"/><rect id=\"bar\" x=\"20\" y=\"28\" width=\"60\" height=\"11\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"44,37 44,49 29,75 19,68\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"56,37 56,49 71,75 81,68\" data-op=\"subtract\"/></svg>",
+      "symbol_small_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"8,8 92,8 92,76 76,92 8,92\" data-color=\"primary\"/><rect id=\"stem\" x=\"42\" y=\"16\" width=\"16\" height=\"68\" data-op=\"subtract\"/><rect id=\"bar\" x=\"18\" y=\"26\" width=\"64\" height=\"14\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"42,38 42,52 26,78 14,70\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"58,38 58,52 74,78 86,70\" data-op=\"subtract\"/></svg>",
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    },
+    {
+      "identity": {
+        "set": {
+          "id": "C",
+          "name": "Source Serif and Source Sans",
+          "recommended": false,
+          "mechanism": "A serif and a sans drawn on one skeleton, so headline and body share proportions and the page behaves like a well-set document.",
+          "expression_move": "The matched x-heights.",
+          "differs_by": "None of the three reference sites pairs within a superfamily; each mixes unrelated faces. This identity takes the quietest route, which is the one that travels furthest into financial material."
+        },
+        "axes": {
+          "warm_cool": -1,
+          "classic_contemporary": -2,
+          "quiet_loud": -1,
+          "friend_authority": 1
+        },
+        "type": {
+          "pairing_mode": "superfamily",
+          "display": {
+            "family": "Source Serif 4",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              600,
+              700
+            ],
+            "location": {
+              "wght": 600,
+              "opsz": 32
+            }
+          },
+          "text": {
+            "family": "Source Sans 3",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              600
+            ],
+            "location": {
+              "wght": 400
+            }
+          }
+        },
+        "logo": {
+          "type": "symbol+wordmark",
+          "concept": "A seal block with the tree character of the founder's surname cut clean out of it, one corner chamfered where a carver's blade would leave the stone.",
+          "symbol": "logo/symbol.svg",
+          "wordmark": {
+            "text": "Tre Muraki",
+            "case": "as-is",
+            "tracking": -8
+          },
+          "colors": {
+            "block": "primary"
+          },
+          "defect": null,
+          "tags": [
+            "negative-space"
+          ],
+          "lockup": {
+            "symbol_scale": 1.15
+          }
+        },
+        "palette_build": {
+          "strategy": "complement",
+          "accent": "#c8362a",
+          "light_bg": "#f5f4eb",
+          "dark_bg": "#14181d",
+          "neutral_tint": "primary",
+          "neutral_chroma": 0.012
+        },
+        "card": {
+          "ground": "light"
+        },
+        "defaults_used": [
+          {
+            "id": "cream-ground",
+            "why": "site extract measured #f5f4eb as the existing ground on tremuraki.webflow.io; carried unchanged from the approved identity so that only the type differs between these four."
+          },
+          {
+            "id": "logo-negative-space",
+            "why": "a hanko is cut, not printed; carried unchanged from the approved identity."
+          }
+        ],
+        "rationale": [
+          {
+            "claim": "Both families pass licence, coverage and tabular figures with no warnings.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "Matched x-height and shared skeleton let serif and sans sit inline without a size adjustment.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "Source carries a Reserved Font Name, so a kit links the families and gives embed code rather than shipping subset files.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "The most neutral of the four: safest for the finance room, least characterful for the studio.",
+            "evidence": "judgement"
+          }
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Ink on Laid Paper",
+        "direction": "The approved Seal and Rule palette, held fixed so that only the typefaces differ.",
+        "brand": [
+          {
+            "id": "brand-1",
+            "hex": "#1e4a74"
+          },
+          {
+            "id": "brand-2",
+            "hex": "#9cc0dd"
+          },
+          {
+            "id": "brand-3",
+            "hex": "#c8362a"
+          }
+        ]
+      },
+      "symbol_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"10,10 90,10 90,76 76,90 10,90\" data-color=\"primary\"/><rect id=\"stem\" x=\"44\" y=\"18\" width=\"12\" height=\"64\" data-op=\"subtract\"/><rect id=\"bar\" x=\"20\" y=\"28\" width=\"60\" height=\"11\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"44,37 44,49 29,75 19,68\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"56,37 56,49 71,75 81,68\" data-op=\"subtract\"/></svg>",
+      "symbol_small_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"8,8 92,8 92,76 76,92 8,92\" data-color=\"primary\"/><rect id=\"stem\" x=\"42\" y=\"16\" width=\"16\" height=\"68\" data-op=\"subtract\"/><rect id=\"bar\" x=\"18\" y=\"26\" width=\"64\" height=\"14\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"42,38 42,52 26,78 14,70\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"58,38 58,52 74,78 86,70\" data-op=\"subtract\"/></svg>",
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    },
+    {
+      "identity": {
+        "set": {
+          "id": "D",
+          "name": "Spectral and Hanken Grotesk",
+          "recommended": false,
+          "mechanism": "A high-contrast screen serif with visible stress against a warm, level grotesque, so the headline carries more ink and more opinion than the text beneath it.",
+          "expression_move": "The stroke contrast in the display face.",
+          "differs_by": "Casa Momo reaches character through a decorative body face and Serein Wealth through a vintage display. This identity puts the character in stroke contrast instead, which holds up at small sizes where both of those would not."
+        },
+        "axes": {
+          "warm_cool": -1,
+          "classic_contemporary": -2,
+          "quiet_loud": -1,
+          "friend_authority": 1
+        },
+        "type": {
+          "pairing_mode": "contrast",
+          "display": {
+            "family": "Spectral",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              600
+            ],
+            "location": {}
+          },
+          "text": {
+            "family": "Hanken Grotesk",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [
+              400,
+              500,
+              700
+            ],
+            "location": {
+              "wght": 400
+            }
+          }
+        },
+        "logo": {
+          "type": "symbol+wordmark",
+          "concept": "A seal block with the tree character of the founder's surname cut clean out of it, one corner chamfered where a carver's blade would leave the stone.",
+          "symbol": "logo/symbol.svg",
+          "wordmark": {
+            "text": "Tre Muraki",
+            "case": "as-is",
+            "tracking": -8
+          },
+          "colors": {
+            "block": "primary"
+          },
+          "defect": null,
+          "tags": [
+            "negative-space"
+          ],
+          "lockup": {
+            "symbol_scale": 1.15
+          }
+        },
+        "palette_build": {
+          "strategy": "complement",
+          "accent": "#c8362a",
+          "light_bg": "#f5f4eb",
+          "dark_bg": "#14181d",
+          "neutral_tint": "primary",
+          "neutral_chroma": 0.012
+        },
+        "card": {
+          "ground": "light"
+        },
+        "defaults_used": [
+          {
+            "id": "cream-ground",
+            "why": "site extract measured #f5f4eb as the existing ground on tremuraki.webflow.io; carried unchanged from the approved identity so that only the type differs between these four."
+          },
+          {
+            "id": "logo-negative-space",
+            "why": "a hanko is cut, not printed; carried unchanged from the approved identity."
+          }
+        ],
+        "rationale": [
+          {
+            "claim": "Both families pass licence, coverage and tabular figures with no warnings.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "Spectral measures stroke contrast 0.47 against Newsreader's 0.57 and Literata's 0.57, in static weights rather than a variable axis.",
+            "evidence": "measured"
+          },
+          {
+            "claim": "Hanken Grotesk is a humanist grotesque, warmer at a glance than a neo-grotesque, which suits the brief's warmth attribute.",
+            "evidence": "judgement"
+          },
+          {
+            "claim": "The most opinionated of the four, and the one that would need the most calming for financial material.",
+            "evidence": "judgement"
+          }
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Ink on Laid Paper",
+        "direction": "The approved Seal and Rule palette, held fixed so that only the typefaces differ.",
+        "brand": [
+          {
+            "id": "brand-1",
+            "hex": "#1e4a74"
+          },
+          {
+            "id": "brand-2",
+            "hex": "#9cc0dd"
+          },
+          {
+            "id": "brand-3",
+            "hex": "#c8362a"
+          }
+        ]
+      },
+      "symbol_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"10,10 90,10 90,76 76,90 10,90\" data-color=\"primary\"/><rect id=\"stem\" x=\"44\" y=\"18\" width=\"12\" height=\"64\" data-op=\"subtract\"/><rect id=\"bar\" x=\"20\" y=\"28\" width=\"60\" height=\"11\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"44,37 44,49 29,75 19,68\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"56,37 56,49 71,75 81,68\" data-op=\"subtract\"/></svg>",
+      "symbol_small_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"8,8 92,8 92,76 76,92 8,92\" data-color=\"primary\"/><rect id=\"stem\" x=\"42\" y=\"16\" width=\"16\" height=\"68\" data-op=\"subtract\"/><rect id=\"bar\" x=\"18\" y=\"26\" width=\"64\" height=\"14\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"42,38 42,52 26,78 14,70\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"58,38 58,52 74,78 86,70\" data-op=\"subtract\"/></svg>",
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    }
+  ]
+}

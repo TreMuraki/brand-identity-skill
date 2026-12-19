@@ -1,0 +1,204 @@
+{
+  "schema": "brand-identity/site-apply@1",
+  "url": "https://tremuraki.webflow.io/",
+  "set": "B",
+  "name": "Literata alone",
+  "slug": "b-literata-alone",
+  "identity": "/home/user/brand-identity-skill/brand-identity/type-options/tre-muraki/sets/B/identity.json",
+  "mode": "light",
+  "pageScheme": "light",
+  "oldRoles": {
+    "background": "#f5f4eb",
+    "text": "#000000",
+    "textMuted": "#333333",
+    "primary": "#0073ba"
+  },
+  "roles": {
+    "background": "#f5f4eb",
+    "surface": "#ffffff",
+    "surfaceAlt": "#ebeae1",
+    "border": "#d5d3c6",
+    "text": "#181c21",
+    "textMuted": "#51565b",
+    "primary": "#1e4a74",
+    "onPrimary": "#ffffff",
+    "accent": "#c8362a",
+    "onAccent": "#ffffff",
+    "link": "#376b9f",
+    "focus": "#1e4a74",
+    "success": "#097962",
+    "warning": "#8f5a06",
+    "danger": "#b1304e",
+    "info": "#087290"
+  },
+  "oldFonts": {
+    "display": null,
+    "text": "Lexend, sans-serif",
+    "mono": null
+  },
+  "fonts": {
+    "display": {
+      "family": "Literata",
+      "location": {
+        "wght": 600,
+        "opsz": 36
+      },
+      "variationSettings": null,
+      "static": true,
+      "files": [
+        "/root/.cache/brand-identity/fonts/instances/Literata-1f1239b965d37069.ttf"
+      ]
+    },
+    "text": {
+      "family": "Literata",
+      "location": {
+        "wght": 400,
+        "opsz": 14
+      },
+      "variationSettings": null,
+      "static": true,
+      "files": [
+        "/root/.cache/brand-identity/fonts/instances/Literata-4b098dc08a1893bc.ttf"
+      ]
+    }
+  },
+  "fontsLoaded": true,
+  "logoVariants": [
+    "full-color.svg",
+    "full-color-dark.svg",
+    "symbol-only.svg"
+  ],
+  "notes": [],
+  "layoutStress": {
+    "desktop": 0,
+    "mobile": 1
+  },
+  "viewports": {
+    "desktop": {
+      "contrastGuard": {
+        "checked": 30,
+        "fixed": 0,
+        "skippedUnmeasurable": 7,
+        "skippedBaseline": 0,
+        "samples": []
+      },
+      "fonts": {
+        "roles": {
+          "display": {
+            "family": "Literata",
+            "name": "__bi_display_b",
+            "files": 1,
+            "loaded": 1,
+            "sizeAdjust": null,
+            "xHeight": null,
+            "check": true,
+            "computed": null,
+            "ok": true,
+            "applied": false
+          },
+          "text": {
+            "family": "Literata",
+            "name": "__bi_text_b",
+            "files": 1,
+            "loaded": 1,
+            "sizeAdjust": 1.0392156862745099,
+            "xHeight": {
+              "old": 0.53,
+              "new": 0.51
+            },
+            "check": true,
+            "computed": "__bi_text_b",
+            "ok": true,
+            "applied": true
+          }
+        },
+        "displayMarked": 0,
+        "monoMarked": 0
+      },
+      "logo": {
+        "replaced": true,
+        "kind": "text",
+        "scope": "logo",
+        "copies": 1,
+        "variant": "full-color.svg",
+        "ground": "light",
+        "oldBox": {
+          "w": 90.3,
+          "h": 25
+        },
+        "newBox": {
+          "w": 99.3,
+          "h": 12.1
+        },
+        "fill": 0.53
+      },
+      "layoutStress": {
+        "count": 0,
+        "overflow": 0,
+        "gainedLines": 0,
+        "samples": []
+      }
+    },
+    "mobile": {
+      "contrastGuard": {
+        "checked": 27,
+        "fixed": 0,
+        "skippedUnmeasurable": 7,
+        "skippedBaseline": 0,
+        "samples": []
+      },
+      "fonts": {
+        "roles": {
+          "display": {
+            "family": "Literata",
+            "name": "__bi_display_b",
+            "files": 1,
+            "loaded": 1,
+            "sizeAdjust": null,
+            "xHeight": null,
+            "check": true,
+            "computed": null,
+            "ok": true,
+            "applied": false
+          },
+          "text": {
+            "family": "Literata",
+            "name": "__bi_text_b",
+            "files": 1,
+            "loaded": 1,
+            "sizeAdjust": 1.0392156862745099,
+            "xHeight": {
+              "old": 0.53,
+              "new": 0.51
+            },
+            "check": true,
+            "computed": "__bi_text_b",
+            "ok": true,
+            "applied": true
+          }
+        },
+        "displayMarked": 0,
+        "monoMarked": 0
+      },
+      "logo": {
+        "replaced": false,
+        "reason": "no logo found on this page"
+      },
+      "layoutStress": {
+        "count": 1,
+        "overflow": 0,
+        "gainedLines": 1,
+        "samples": [
+          "div \"AI-powered feature that helps \" 2->3 lines"
+        ]
+      }
+    }
+  },
+  "shots": {
+    "desktop": "b-literata-alone/desktop.png",
+    "mobile": "b-literata-alone/mobile.png",
+    "full": "b-literata-alone/full.png",
+    "header": "b-literata-alone/header.png"
+  },
+  "appliedAt": "2026-12-19T12:37:30.775Z"
+}

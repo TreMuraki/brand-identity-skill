@@ -1,0 +1,28 @@
+{
+  "display": {
+    "family": "Spectral",
+    "file": "/root/.cache/brand-identity/fonts/google/ofl/spectral/Spectral-Regular.ttf",
+    "location": {
+      "wght": 400
+    },
+    "weights": [
+      400,
+      500,
+      600
+    ],
+    "features": []
+  },
+  "text": {
+    "family": "Hanken Grotesk",
+    "file": "/root/.cache/brand-identity/fonts/instances/HankenGrotesk-cb05c3745ddd267d.ttf",
+    "location": {
+      "wght": 400
+    },
+    "weights": [
+      400,
+      500,
+      700
+    ],
+    "features": []
+  }
+}

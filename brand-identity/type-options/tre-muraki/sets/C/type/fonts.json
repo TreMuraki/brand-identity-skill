@@ -1,0 +1,28 @@
+{
+  "display": {
+    "family": "Source Serif 4",
+    "file": "/root/.cache/brand-identity/fonts/instances/SourceSerif4-daab522daafb5cf1.ttf",
+    "location": {
+      "wght": 600,
+      "opsz": 32
+    },
+    "weights": [
+      400,
+      600,
+      700
+    ],
+    "features": []
+  },
+  "text": {
+    "family": "Source Sans 3",
+    "file": "/root/.cache/brand-identity/fonts/instances/SourceSans3-14fc1abeb9ba9741.ttf",
+    "location": {
+      "wght": 400
+    },
+    "weights": [
+      400,
+      600
+    ],
+    "features": []
+  }
+}

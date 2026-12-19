@@ -1,0 +1,201 @@
+{
+  "schema": "brand-identity/site-apply@1",
+  "url": "https://tremuraki.webflow.io/",
+  "set": "A",
+  "name": "Newsreader and Schibsted Grotesk",
+  "slug": "a-newsreader-and-schibsted-grotesk",
+  "identity": "/home/user/brand-identity-skill/brand-identity/type-options/tre-muraki/sets/A/identity.json",
+  "mode": "light",
+  "pageScheme": "light",
+  "oldRoles": {
+    "background": "#f5f4eb",
+    "text": "#000000",
+    "textMuted": "#333333",
+    "primary": "#0073ba"
+  },
+  "roles": {
+    "background": "#f5f4eb",
+    "surface": "#ffffff",
+    "surfaceAlt": "#ebeae1",
+    "border": "#d5d3c6",
+    "text": "#181c21",
+    "textMuted": "#51565b",
+    "primary": "#1e4a74",
+    "onPrimary": "#ffffff",
+    "accent": "#c8362a",
+    "onAccent": "#ffffff",
+    "link": "#376b9f",
+    "focus": "#1e4a74",
+    "success": "#097962",
+    "warning": "#8f5a06",
+    "danger": "#b1304e",
+    "info": "#087290"
+  },
+  "oldFonts": {
+    "display": null,
+    "text": "Lexend, sans-serif",
+    "mono": null
+  },
+  "fonts": {
+    "display": {
+      "family": "Newsreader",
+      "location": {
+        "wght": 500,
+        "opsz": 36
+      },
+      "variationSettings": null,
+      "static": true,
+      "files": [
+        "/root/.cache/brand-identity/fonts/instances/Newsreader-04564341f30a4170.ttf"
+      ]
+    },
+    "text": {
+      "family": "Schibsted Grotesk",
+      "location": {
+        "wght": 400
+      },
+      "variationSettings": null,
+      "static": true,
+      "files": [
+        "/root/.cache/brand-identity/fonts/instances/SchibstedGrotesk-f1a9a8bae41cc5f4.ttf"
+      ]
+    }
+  },
+  "fontsLoaded": true,
+  "logoVariants": [
+    "full-color.svg",
+    "full-color-dark.svg",
+    "symbol-only.svg"
+  ],
+  "notes": [],
+  "layoutStress": {
+    "desktop": 0,
+    "mobile": 0
+  },
+  "viewports": {
+    "desktop": {
+      "contrastGuard": {
+        "checked": 30,
+        "fixed": 0,
+        "skippedUnmeasurable": 7,
+        "skippedBaseline": 0,
+        "samples": []
+      },
+      "fonts": {
+        "roles": {
+          "display": {
+            "family": "Newsreader",
+            "name": "__bi_display_a",
+            "files": 1,
+            "loaded": 1,
+            "sizeAdjust": null,
+            "xHeight": null,
+            "check": true,
+            "computed": null,
+            "ok": true,
+            "applied": false
+          },
+          "text": {
+            "family": "Schibsted Grotesk",
+            "name": "__bi_text_a",
+            "files": 1,
+            "loaded": 1,
+            "sizeAdjust": 1,
+            "xHeight": {
+              "old": 0.53,
+              "new": 0.53
+            },
+            "check": true,
+            "computed": "__bi_text_a",
+            "ok": true,
+            "applied": true
+          }
+        },
+        "displayMarked": 0,
+        "monoMarked": 0
+      },
+      "logo": {
+        "replaced": true,
+        "kind": "text",
+        "scope": "logo",
+        "copies": 1,
+        "variant": "full-color.svg",
+        "ground": "light",
+        "oldBox": {
+          "w": 78.4,
+          "h": 20
+        },
+        "newBox": {
+          "w": 86.2,
+          "h": 11.3
+        },
+        "fill": 0.62
+      },
+      "layoutStress": {
+        "count": 0,
+        "overflow": 0,
+        "gainedLines": 0,
+        "samples": []
+      }
+    },
+    "mobile": {
+      "contrastGuard": {
+        "checked": 27,
+        "fixed": 0,
+        "skippedUnmeasurable": 7,
+        "skippedBaseline": 0,
+        "samples": []
+      },
+      "fonts": {
+        "roles": {
+          "display": {
+            "family": "Newsreader",
+            "name": "__bi_display_a",
+            "files": 1,
+            "loaded": 1,
+            "sizeAdjust": null,
+            "xHeight": null,
+            "check": true,
+            "computed": null,
+            "ok": true,
+            "applied": false
+          },
+          "text": {
+            "family": "Schibsted Grotesk",
+            "name": "__bi_text_a",
+            "files": 1,
+            "loaded": 1,
+            "sizeAdjust": 1,
+            "xHeight": {
+              "old": 0.53,
+              "new": 0.53
+            },
+            "check": true,
+            "computed": "__bi_text_a",
+            "ok": true,
+            "applied": true
+          }
+        },
+        "displayMarked": 0,
+        "monoMarked": 0
+      },
+      "logo": {
+        "replaced": false,
+        "reason": "no logo found on this page"
+      },
+      "layoutStress": {
+        "count": 0,
+        "overflow": 0,
+        "gainedLines": 0,
+        "samples": []
+      }
+    }
+  },
+  "shots": {
+    "desktop": "a-newsreader-and-schibsted-grotesk/desktop.png",
+    "mobile": "a-newsreader-and-schibsted-grotesk/mobile.png",
+    "full": "a-newsreader-and-schibsted-grotesk/full.png",
+    "header": "a-newsreader-and-schibsted-grotesk/header.png"
+  },
+  "appliedAt": "2026-12-19T12:37:25.036Z"
+}

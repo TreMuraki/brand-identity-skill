@@ -50,7 +50,7 @@
         "type",
         "palette"
       ],
-      "inputs_sha256": "c61522f3e0cbedc54a738f29a910aa34b18106fc78a3e44726ff1c590cd46963"
+      "inputs_sha256": "97628a593d7db5c8cfb90d05177d5680c8ed351afbd35e1eb0296286ded0c3c4"
     }
   ],
   "audit": {
@@ -59,21 +59,21 @@
     "counts": {
       "gate": 0,
       "warn": 1,
-      "info": 9
+      "info": 10
     },
     "findings": [
       {
-        "id": "palette.isoluminant.dark.primary-dark.accent",
+        "id": "palette.cvd.dark.protan.primary-accent",
         "component": "palette",
         "severity": "warn",
-        "measured": 2.1,
-        "threshold": 12.0,
-        "message": "#6a9fd6 and #f18071 are both saturated (C* 33/50) with almost equal lightness (Delta L* 2.1); edges between them vibrate and text on either is unreadable",
+        "measured": 7.88,
+        "threshold": 10.0,
+        "message": "dark: primary and accent collapse to CIEDE2000 7.9 for protanopia (#a19d8e vs #9b926f)",
         "suggested_fix": {
-          "change": "dark.accent",
+          "change": "modes.dark.accent",
           "from": "#f18071",
-          "to": "#ffa697",
-          "how": "lighten by OKLCH L +0.10, same hue"
+          "to": "#e57567",
+          "how": "never carry meaning by colour alone (icon/label); or darken by OKLCH L -0.04, same hue"
         },
         "roles": [
           "dark.primary",
@@ -84,14 +84,14 @@
         "id": "palette.contrast.light.border-on-background",
         "component": "palette",
         "severity": "info",
-        "measured": 1.36,
+        "measured": 1.38,
         "threshold": 3.0,
-        "message": "light: border #d5d3c6 on background #f5f4eb is 1.36:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
+        "message": "light: border #cec4b2 on background #ece5d8 is 1.38:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
         "suggested_fix": {
           "change": "modes.light.border",
-          "from": "#d5d3c6",
-          "to": "#8e8d80",
-          "how": "darken by OKLCH L -0.22, same hue",
+          "from": "#cec4b2",
+          "to": "#8b8271",
+          "how": "darken by OKLCH L -0.21, same hue",
           "ratio_after": 3.03
         },
         "roles": [
@@ -103,15 +103,15 @@
         "id": "palette.contrast.dark.link-on-text",
         "component": "palette",
         "severity": "info",
-        "measured": 2.51,
+        "measured": 2.54,
         "threshold": 3.0,
-        "message": "dark: link #6a9fd6 on text #f2f3f5 is 2.51:1, below 3.0:1 (underline links in dark mode (WCAG G183: without underline a link needs 3:1 against body text); WCAG 2, no rounding)",
+        "message": "dark: link #7fa28f on text #f1f4f2 is 2.54:1, below 3.0:1 (underline links in dark mode (WCAG G183: without underline a link needs 3:1 against body text); WCAG 2, no rounding)",
         "suggested_fix": {
           "change": "modes.dark.link",
-          "from": "#6a9fd6",
-          "to": "#4e83b7",
+          "from": "#7fa28f",
+          "to": "#638573",
           "how": "use primary-600 (same scale)",
-          "ratio_after": 3.6
+          "ratio_after": 3.69
         },
         "roles": [
           "dark.link",
@@ -122,15 +122,15 @@
         "id": "palette.contrast.dark.border-on-background",
         "component": "palette",
         "severity": "info",
-        "measured": 2.4,
+        "measured": 2.39,
         "threshold": 3.0,
-        "message": "dark: border #51565b on background #14181d is 2.40:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
+        "message": "dark: border #4f5853 on background #161a17 is 2.39:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
         "suggested_fix": {
           "change": "modes.dark.border",
-          "from": "#51565b",
-          "to": "#6f7479",
+          "from": "#4f5853",
+          "to": "#6d7570",
           "how": "use neutral-500 (same scale)",
-          "ratio_after": 3.78
+          "ratio_after": 3.71
         },
         "roles": [
           "dark.border",
@@ -142,8 +142,8 @@
         "component": "palette",
         "severity": "info",
         "measured": [
-          30.5,
-          76.1
+          35.7,
+          75.7
         ],
         "threshold": [
           30,
@@ -158,12 +158,25 @@
         ]
       },
       {
+        "id": "palette.structure.greyscale.brand-1-brand-3",
+        "component": "palette",
+        "severity": "info",
+        "measured": 10.1,
+        "threshold": 15.0,
+        "message": "#3e5a4b and #c8362a differ by only Delta L* 10.1; side by side in a logo they merge in greyscale/one-colour print",
+        "suggested_fix": null,
+        "roles": [
+          "brand-1",
+          "brand-3"
+        ]
+      },
+      {
         "id": "palette.harmony.primary-accent",
         "component": "palette",
         "severity": "info",
-        "measured": -0.61,
+        "measured": -0.85,
         "threshold": -0.3,
-        "message": "Ou-Luo two-colour model scores #1e4a74 + #c8362a at -0.61 (negative = less harmonious on a grey CRT test, no context): model signal only; the pairing table in references/pairing.md takes precedence",
+        "message": "Ou-Luo two-colour model scores #3e5a4b + #c8362a at -0.85 (negative = less harmonious on a grey CRT test, no context): model signal only; the pairing table in references/pairing.md takes precedence",
         "suggested_fix": null,
         "roles": [
           "light.primary",
@@ -222,15 +235,15 @@
     "id": "A",
     "name": "Seal & Rule",
     "recommended": true,
-    "mechanism": "A carved seal and a ruled margin: the symbol is cut out of a solid block rather than drawn onto it, the display face is a modern old-style serif cut for screen, and the palette is ink on the studio's own laid-paper cream.",
+    "mechanism": "A carved seal and a ruled margin: the symbol is cut out of a solid block rather than drawn onto it, the display face is a screen-cut old-style serif, and the palette is glazed celadon on warm stone.",
     "expression_move": "The carved seal block.",
-    "differs_by": "Monument.tv commits to one oxblood ground with a neo-grotesque at text weight; Casa Momo works on a near-black ground with a butter figure; Serein Wealth leads on clay with a vintage display face. This identity is the only one of the four led by a deep ink blue on cream, and the only one whose mark is a carved personal seal rather than an icon."
+    "differs_by": "Monument.tv leads on oxblood, Casa Momo on a clay accent and Serein Wealth on clay, all inside one warm band. This identity moves its signature into a muted celadon, which none of the three uses, and carries a carved personal seal rather than an icon."
   },
   "axes": {
-    "warm_cool": -1,
+    "warm_cool": 1,
     "classic_contemporary": -2,
     "quiet_loud": -1,
-    "friend_authority": 1
+    "friend_authority": 0
   },
   "type": {
     "pairing_mode": "contrast",
@@ -307,10 +320,10 @@
   "palette_build": {
     "strategy": "complement",
     "accent": "#c8362a",
-    "light_bg": "#f5f4eb",
-    "dark_bg": "#14181d",
+    "light_bg": "#ece5d8",
+    "dark_bg": "#161a17",
     "neutral_tint": "primary",
-    "neutral_chroma": 0.012
+    "neutral_chroma": 0.016
   },
   "card": {
     "ground": "light"
@@ -318,11 +331,7 @@
   "defaults_used": [
     {
       "id": "cream-ground",
-      "why": "site extract measured #f5f4eb as the existing ground on tremuraki.webflow.io at 0.97 confidence and 2.0 area share; the palette state is refresh, so this ground is a kept asset rather than a chosen warm neutral."
-    },
-    {
-      "id": "navy-primary",
-      "why": "site extract measured #0073ba (OKLCH H246) as the only chromatic colour on the current site; #1e4a74 is that hue darkened, at dE2000 15.4 from it, which is evolution distance on a refresh rather than a finance-sector reflex. No gold or brass accompanies it."
+      "why": "site extract measured #f5f4eb as the existing ground on tremuraki.webflow.io; the stone ground continues it, warmed and dropped in lightness so the celadon has somewhere to sit."
     },
     {
       "id": "logo-negative-space",
@@ -331,11 +340,23 @@
   ],
   "rationale": [
     {
-      "claim": "The cream ground is the current site's measured background #f5f4eb (0.97 confidence).",
+      "claim": "Celadon #3e5a4b clears every reference colour by dE2000 23.5 or more and sits in a hue sector none of the three occupies.",
       "evidence": "measured"
     },
     {
-      "claim": "Deep ink blue #1e4a74 clears all three reference primaries by dE2000 30.8 or more.",
+      "claim": "Celadon and the seal red measure 45.0 apart, so the pairing separates cleanly despite being a green and a red.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "Deepening the celadon from #4f6b5c widened its lightness gap to the seal red from 5.3 to 11.4 and raised its ground contrast to 6.06:1, but it did not clear the protanopia collapse, which measurement puts at 7.9 and which is inherent to a green and red pairing.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "Celadon reads 6.06:1 and seal red 4.17:1 on the stone ground; the red is therefore for fills and display sizes, not body text.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "Links are underlined rather than set apart by colour alone, which is the documented way to satisfy WCAG G183 when a readable link colour necessarily sits close to the body text in luminance.",
       "evidence": "measured"
     },
     {
@@ -347,8 +368,16 @@
       "evidence": "measured"
     },
     {
-      "claim": "A carved seal reads as classic without a period costume, which suits a studio that wants classic bones and modern hands.",
+      "claim": "The celadon is not inherited from the current site, which holds no green; this palette trades the measured colour continuity of the ink blue for a hue the reference shelf leaves empty.",
       "evidence": "judgement"
+    },
+    {
+      "claim": "At low chroma the celadon reads as a tinted neutral rather than a colour, which is what keeps a green and a red from reading as a holiday pairing.",
+      "evidence": "judgement"
+    },
+    {
+      "claim": "Because celadon and seal red converge under protanopia, the two are never the only thing telling two states apart; a label, an icon or a lightness step carries the difference as well.",
+      "evidence": "practice"
     }
   ]
 }

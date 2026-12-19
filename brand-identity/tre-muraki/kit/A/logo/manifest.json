@@ -38,7 +38,7 @@
           "ids": [
             "block"
           ],
-          "hex": "#1e4a74",
+          "hex": "#3e5a4b",
           "area": 8976.89
         },
         {
@@ -46,7 +46,7 @@
           "ids": [
             "wordmark"
           ],
-          "hex": "#181c21",
+          "hex": "#151e19",
           "area": 20925.16
         }
       ]
@@ -69,7 +69,7 @@
           "ids": [
             "block"
           ],
-          "hex": "#6a9fd6",
+          "hex": "#7fa28f",
           "area": 8976.89
         },
         {
@@ -77,7 +77,7 @@
           "ids": [
             "wordmark"
           ],
-          "hex": "#f2f3f5",
+          "hex": "#f1f4f2",
           "area": 20925.16
         }
       ]
@@ -101,7 +101,7 @@
             "block",
             "wordmark"
           ],
-          "hex": "#181c21",
+          "hex": "#151e19",
           "area": 29902.05
         }
       ]
@@ -125,7 +125,7 @@
             "block",
             "wordmark"
           ],
-          "hex": "#f2f3f5",
+          "hex": "#f1f4f2",
           "area": 29186.09
         }
       ]
@@ -138,7 +138,7 @@
         299
       ],
       "mode": "light",
-      "ground": "#f5f4eb",
+      "ground": "#ece5d8",
       "ground_role": "background",
       "one_color": false,
       "device": null,
@@ -148,7 +148,7 @@
           "ids": [
             "block"
           ],
-          "hex": "#1e4a74",
+          "hex": "#3e5a4b",
           "area": 8976.89
         },
         {
@@ -156,7 +156,7 @@
           "ids": [
             "wordmark"
           ],
-          "hex": "#181c21",
+          "hex": "#151e19",
           "area": 20925.16
         }
       ]
@@ -169,7 +169,7 @@
         299
       ],
       "mode": "dark",
-      "ground": "#14181d",
+      "ground": "#161a17",
       "ground_role": "background",
       "one_color": false,
       "device": null,
@@ -179,7 +179,7 @@
           "ids": [
             "block"
           ],
-          "hex": "#6a9fd6",
+          "hex": "#7fa28f",
           "area": 8260.93
         },
         {
@@ -187,7 +187,7 @@
           "ids": [
             "wordmark"
           ],
-          "hex": "#f2f3f5",
+          "hex": "#f1f4f2",
           "area": 20925.16
         }
       ]
@@ -200,7 +200,7 @@
         299
       ],
       "mode": "light",
-      "ground": "#1e4a74",
+      "ground": "#3e5a4b",
       "ground_role": "primary",
       "one_color": true,
       "device": null,
@@ -258,7 +258,7 @@
           "ids": [
             "block"
           ],
-          "hex": "#1e4a74",
+          "hex": "#3e5a4b",
           "area": 4344.22
         }
       ]
@@ -281,7 +281,7 @@
           "ids": [
             "block"
           ],
-          "hex": "#1e4a74",
+          "hex": "#3e5a4b",
           "area": 4339.5
         }
       ]
@@ -304,7 +304,7 @@
           "ids": [
             "block"
           ],
-          "hex": "#1e4a74",
+          "hex": "#3e5a4b",
           "area": 4339.5
         }
       ]
@@ -327,7 +327,7 @@
           "ids": [
             "block"
           ],
-          "hex": "#1e4a74",
+          "hex": "#3e5a4b",
           "area": 4339.5
         }
       ]
@@ -350,7 +350,7 @@
           "ids": [
             "block"
           ],
-          "hex": "#181c21",
+          "hex": "#151e19",
           "area": 4339.5
         }
       ]
@@ -363,7 +363,7 @@
         16
       ],
       "mode": "dark",
-      "ground": "#14181d",
+      "ground": "#161a17",
       "ground_role": "background",
       "one_color": true,
       "device": null,
@@ -373,7 +373,7 @@
           "ids": [
             "block"
           ],
-          "hex": "#f2f3f5",
+          "hex": "#f1f4f2",
           "area": 3988.92
         }
       ]
@@ -396,7 +396,7 @@
           "ids": [
             "block"
           ],
-          "hex": "#181c21",
+          "hex": "#151e19",
           "area": 4339.5
         }
       ]
@@ -409,7 +409,7 @@
         32
       ],
       "mode": "dark",
-      "ground": "#14181d",
+      "ground": "#161a17",
       "ground_role": "background",
       "one_color": true,
       "device": null,
@@ -419,7 +419,7 @@
           "ids": [
             "block"
           ],
-          "hex": "#f2f3f5",
+          "hex": "#f1f4f2",
           "area": 3988.92
         }
       ]
@@ -432,7 +432,7 @@
         512
       ],
       "mode": "light",
-      "ground": "#1e4a74",
+      "ground": "#3e5a4b",
       "ground_role": "primary",
       "one_color": true,
       "device": null,

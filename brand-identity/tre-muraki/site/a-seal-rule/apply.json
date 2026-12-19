@@ -14,22 +14,22 @@
     "primary": "#0073ba"
   },
   "roles": {
-    "background": "#f5f4eb",
+    "background": "#ece5d8",
     "surface": "#ffffff",
-    "surfaceAlt": "#ebeae1",
-    "border": "#d5d3c6",
-    "text": "#181c21",
-    "textMuted": "#51565b",
-    "primary": "#1e4a74",
+    "surfaceAlt": "#e2dbce",
+    "border": "#cec4b2",
+    "text": "#151e19",
+    "textMuted": "#4f5853",
+    "primary": "#3e5a4b",
     "onPrimary": "#ffffff",
     "accent": "#c8362a",
     "onAccent": "#ffffff",
-    "link": "#376b9f",
-    "focus": "#1e4a74",
-    "success": "#097962",
+    "link": "#4d6e5c",
+    "focus": "#3e5a4b",
+    "success": "#2a6416",
     "warning": "#8f5a06",
     "danger": "#b1304e",
-    "info": "#087290"
+    "info": "#196aaf"
   },
   "oldFonts": {
     "display": null,
@@ -197,5 +197,5 @@
     "full": "a-seal-rule/full.png",
     "header": "a-seal-rule/header.png"
   },
-  "appliedAt": "2026-12-19T12:27:24.647Z"
+  "appliedAt": "2026-12-19T13:46:46.044Z"
 }

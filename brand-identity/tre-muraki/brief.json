@@ -1,0 +1,45 @@
+{
+  "schema": "brand-identity/brief@1",
+  "brand": "Tre Muraki",
+  "tagline": "Websites with a person in them.",
+  "site": "https://tremuraki.webflow.io",
+  "languages": [
+    "en"
+  ],
+  "doc_lang": "en",
+  "numbers": true,
+  "components": {
+    "logo": "new",
+    "type": "new",
+    "palette": "refresh"
+  },
+  "sources": {
+    "palette": "source/palette-kept.json"
+  },
+  "sets": 3,
+  "sector": "Brand and web design studio for wellness practices, extending later to independent financial advice",
+  "audience": "Therapists, wellness practices and independent advisors who are tired of looking like every other practice online",
+  "attributes": [
+    "characterful",
+    "classic",
+    "warm"
+  ],
+  "competitors": [
+    "https://monument.tv",
+    "https://www.casamomo.at",
+    "https://sereinwealth.com"
+  ],
+  "axes": [],
+  "copy": {
+    "sentence": {
+      "en": "I build brands and websites that sound like the people behind them, because trust starts when someone feels they've met you."
+    },
+    "nav": [
+      "Work",
+      "Studio",
+      "Services",
+      "Journal"
+    ],
+    "cta": "Start a project"
+  }
+}

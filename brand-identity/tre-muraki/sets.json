@@ -1,0 +1,252 @@
+{
+  "schema": "brand-identity/sets@1",
+  "sets": [
+    {
+      "identity": {
+        "set": {
+          "id": "A",
+          "name": "Seal & Rule",
+          "recommended": true,
+          "mechanism": "A carved seal and a ruled margin: the symbol is cut out of a solid block rather than drawn onto it, the display face is a modern old-style serif cut for screen, and the palette is ink on the studio's own laid-paper cream.",
+          "expression_move": "The carved seal block.",
+          "differs_by": "Monument.tv commits to one oxblood ground with a neo-grotesque at text weight; Casa Momo works on a near-black ground with a butter figure; Serein Wealth leads on clay with a vintage display face. This identity is the only one of the four led by a deep ink blue on cream, and the only one whose mark is a carved personal seal rather than an icon."
+        },
+        "axes": {
+          "warm_cool": -1,
+          "classic_contemporary": -2,
+          "quiet_loud": -1,
+          "friend_authority": 1
+        },
+        "type": {
+          "pairing_mode": "contrast",
+          "display": {
+            "family": "Newsreader",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [400, 500, 600],
+            "location": {"wght": 500, "opsz": 36}
+          },
+          "text": {
+            "family": "Schibsted Grotesk",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [400, 500, 700],
+            "location": {"wght": 400}
+          }
+        },
+        "logo": {
+          "type": "symbol+wordmark",
+          "concept": "A seal block with the tree character of the founder's surname cut clean out of it, one corner chamfered where a carver's blade would leave the stone.",
+          "symbol": "logo/symbol.svg",
+          "wordmark": {"text": "Tre Muraki", "case": "as-is", "tracking": -8},
+          "colors": {"block": "primary"},
+          "defect": "At 16-32 px the cut read as a Latin cross: the crossbar sat at mid-height and the two diagonals were too short and too light to survive. The bar has moved into the upper third, the stem now runs the full height, and the diagonals are heavier and reach the lower corners.",
+          "tags": ["negative-space"],
+          "lockup": {"symbol_scale": 1.15}
+        },
+        "palette_build": {
+          "strategy": "mono",
+          "light_bg": "#f5f4eb",
+          "dark_bg": "#14181d",
+          "neutral_chroma": 0.012
+        },
+        "card": {"ground": "light"},
+        "defaults_used": [
+          {
+            "id": "cream-ground",
+            "why": "site extract measured #f5f4eb as the existing ground on tremuraki.webflow.io at 0.97 confidence and 2.0 area share; the palette state is refresh, so this ground is a kept asset rather than a chosen warm neutral."
+          },
+          {
+            "id": "navy-primary",
+            "why": "site extract measured #0073ba (OKLCH H246) as the only chromatic colour on the current site; #1e4a74 is that hue darkened, at dE2000 15.4 from it, which is evolution distance on a refresh rather than a finance-sector reflex. No gold or brass accompanies it."
+          },
+          {
+            "id": "logo-negative-space",
+            "why": "a hanko is cut, not printed: the removed material is the object being referenced, and the brand's name-stamp exists physically. The mark survives as a filled block if the cut is closed, so the idea does not depend on the reading."
+          }
+        ],
+        "rationale": [
+          {"claim": "The cream ground is the current site's measured background #f5f4eb (0.97 confidence).", "evidence": "measured"},
+          {"claim": "Deep ink blue #1e4a74 clears all three reference primaries by dE2000 30.8 or more.", "evidence": "measured"},
+          {"claim": "Newsreader and Schibsted Grotesk both pass licence, English coverage and tabular-figure gates with no warnings.", "evidence": "measured"},
+          {"claim": "An old-style serif display is an empty cell against the three references, which use neo-grotesque, geometric sans and vintage display for headings.", "evidence": "measured"},
+          {"claim": "A carved seal reads as classic without a period costume, which suits a studio that wants classic bones and modern hands.", "evidence": "judgement"}
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Ink on Laid Paper",
+        "direction": "One hue: a deep ink blue carried from the current site's only chromatic colour, on the cream that site already uses.",
+        "brand": [
+          {"id": "brand-1", "hex": "#1e4a74"},
+          {"id": "brand-2", "hex": "#4a7ba7"}
+        ]
+      },
+      "symbol_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"10,10 90,10 90,76 76,90 10,90\" data-color=\"primary\"/><rect id=\"stem\" x=\"44\" y=\"18\" width=\"12\" height=\"64\" data-op=\"subtract\"/><rect id=\"bar\" x=\"20\" y=\"28\" width=\"60\" height=\"11\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"44,37 44,49 29,75 19,68\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"56,37 56,49 71,75 81,68\" data-op=\"subtract\"/></svg>",
+      "symbol_small_svg": "<svg viewBox=\"0 0 100 100\"><polygon id=\"block\" points=\"8,8 92,8 92,76 76,92 8,92\" data-color=\"primary\"/><rect id=\"stem\" x=\"42\" y=\"16\" width=\"16\" height=\"68\" data-op=\"subtract\"/><rect id=\"bar\" x=\"18\" y=\"26\" width=\"64\" height=\"14\" data-op=\"subtract\"/><polygon id=\"branch-left\" points=\"42,38 42,52 26,78 14,70\" data-op=\"subtract\"/><polygon id=\"branch-right\" points=\"58,38 58,52 74,78 86,70\" data-op=\"subtract\"/></svg>",
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    },
+    {
+      "identity": {
+        "set": {
+          "id": "B",
+          "name": "Two Rooms",
+          "recommended": false,
+          "mechanism": "Two rooms sharing a wall: the studio's work and its financial practice drawn as overlapping squares, in one bookish serif that does both headline and body.",
+          "expression_move": "The moss and amber palette.",
+          "differs_by": "All three reference sites lead on a warm red to brown: Monument.tv oxblood, Casa Momo a clay accent, Serein Wealth clay. This identity leads on moss green, empty on that shelf, and reads in a serif where all three use a sans."
+        },
+        "axes": {
+          "warm_cool": 2,
+          "friend_authority": -2,
+          "classic_contemporary": 0,
+          "quiet_loud": 0
+        },
+        "type": {
+          "pairing_mode": "single-family",
+          "display": {
+            "family": "Faustina",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [500, 600, 700],
+            "location": {"wght": 600}
+          },
+          "text": {
+            "family": "Faustina",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [400, 500, 600],
+            "location": {"wght": 400}
+          }
+        },
+        "logo": {
+          "type": "wordmark",
+          "concept": "The name set in the studio's bookish serif, with the dot of the i replaced by a small square room, and a two-square mark standing in at small sizes.",
+          "symbol": null,
+          "wordmark": {"text": "Tre Muraki", "case": "as-is", "tracking": -14},
+          "colors": {},
+          "defect": "The square dot was placed by guess and landed on the T, where it read as a diacritic and made the name look misspelled. It is now positioned from the measured glyph map, on the i of Muraki, centred on that letter's stem.",
+          "tags": ["abstract-geometric"],
+          "lockup": {"symbol_scale": 1.0}
+        },
+        "palette_build": {
+          "strategy": "analogous",
+          "light_bg": "#ede7d9",
+          "dark_bg": "#1b1d16",
+          "neutral_chroma": 0.018
+        },
+        "card": {"ground": "light"},
+        "defaults_used": [
+          {
+            "id": "cream-ground",
+            "why": "the stone ground #ede7d9 continues the measured #f5f4eb of the current site under a refresh brief; it is warmed and dropped in lightness so the moss signature has somewhere to sit."
+          },
+          {
+            "id": "gold-brass-accent",
+            "why": "the competitor map leaves no room in the warm red-orange band: every clay and persimmon tested measured dE2000 7.4 to 9.5 against Casa Momo's accent and 12.0 against Serein Wealth. Amber #d99a16 is where the accent had to move up-hue to clear dE 20, not a chosen brass."
+          }
+        ],
+        "rationale": [
+          {"claim": "Moss #46552f clears the nearest reference primary by dE2000 30.1.", "evidence": "measured"},
+          {"claim": "Amber #d99a16 clears Casa Momo's accent by dE2000 21.1, where persimmon measured 9.0 and wheat 6.0.", "evidence": "measured"},
+          {"claim": "Faustina passes licence, coverage and tabular-figure gates with no warnings.", "evidence": "measured"},
+          {"claim": "Green with a yellow partner is among the directions rated harmonious in the colour literature.", "evidence": "strong"},
+          {"claim": "A single serif family doing both roles reads as a letter rather than a website, which suits a practice that wants to sound like a person.", "evidence": "judgement"},
+          {"claim": "The two-squares mark states the one-brand-two-rooms strategy from the brief rather than illustrating the category.", "evidence": "judgement"}
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Moss and Amber",
+        "direction": "Moss signature with a sage mid-tone and a small amber accent, on warm stone.",
+        "brand": [
+          {"id": "brand-1", "hex": "#46552f"},
+          {"id": "brand-2", "hex": "#8fa37a"},
+          {"id": "brand-3", "hex": "#d99a16"}
+        ]
+      },
+      "symbol_svg": null,
+      "symbol_small_svg": "<svg viewBox=\"0 0 100 100\"><rect id=\"room-a\" x=\"8\" y=\"18\" width=\"52\" height=\"52\" data-color=\"primary\"/><rect id=\"room-b\" x=\"40\" y=\"34\" width=\"52\" height=\"52\" data-color=\"accent\"/></svg>",
+      "wordmark_detail_svg": "<svg viewBox=\"0 0 100 100\"><rect id=\"room-dot\" data-glyph=\"10\" x=\"688.2\" y=\"-4\" width=\"23\" height=\"23\" data-op=\"union\"/></svg>",
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    },
+    {
+      "identity": {
+        "set": {
+          "id": "C",
+          "name": "Landmark",
+          "recommended": false,
+          "mechanism": "A cut stone inscription at architectural scale: the monogram is letterform, not picture, the display face is a grotesque widened rather than condensed, and figures are set in a monospace so dates and numbers line up like a plaque.",
+          "expression_move": "The wordmark at inscription scale.",
+          "differs_by": "Monument.tv reaches cinematic scale by condensing a neo-grotesque; Casa Momo and Serein Wealth both stay at editorial scale on light or butter grounds. This identity widens instead of condensing, works on a petrol ground none of the three occupies, and signals in teal, which is empty on that shelf by dE2000 28.8."
+        },
+        "axes": {
+          "warm_cool": -1,
+          "classic_contemporary": 1,
+          "quiet_loud": 2,
+          "friend_authority": 1
+        },
+        "type": {
+          "pairing_mode": "data-face",
+          "display": {
+            "family": "Archivo",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [700, 800, 900],
+            "location": {"wght": 900, "wdth": 125}
+          },
+          "text": {
+            "family": "IBM Plex Mono",
+            "source": "google",
+            "license": "OFL-1.1",
+            "weights": [400, 500, 600],
+            "location": {}
+          }
+        },
+        "logo": {
+          "type": "monogram",
+          "concept": "The founder's initials cut straight from the widened grotesque and set tight, so the pair reads as an inscription in the wall rather than an icon in a box.",
+          "symbol": null,
+          "wordmark": {"text": "Tre Muraki", "case": "upper", "tracking": 20},
+          "monogram": {"letters": "TM"},
+          "colors": {},
+          "defect": "The bright signal teal measured 2.51:1 against the light ground, under the 3:1 practice for a mark, so the lockup was only legible on the dark ground. The deep petrol teal is now the primary at 6.89:1 on light, and the bright teal has become the accent it was always meant to be on the dark ground.",
+          "tags": ["letterform"],
+          "lockup": {"symbol_scale": 1.0}
+        },
+        "palette_build": {
+          "strategy": "mono",
+          "light_bg": "#edf1f1",
+          "dark_bg": "#0e1d20",
+          "neutral_chroma": 0.014
+        },
+        "card": {"ground": "dark"},
+        "defaults_used": [],
+        "rationale": [
+          {"claim": "Deep petrol teal #10595c clears the nearest reference colour by dE2000 26.3, and the bright signal #1fa7a7 by 28.8; the hue sector is empty on that shelf.", "evidence": "measured"},
+          {"claim": "The two teals are complementary by ground: #10595c reads at 6.89:1 on the light ground and #1fa7a7 at 5.88:1 on the petrol ground.", "evidence": "measured"},
+          {"claim": "Archivo and IBM Plex Mono both pass licence, coverage and tabular-figure gates with no warnings.", "evidence": "measured"},
+          {"claim": "This set carries no item from the measured AI-default list: no Fraunces, no Inter, no cream ground, no terracotta, no gold, no circle container, no local nod. Its light ground is a cool off-white so the set stays clear of the cream cluster the other two inherit.", "evidence": "measured"},
+          {"claim": "A light warm figure on a dark cool ground is among the directions rated harmonious in the colour literature.", "evidence": "strong"},
+          {"claim": "Widening a grotesque rather than condensing it reaches scale without arriving at the same place as a condensed-type reference.", "evidence": "judgement"},
+          {"claim": "A monospace text face costs reading comfort in long copy; it is chosen here because the brief's figures matter and the copy is short.", "evidence": "judgement"}
+        ]
+      },
+      "palette": {
+        "schema": "brand-identity/palette@1",
+        "name": "Petrol and Signal",
+        "direction": "A petrol ground with a warm paper figure and one teal signal that does all the pointing.",
+        "brand": [
+          {"id": "brand-1", "hex": "#10595c"},
+          {"id": "brand-2", "hex": "#1fa7a7"}
+        ]
+      },
+      "symbol_svg": null,
+      "symbol_small_svg": null,
+      "app_icon_svg": null,
+      "misuse_svgs": null
+    }
+  ]
+}

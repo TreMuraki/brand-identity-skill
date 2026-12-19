@@ -1,0 +1,121 @@
+{
+ "units": "wordmark: cap height 100, cap top y=0, baseline y=100, x from the pen origin; index = data-glyph",
+ "text": "TRE MURAKI",
+ "glyphs": [
+  {
+   "index": 1,
+   "char": "T",
+   "x0": 3.34,
+   "x1": 124.13,
+   "pen_x": 0.0,
+   "advance": 127.47,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": []
+  },
+  {
+   "index": 2,
+   "char": "R",
+   "x0": 141.13,
+   "x1": 263.81,
+   "pen_x": 130.38,
+   "advance": 137.06,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": []
+  },
+  {
+   "index": 3,
+   "char": "E",
+   "x0": 281.1,
+   "x1": 389.1,
+   "pen_x": 270.35,
+   "advance": 125.0,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": []
+  },
+  {
+   "index": 4,
+   "char": " ",
+   "x0": null,
+   "x1": null,
+   "pen_x": 398.26,
+   "advance": 42.15,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": []
+  },
+  {
+   "index": 5,
+   "char": "M",
+   "x0": 454.07,
+   "x1": 603.78,
+   "pen_x": 443.31,
+   "advance": 171.22,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": [
+    [
+     454.07,
+     487.79
+    ]
+   ]
+  },
+  {
+   "index": 6,
+   "char": "U",
+   "x0": 628.2,
+   "x1": 750.44,
+   "pen_x": 617.44,
+   "advance": 143.75,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": []
+  },
+  {
+   "index": 7,
+   "char": "R",
+   "x0": 774.85,
+   "x1": 897.53,
+   "pen_x": 764.1,
+   "advance": 137.06,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": []
+  },
+  {
+   "index": 8,
+   "char": "A",
+   "x0": 905.23,
+   "x1": 1041.57,
+   "pen_x": 904.07,
+   "advance": 138.66,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": []
+  },
+  {
+   "index": 9,
+   "char": "K",
+   "x0": 1056.4,
+   "x1": 1186.34,
+   "pen_x": 1045.64,
+   "advance": 143.6,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": []
+  },
+  {
+   "index": 10,
+   "char": "I",
+   "x0": 1202.91,
+   "x1": 1238.81,
+   "pen_x": 1192.15,
+   "advance": 57.41,
+   "cap_top": 0,
+   "baseline": 100,
+   "stems": []
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+  "schema": "brand-identity/extract@1",
+  "url": "https://tremuraki.webflow.io/",
+  "requestedUrl": "https://tremuraki.webflow.io/",
+  "extractedAt": "2026-12-19T11:52:25.886Z",
+  "rolesAreProposal": true,
+  "note": "Roles are a proposal measured from the rendered page. Confirm them with the user (fix by editing \"roles\"), then set \"rolesConfirmed\": true.",
+  "strategy": "computed",
+  "roles": {
+    "background": "#f5f4eb",
+    "text": "#000000",
+    "textMuted": "#333333",
+    "primary": "#0073ba"
+  },
+  "roleDetails": {
+    "background": {
+      "hex": "#f5f4eb",
+      "confidence": 0.97,
+      "level": "high",
+      "method": "largest painted background area",
+      "elements": 2,
+      "share": 1,
+      "alternatives": []
+    },
+    "text": {
+      "hex": "#000000",
+      "confidence": 0.93,
+      "level": "high",
+      "method": "body copy on the page ground (chars x size x contrast)",
+      "elements": 10,
+      "share": 0.86,
+      "alternatives": [
+        {
+          "hex": "#333333",
+          "share": 0.09,
+          "elements": 3
+        },
+        {
+          "hex": "#0073ba",
+          "share": 0.05,
+          "elements": 3
+        }
+      ]
+    },
+    "textMuted": {
+      "hex": "#333333",
+      "confidence": 0.76,
+      "level": "high",
+      "method": "second neutral copy colour between text and background",
+      "elements": 3,
+      "share": 1,
+      "alternatives": []
+    },
+    "primary": {
+      "hex": "#0073ba",
+      "confidence": 0.15,
+      "level": "low",
+      "method": "fallback: heaviest chromatic colour",
+      "elements": 0,
+      "share": 0,
+      "corroboration": [],
+      "alternatives": []
+    }
+  },
+  "extraRoles": {},
+  "missingRoles": [
+    "surface",
+    "surfaceAlt",
+    "border",
+    "onPrimary",
+    "accent",
+    "onAccent",
+    "link",
+    "focus",
+    "success",
+    "warning",
+    "danger",
+    "info"
+  ],
+  "confirm": [
+    "primary #0073ba (low, fallback: heaviest chromatic colour)"
+  ],
+  "notes": [
+    "site has no dark scheme; dark previews recolour the light page with the palette's dark roles"
+  ],
+  "contrast": {
+    "text/background": 19.02,
+    "textMuted/background": 11.44,
+    "primary/background": 4.57
+  },
+  "palette": [
+    {
+      "hex": "#f5f4eb",
+      "oklch": "oklch(96.5% 0.012 101)",
+      "score": 608.84,
+      "areaShare": 1.9998,
+      "uses": {
+        "bg": 7890525,
+        "text": 0,
+        "border": 0,
+        "svg": 0,
+        "gradient": 0
+      },
+      "elements": 2,
+      "roles": [
+        "background"
+      ]
+    },
+    {
+      "hex": "#000000",
+      "oklch": "oklch(0.0% 0.000 0)",
+      "score": 65.49,
+      "areaShare": 0,
+      "uses": {
+        "bg": 0,
+        "text": 991,
+        "border": 7982,
+        "svg": 0,
+        "gradient": 0
+      },
+      "elements": 25,
+      "roles": [
+        "text"
+      ]
+    },
+    {
+      "hex": "#333333",
+      "oklch": "oklch(32.1% 0.000 90)",
+      "score": 7.28,
+      "areaShare": 0,
+      "uses": {
+        "bg": 0,
+        "text": 146,
+        "border": 0,
+        "svg": 0,
+        "gradient": 0
+      },
+      "elements": 8,
+      "roles": [
+        "textMuted"
+      ]
+    },
+    {
+      "hex": "#0073ba",
+      "oklch": "oklch(53.9% 0.140 246)",
+      "score": 4.26,
+      "areaShare": 0,
+      "uses": {
+        "bg": 0,
+        "text": 85,
+        "border": 0,
+        "svg": 0,
+        "gradient": 0
+      },
+      "elements": 4,
+      "roles": [
+        "primary"
+      ]
+    }
+  ],
+  "tokens": {
+    "count": 2,
+    "used": 1,
+    "items": {
+      "--white": {
+        "value": "#ffffff",
+        "hex": "#ffffff",
+        "alpha": 1,
+        "usedAs": {},
+        "roles": []
+      },
+      "--black": {
+        "value": "#000000",
+        "hex": "#000000",
+        "alpha": 1,
+        "usedAs": {
+          "shadow": 1,
+          "background": 1,
+          "text": 1
+        },
+        "roles": [
+          "text"
+        ]
+      }
+    }
+  },
+  "rolesDark": null,
+  "roleDetailsDark": null,
+  "fonts": {
+    "body": "Lexend, sans-serif",
+    "paragraph": null,
+    "heading": null,
+    "button": "Lexend, sans-serif",
+    "code": null,
+    "loaded": [
+      "Lexend 300 normal",
+      "Lexend 400 normal",
+      "Lexend 600 normal",
+      "Lexend 700 normal"
+    ],
+    "roles": {
+      "text": {
+        "family": "Lexend",
+        "stack": "Lexend, sans-serif",
+        "weight": 400,
+        "selectors": [
+          "div.linetext",
+          "div.modtitle",
+          "div.paragraph",
+          "a.nav-link",
+          "span",
+          "a.modbutton",
+          "span.titlecol",
+          "span.text-span"
+        ]
+      }
+    },
+    "files": []
+  },
+  "logo": {
+    "kind": "text",
+    "tag": "div",
+    "src": null,
+    "score": 6,
+    "box": {
+      "x": 139,
+      "y": 24,
+      "w": 81.484375,
+      "h": 16
+    },
+    "file": "logo.png"
+  },
+  "favicon": "https://cdn.prod.website-files.com/64c9ca6cb0ddc119641072d6/66e9f8f9f61d2b6ed1962f1c_Favicon%20Icon.png",
+  "signals": {
+    "lang": null,
+    "themeColor": null,
+    "colorScheme": null,
+    "darkModeSupport": false
+  },
+  "untrusted_text": {
+    "title": "Home | Tre Muraki",
+    "description": "Explore Tre Muraki's portfolio, a seasoned product designer with expertise in web design, mobile optimization, and user-centered solutions. Discover case studies showcasing impactful design projects that drive engagement and business growth.",
+    "siteName": null,
+    "h1": [],
+    "headings": [],
+    "nav": [],
+    "logo_alt": null,
+    "logo_text": "Tre Muraki",
+    "generator": "Webflow",
+    "font_families": [
+      "Lexend",
+      "sans-serif"
+    ],
+    "final_url": "https://tremuraki.webflow.io/"
+  },
+  "shots": {
+    "desktop": "current/desktop.png",
+    "mobile": "current/mobile.png",
+    "full": "current/full.png",
+    "header": "current/header.png"
+  },
+  "imagePalette": [
+    {
+      "hex": "#f5f4eb",
+      "share": 0.526
+    },
+    {
+      "hex": "#dcdcdc",
+      "share": 0.435
+    },
+    {
+      "hex": "#849cab",
+      "share": 0.017
+    },
+    {
+      "hex": "#e9e8e3",
+      "share": 0.01
+    },
+    {
+      "hex": "#484847",
+      "share": 0.01
+    },
+    {
+      "hex": "#dde4e1",
+      "share": 0.002
+    }
+  ],
+  "status": "ok"
+}

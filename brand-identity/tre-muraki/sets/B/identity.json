@@ -1,0 +1,446 @@
+{
+  "schema": "brand-identity/identity@1",
+  "brand": {
+    "name": "Tre Muraki",
+    "tagline": "Websites with a person in them.",
+    "languages": [
+      "en"
+    ],
+    "doc_lang": "en",
+    "sector": "Brand and web design studio for wellness practices, extending later to independent financial advice",
+    "numbers": true,
+    "copy": {
+      "sentence": {
+        "en": "I build brands and websites that sound like the people behind them, because trust starts when someone feels they've met you."
+      },
+      "nav": [
+        "Work",
+        "Studio",
+        "Services",
+        "Journal"
+      ],
+      "cta": "Start a project"
+    }
+  },
+  "components": {
+    "logo": {
+      "mode": "new",
+      "status": "proposed",
+      "source": null,
+      "sha256": null
+    },
+    "type": {
+      "mode": "new",
+      "status": "proposed",
+      "source": null,
+      "sha256": null
+    },
+    "palette": {
+      "mode": "refresh",
+      "status": "proposed",
+      "source": "source/palette-kept.json",
+      "sha256": null
+    }
+  },
+  "derived": [
+    {
+      "file": "card.png",
+      "requires": [
+        "logo",
+        "type",
+        "palette"
+      ],
+      "inputs_sha256": "f34b085152c75720d7fad8e298720eccbf6dbdfda9ac294ba49ae0493998be33"
+    }
+  ],
+  "audit": {
+    "schema": "brand-identity/audit@1",
+    "passed": true,
+    "counts": {
+      "gate": 0,
+      "warn": 6,
+      "info": 11
+    },
+    "findings": [
+      {
+        "id": "palette.contrast.light.accent-on-background",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 2.22,
+        "threshold": 3.0,
+        "message": "light: accent #8fa37a on background #ede7d9 is 2.22:1, below 3.0:1 (accent fill against the page (needs a label or border if lower); WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.light.accent",
+          "from": "#8fa37a",
+          "to": "#748661",
+          "how": "use accent-600 (same scale)",
+          "ratio_after": 3.2
+        },
+        "roles": [
+          "light.accent",
+          "light.background"
+        ]
+      },
+      {
+        "id": "palette.contrast.light.link-on-text",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 2.11,
+        "threshold": 3.0,
+        "message": "light: link #46552f on text #1b1d17 is 2.11:1, below 3.0:1 (links distinguishable from body text without underline (WCAG G183); WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.light.link",
+          "from": "#46552f",
+          "to": "#6e8153",
+          "how": "use primary-600 (same scale)",
+          "ratio_after": 3.99
+        },
+        "roles": [
+          "light.link",
+          "light.text"
+        ]
+      },
+      {
+        "id": "palette.distinct.dark.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 2.36,
+        "threshold": 10.0,
+        "message": "dark: primary #8b9f6f and accent #8fa37a are only CIEDE2000 2.4 apart; users may read one as the other",
+        "suggested_fix": {
+          "change": "modes.dark.primary",
+          "from": "#8b9f6f",
+          "to": "#728556",
+          "how": "darken by OKLCH L -0.08, same hue"
+        },
+        "roles": [
+          "dark.primary",
+          "dark.accent"
+        ]
+      },
+      {
+        "id": "palette.cvd.dark.protan.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 2.32,
+        "threshold": 10.0,
+        "message": "dark: primary and accent collapse to CIEDE2000 2.3 for protanopia (#a4996c vs #a79d77)",
+        "suggested_fix": {
+          "change": "modes.dark.accent",
+          "from": "#8fa37a",
+          "to": "#acc197",
+          "how": "never carry meaning by colour alone (icon/label); or lighten by OKLCH L +0.09, same hue"
+        },
+        "roles": [
+          "dark.primary",
+          "dark.accent"
+        ]
+      },
+      {
+        "id": "palette.cvd.dark.deutan.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 2.47,
+        "threshold": 10.0,
+        "message": "dark: primary and accent collapse to CIEDE2000 2.5 for deutanopia (#a19871 vs #a49c7c)",
+        "suggested_fix": {
+          "change": "modes.dark.accent",
+          "from": "#8fa37a",
+          "to": "#acc197",
+          "how": "never carry meaning by colour alone (icon/label); or lighten by OKLCH L +0.09, same hue"
+        },
+        "roles": [
+          "dark.primary",
+          "dark.accent"
+        ]
+      },
+      {
+        "id": "palette.cvd.dark.tritan.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 1.36,
+        "threshold": 10.0,
+        "message": "dark: primary and accent collapse to CIEDE2000 1.4 for tritanopia (#92999c vs #959da1)",
+        "suggested_fix": {
+          "change": "modes.dark.accent",
+          "from": "#8fa37a",
+          "to": "#aec398",
+          "how": "never carry meaning by colour alone (icon/label); or lighten by OKLCH L +0.10, same hue"
+        },
+        "roles": [
+          "dark.primary",
+          "dark.accent"
+        ]
+      },
+      {
+        "id": "palette.contrast.light.border-on-background",
+        "component": "palette",
+        "severity": "info",
+        "measured": 1.38,
+        "threshold": 3.0,
+        "message": "light: border #cfc6b3 on background #ede7d9 is 1.38:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.light.border",
+          "from": "#cfc6b3",
+          "to": "#8c8372",
+          "how": "darken by OKLCH L -0.21, same hue",
+          "ratio_after": 3.04
+        },
+        "roles": [
+          "light.border",
+          "light.background"
+        ]
+      },
+      {
+        "id": "palette.contrast.dark.link-on-text",
+        "component": "palette",
+        "severity": "info",
+        "measured": 2.59,
+        "threshold": 3.0,
+        "message": "dark: link #8b9f6f on text #f3f3f1 is 2.59:1, below 3.0:1 (underline links in dark mode (WCAG G183: without underline a link needs 3:1 against body text); WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.dark.link",
+          "from": "#8b9f6f",
+          "to": "#6e8153",
+          "how": "use primary-600 (same scale)",
+          "ratio_after": 3.84
+        },
+        "roles": [
+          "dark.link",
+          "dark.text"
+        ]
+      },
+      {
+        "id": "palette.contrast.dark.border-on-background",
+        "component": "palette",
+        "severity": "info",
+        "measured": 2.29,
+        "threshold": 3.0,
+        "message": "dark: border #545650 on background #1b1d16 is 2.29:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.dark.border",
+          "from": "#545650",
+          "to": "#72746e",
+          "how": "use neutral-500 (same scale)",
+          "ratio_after": 3.6
+        },
+        "roles": [
+          "dark.border",
+          "dark.background"
+        ]
+      },
+      {
+        "id": "palette.structure.lightness-range",
+        "component": "palette",
+        "severity": "info",
+        "measured": [
+          34.0,
+          68.0
+        ],
+        "threshold": [
+          30,
+          85
+        ],
+        "message": "no brand/action colour is very light (L* >= 85) and none is very dark (L* <= 30); the neutrals carry the extremes, which is fine for most identities",
+        "suggested_fix": null,
+        "roles": [
+          "brand",
+          "light.primary",
+          "light.accent"
+        ]
+      },
+      {
+        "id": "palette.gamut.brand-3",
+        "component": "palette",
+        "severity": "info",
+        "measured": 0.97,
+        "threshold": 0.9,
+        "message": "#d99a16 sits at the sRGB gamut edge (97% of max chroma); vivid colours like this often fall outside CMYK process gamut: specify Lab D50 + tolerance, check with the printer, consider a spot colour",
+        "suggested_fix": null,
+        "roles": [
+          "brand-3"
+        ]
+      },
+      {
+        "id": "palette.structure.greyscale.brand-2-brand-3",
+        "component": "palette",
+        "severity": "info",
+        "measured": 3.4,
+        "threshold": 15.0,
+        "message": "#8fa37a and #d99a16 differ by only Delta L* 3.4; side by side in a logo they merge in greyscale/one-colour print",
+        "suggested_fix": null,
+        "roles": [
+          "brand-2",
+          "brand-3"
+        ]
+      },
+      {
+        "id": "type.display+text.coverage.en_Latn.extended",
+        "component": "type",
+        "severity": "info",
+        "measured": "101/102",
+        "threshold": "100% auxiliary + punctuation",
+        "message": "Faustina lacks English auxiliary/punctuation characters: ʻ",
+        "suggested_fix": "fine if the brand never writes them (loanwords, names); else another family"
+      },
+      {
+        "id": "type.display+text.web-weight",
+        "component": "type",
+        "severity": "info",
+        "measured": 22,
+        "threshold": null,
+        "message": "Faustina: ~22 KB WOFF2 for the brief's characters (one variable file, all weights; estimate)",
+        "suggested_fix": null
+      },
+      {
+        "id": "logo.light-swap",
+        "component": "logo",
+        "severity": "info",
+        "measured": 2.22,
+        "threshold": null,
+        "message": "favicon-16: accent #8fa37a is 2.22:1 on #ede7d9; drawn in the light text colour #1b1d17 (a colour stays only where it reads)",
+        "suggested_fix": null,
+        "roles": [
+          "accent"
+        ]
+      },
+      {
+        "id": "logo.light-swap",
+        "component": "logo",
+        "severity": "info",
+        "measured": 2.22,
+        "threshold": null,
+        "message": "favicon-32: accent #8fa37a is 2.22:1 on #ede7d9; drawn in the light text colour #1b1d17 (a colour stays only where it reads)",
+        "suggested_fix": null,
+        "roles": [
+          "accent"
+        ]
+      },
+      {
+        "id": "logo.light-swap",
+        "component": "logo",
+        "severity": "info",
+        "measured": 2.22,
+        "threshold": null,
+        "message": "favicon-48: accent #8fa37a is 2.22:1 on #ede7d9; drawn in the light text colour #1b1d17 (a colour stays only where it reads)",
+        "suggested_fix": null,
+        "roles": [
+          "accent"
+        ]
+      }
+    ],
+    "defaults": {
+      "matched": [
+        "cream-ground",
+        "gold-brass-accent"
+      ]
+    }
+  },
+  "palette": "palette.json",
+  "set": {
+    "id": "B",
+    "name": "Two Rooms",
+    "recommended": false,
+    "mechanism": "Two rooms sharing a wall: the studio's work and its financial practice drawn as overlapping squares, in one bookish serif that does both headline and body.",
+    "expression_move": "The moss and amber palette.",
+    "differs_by": "All three reference sites lead on a warm red to brown: Monument.tv oxblood, Casa Momo a clay accent, Serein Wealth clay. This identity leads on moss green, empty on that shelf, and reads in a serif where all three use a sans."
+  },
+  "axes": {
+    "warm_cool": 2,
+    "friend_authority": -2,
+    "classic_contemporary": 0,
+    "quiet_loud": 0
+  },
+  "type": {
+    "pairing_mode": "single-family",
+    "display": {
+      "family": "Faustina",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+        500,
+        600,
+        700
+      ],
+      "location": {
+        "wght": 600
+      }
+    },
+    "text": {
+      "family": "Faustina",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "location": {
+        "wght": 400
+      }
+    }
+  },
+  "logo": {
+    "type": "wordmark",
+    "concept": "The name set in the studio's bookish serif, with the dot of the i replaced by a small square room, and a two-square mark standing in at small sizes.",
+    "symbol": null,
+    "wordmark": {
+      "text": "Tre Muraki",
+      "case": "as-is",
+      "tracking": -14
+    },
+    "colors": {},
+    "defect": "The square dot was placed by guess and landed on the T, where it read as a diacritic and made the name look misspelled. It is now positioned from the measured glyph map, on the i of Muraki, centred on that letter's stem.",
+    "tags": [
+      "abstract-geometric"
+    ],
+    "lockup": {
+      "symbol_scale": 1.0
+    }
+  },
+  "palette_build": {
+    "strategy": "analogous",
+    "light_bg": "#ede7d9",
+    "dark_bg": "#1b1d16",
+    "neutral_chroma": 0.018
+  },
+  "card": {
+    "ground": "light"
+  },
+  "defaults_used": [
+    {
+      "id": "cream-ground",
+      "why": "the stone ground #ede7d9 continues the measured #f5f4eb of the current site under a refresh brief; it is warmed and dropped in lightness so the moss signature has somewhere to sit."
+    },
+    {
+      "id": "gold-brass-accent",
+      "why": "the competitor map leaves no room in the warm red-orange band: every clay and persimmon tested measured dE2000 7.4 to 9.5 against Casa Momo's accent and 12.0 against Serein Wealth. Amber #d99a16 is where the accent had to move up-hue to clear dE 20, not a chosen brass."
+    }
+  ],
+  "rationale": [
+    {
+      "claim": "Moss #46552f clears the nearest reference primary by dE2000 30.1.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "Amber #d99a16 clears Casa Momo's accent by dE2000 21.1, where persimmon measured 9.0 and wheat 6.0.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "Faustina passes licence, coverage and tabular-figure gates with no warnings.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "Green with a yellow partner is among the directions rated harmonious in the colour literature.",
+      "evidence": "strong"
+    },
+    {
+      "claim": "A single serif family doing both roles reads as a letter rather than a website, which suits a practice that wants to sound like a person.",
+      "evidence": "judgement"
+    },
+    {
+      "claim": "The two-squares mark states the one-brand-two-rooms strategy from the brief rather than illustrating the category.",
+      "evidence": "judgement"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "brand-identity/audit@1",
+  "findings": [
+    {
+      "id": "logo.light-swap",
+      "component": "logo",
+      "severity": "info",
+      "measured": 2.22,
+      "threshold": null,
+      "message": "favicon-16: accent #8fa37a is 2.22:1 on #ede7d9; drawn in the light text colour #1b1d17 (a colour stays only where it reads)",
+      "suggested_fix": null,
+      "roles": [
+        "accent"
+      ]
+    },
+    {
+      "id": "logo.light-swap",
+      "component": "logo",
+      "severity": "info",
+      "measured": 2.22,
+      "threshold": null,
+      "message": "favicon-32: accent #8fa37a is 2.22:1 on #ede7d9; drawn in the light text colour #1b1d17 (a colour stays only where it reads)",
+      "suggested_fix": null,
+      "roles": [
+        "accent"
+      ]
+    },
+    {
+      "id": "logo.light-swap",
+      "component": "logo",
+      "severity": "info",
+      "measured": 2.22,
+      "threshold": null,
+      "message": "favicon-48: accent #8fa37a is 2.22:1 on #ede7d9; drawn in the light text colour #1b1d17 (a colour stays only where it reads)",
+      "suggested_fix": null,
+      "roles": [
+        "accent"
+      ]
+    }
+  ]
+}

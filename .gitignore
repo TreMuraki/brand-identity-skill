@@ -13,3 +13,6 @@ e2e.json
 
 # internal research, reviews and specs (kept out of the public repo)
 internal/
+
+# brand-identity pipeline build cache
+brand-identity/*/.cache/

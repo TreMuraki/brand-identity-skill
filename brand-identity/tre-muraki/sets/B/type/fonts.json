@@ -1,0 +1,28 @@
+{
+  "display": {
+    "family": "Faustina",
+    "file": "/root/.cache/brand-identity/fonts/instances/Faustina-d0560bfc577d868a.ttf",
+    "location": {
+      "wght": 600
+    },
+    "weights": [
+      500,
+      600,
+      700
+    ],
+    "features": []
+  },
+  "text": {
+    "family": "Faustina",
+    "file": "/root/.cache/brand-identity/fonts/instances/Faustina-4de33eae3b7230b4.ttf",
+    "location": {
+      "wght": 400
+    },
+    "weights": [
+      400,
+      500,
+      600
+    ],
+    "features": []
+  }
+}

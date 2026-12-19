@@ -1,0 +1,50 @@
+{
+ "units": "symbol grid 0..100; index = position in data-glyphs (1-based)",
+ "monogram": [
+  {
+   "id": "monogram",
+   "glyphs": [
+    {
+     "index": 1,
+     "char": "T",
+     "x0": -29.69,
+     "x1": 37.95,
+     "cap_top": 22.0,
+     "baseline": 78.0,
+     "stems": [
+      [
+       -5.92,
+       14.19
+      ]
+     ],
+     "pen_x": -31.56,
+     "advance": 71.38
+    },
+    {
+     "index": 2,
+     "char": "M",
+     "x0": 45.85,
+     "x1": 129.69,
+     "cap_top": 22.0,
+     "baseline": 78.0,
+     "stems": [
+      [
+       45.85,
+       64.73
+      ],
+      [
+       70.51,
+       103.81
+      ],
+      [
+       109.58,
+       129.69
+      ]
+     ],
+     "pen_x": 39.83,
+     "advance": 95.88
+    }
+   ]
+  }
+ ]
+}

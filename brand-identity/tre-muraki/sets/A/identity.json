@@ -1,0 +1,476 @@
+{
+  "schema": "brand-identity/identity@1",
+  "brand": {
+    "name": "Tre Muraki",
+    "tagline": "Websites with a person in them.",
+    "languages": [
+      "en"
+    ],
+    "doc_lang": "en",
+    "sector": "Brand and web design studio for wellness practices, extending later to independent financial advice",
+    "numbers": true,
+    "copy": {
+      "sentence": {
+        "en": "I build brands and websites that sound like the people behind them, because trust starts when someone feels they've met you."
+      },
+      "nav": [
+        "Work",
+        "Studio",
+        "Services",
+        "Journal"
+      ],
+      "cta": "Start a project"
+    }
+  },
+  "components": {
+    "logo": {
+      "mode": "new",
+      "status": "proposed",
+      "source": null,
+      "sha256": null
+    },
+    "type": {
+      "mode": "new",
+      "status": "proposed",
+      "source": null,
+      "sha256": null
+    },
+    "palette": {
+      "mode": "refresh",
+      "status": "proposed",
+      "source": "source/palette-kept.json",
+      "sha256": null
+    }
+  },
+  "derived": [
+    {
+      "file": "card.png",
+      "requires": [
+        "logo",
+        "type",
+        "palette"
+      ],
+      "inputs_sha256": "14bcb4c090a9928d7f21c1f983e0e641a5f6db464b43044e2cfd7787e1881bae"
+    }
+  ],
+  "audit": {
+    "schema": "brand-identity/audit@1",
+    "passed": true,
+    "counts": {
+      "gate": 0,
+      "warn": 11,
+      "info": 7
+    },
+    "findings": [
+      {
+        "id": "palette.distinct.light.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 9.64,
+        "threshold": 10.0,
+        "message": "light: primary #1e4a74 and accent #39668d are only CIEDE2000 9.6 apart; users may read one as the other",
+        "suggested_fix": {
+          "change": "modes.light.primary",
+          "from": "#1e4a74",
+          "to": "#1b4771",
+          "how": "darken by OKLCH L -0.01, same hue"
+        },
+        "roles": [
+          "light.primary",
+          "light.accent"
+        ]
+      },
+      {
+        "id": "palette.distinct.light.info-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 9.21,
+        "threshold": 10.0,
+        "message": "light: info #087290 and accent #39668d are only CIEDE2000 9.2 apart; users may read one as the other",
+        "suggested_fix": {
+          "change": "modes.light.info",
+          "from": "#087290",
+          "to": "#167896",
+          "how": "lighten by OKLCH L +0.02, same hue"
+        },
+        "roles": [
+          "light.info",
+          "light.accent"
+        ]
+      },
+      {
+        "id": "palette.distinct.dark.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 2.28,
+        "threshold": 10.0,
+        "message": "dark: primary #6a9fd6 and accent #6299cc are only CIEDE2000 2.3 apart; users may read one as the other",
+        "suggested_fix": {
+          "change": "modes.dark.primary",
+          "from": "#6a9fd6",
+          "to": "#85bcf4",
+          "how": "lighten by OKLCH L +0.09, same hue"
+        },
+        "roles": [
+          "dark.primary",
+          "dark.accent"
+        ]
+      },
+      {
+        "id": "palette.cvd.light.protan.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 9.66,
+        "threshold": 10.0,
+        "message": "light: primary and accent collapse to CIEDE2000 9.7 for protanopia (#374c76 vs #55678f)",
+        "suggested_fix": {
+          "change": "modes.light.accent",
+          "from": "#39668d",
+          "to": "#3a678f",
+          "how": "never carry meaning by colour alone (icon/label); or lighten by OKLCH L +0.01, same hue"
+        },
+        "roles": [
+          "light.primary",
+          "light.accent"
+        ]
+      },
+      {
+        "id": "palette.cvd.light.deutan.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 9.35,
+        "threshold": 10.0,
+        "message": "light: primary and accent collapse to CIEDE2000 9.3 for deutanopia (#2b4473 vs #4a5f8c)",
+        "suggested_fix": {
+          "change": "modes.light.accent",
+          "from": "#39668d",
+          "to": "#3c6990",
+          "how": "never carry meaning by colour alone (icon/label); or lighten by OKLCH L +0.01, same hue"
+        },
+        "roles": [
+          "light.primary",
+          "light.accent"
+        ]
+      },
+      {
+        "id": "palette.cvd.light.tritan.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 9.41,
+        "threshold": 10.0,
+        "message": "light: primary and accent collapse to CIEDE2000 9.4 for tritanopia (#0a4f5f vs #306a7c)",
+        "suggested_fix": {
+          "change": "modes.light.accent",
+          "from": "#39668d",
+          "to": "#3c6990",
+          "how": "never carry meaning by colour alone (icon/label); or lighten by OKLCH L +0.01, same hue"
+        },
+        "roles": [
+          "light.primary",
+          "light.accent"
+        ]
+      },
+      {
+        "id": "palette.cvd.dark.protan.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 2.27,
+        "threshold": 10.0,
+        "message": "dark: primary and accent collapse to CIEDE2000 2.3 for protanopia (#89a1d8 vs #849ace)",
+        "suggested_fix": {
+          "change": "modes.dark.accent",
+          "from": "#6299cc",
+          "to": "#4a81b2",
+          "how": "never carry meaning by colour alone (icon/label); or darken by OKLCH L -0.08, same hue"
+        },
+        "roles": [
+          "dark.primary",
+          "dark.accent"
+        ]
+      },
+      {
+        "id": "palette.cvd.dark.deutan.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 2.13,
+        "threshold": 10.0,
+        "message": "dark: primary and accent collapse to CIEDE2000 2.1 for deutanopia (#7b96d5 vs #7690cb)",
+        "suggested_fix": {
+          "change": "modes.dark.accent",
+          "from": "#6299cc",
+          "to": "#4c82b4",
+          "how": "never carry meaning by colour alone (icon/label); or darken by OKLCH L -0.07, same hue"
+        },
+        "roles": [
+          "dark.primary",
+          "dark.accent"
+        ]
+      },
+      {
+        "id": "palette.cvd.dark.tritan.primary-accent",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 2.24,
+        "threshold": 10.0,
+        "message": "dark: primary and accent collapse to CIEDE2000 2.2 for tritanopia (#60a5bc vs #589eb5)",
+        "suggested_fix": {
+          "change": "modes.dark.accent",
+          "from": "#6299cc",
+          "to": "#4c82b4",
+          "how": "never carry meaning by colour alone (icon/label); or darken by OKLCH L -0.07, same hue"
+        },
+        "roles": [
+          "dark.primary",
+          "dark.accent"
+        ]
+      },
+      {
+        "id": "palette.structure.lightness-range",
+        "component": "palette",
+        "severity": "warn",
+        "measured": 19.5,
+        "threshold": 25,
+        "message": "brand and action colours span only Delta L* 19.5; without a clear light/dark step between them the palette reads flat (lightness contrast is the strongest harmony predictor, O'Donovan 2011)",
+        "suggested_fix": {
+          "change": "brand/accent",
+          "how": "move the accent (not a locked brand colour) at least 25 L* away from the primary"
+        },
+        "roles": [
+          "brand",
+          "light.primary",
+          "light.accent"
+        ]
+      },
+      {
+        "id": "palette.structure.mid-lightness.brand-2",
+        "component": "palette",
+        "severity": "warn",
+        "measured": [
+          4.48,
+          4.68
+        ],
+        "threshold": 5.0,
+        "message": "#4a7ba7 is a mid-lightness trap: white 4.48:1, black 4.68:1; body text on it needs a darker or lighter derivative",
+        "suggested_fix": {
+          "change": "brand-2",
+          "how": "keep the brand colour for large areas/logo; put text on a derivative step of its scale"
+        },
+        "roles": [
+          "brand-2"
+        ]
+      },
+      {
+        "id": "palette.contrast.light.border-on-background",
+        "component": "palette",
+        "severity": "info",
+        "measured": 1.36,
+        "threshold": 3.0,
+        "message": "light: border #d5d3c6 on background #f5f4eb is 1.36:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.light.border",
+          "from": "#d5d3c6",
+          "to": "#8e8d80",
+          "how": "darken by OKLCH L -0.22, same hue",
+          "ratio_after": 3.03
+        },
+        "roles": [
+          "light.border",
+          "light.background"
+        ]
+      },
+      {
+        "id": "palette.contrast.dark.link-on-text",
+        "component": "palette",
+        "severity": "info",
+        "measured": 2.51,
+        "threshold": 3.0,
+        "message": "dark: link #6a9fd6 on text #f2f3f5 is 2.51:1, below 3.0:1 (underline links in dark mode (WCAG G183: without underline a link needs 3:1 against body text); WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.dark.link",
+          "from": "#6a9fd6",
+          "to": "#4e83b7",
+          "how": "use primary-600 (same scale)",
+          "ratio_after": 3.6
+        },
+        "roles": [
+          "dark.link",
+          "dark.text"
+        ]
+      },
+      {
+        "id": "palette.contrast.dark.border-on-background",
+        "component": "palette",
+        "severity": "info",
+        "measured": 2.4,
+        "threshold": 3.0,
+        "message": "dark: border #51565b on background #14181d is 2.40:1, below 3.0:1 (borders: dividers are exempt, input outlines need 3:1; WCAG 2, no rounding)",
+        "suggested_fix": {
+          "change": "modes.dark.border",
+          "from": "#51565b",
+          "to": "#6f7379",
+          "how": "use neutral-500 (same scale)",
+          "ratio_after": 3.74
+        },
+        "roles": [
+          "dark.border",
+          "dark.background"
+        ]
+      },
+      {
+        "id": "type.display.coverage.en_Latn.extended",
+        "component": "type",
+        "severity": "info",
+        "measured": "101/102",
+        "threshold": "100% auxiliary + punctuation",
+        "message": "Newsreader lacks English auxiliary/punctuation characters: ʻ",
+        "suggested_fix": "fine if the brand never writes them (loanwords, names); else another family"
+      },
+      {
+        "id": "type.display.web-weight",
+        "component": "type",
+        "severity": "info",
+        "measured": 105,
+        "threshold": null,
+        "message": "Newsreader: ~105 KB WOFF2 for the brief's characters (one variable file, all weights; estimate)",
+        "suggested_fix": null
+      },
+      {
+        "id": "type.text.web-weight",
+        "component": "type",
+        "severity": "info",
+        "measured": 39,
+        "threshold": null,
+        "message": "Schibsted Grotesk: ~39 KB WOFF2 for the brief's characters (one variable file, all weights; estimate)",
+        "suggested_fix": null
+      },
+      {
+        "id": "logo.thin-feature",
+        "component": "logo",
+        "severity": "info",
+        "measured": {
+          "stroke_px2": 0.52,
+          "gap_px2": 0.09
+        },
+        "threshold": ">= 1 px = 4.2 units (heuristic, uncalibrated)",
+        "message": "symbol at 24 px (min size): strokes/gaps thinner than 1 px (lost 0.52 px², clogged 0.09 px²); symbol-small.svg covers small sizes",
+        "suggested_fix": "add symbol_small_svg for small sizes, or raise logo.min_size.px (or thicken the thin part / widen the gap)"
+      }
+    ],
+    "defaults": {
+      "matched": [
+        "cream-ground",
+        "logo-negative-space"
+      ]
+    }
+  },
+  "palette": "palette.json",
+  "set": {
+    "id": "A",
+    "name": "Seal & Rule",
+    "recommended": true,
+    "mechanism": "A carved seal and a ruled margin: the symbol is cut out of a solid block rather than drawn onto it, the display face is a modern old-style serif cut for screen, and the palette is ink on the studio's own laid-paper cream.",
+    "expression_move": "The carved seal block.",
+    "differs_by": "Monument.tv commits to one oxblood ground with a neo-grotesque at text weight; Casa Momo works on a near-black ground with a butter figure; Serein Wealth leads on clay with a vintage display face. This identity is the only one of the four led by a deep ink blue on cream, and the only one whose mark is a carved personal seal rather than an icon."
+  },
+  "axes": {
+    "warm_cool": -1,
+    "classic_contemporary": -2,
+    "quiet_loud": -1,
+    "friend_authority": 1
+  },
+  "type": {
+    "pairing_mode": "contrast",
+    "display": {
+      "family": "Newsreader",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "location": {
+        "wght": 500,
+        "opsz": 36
+      }
+    },
+    "text": {
+      "family": "Schibsted Grotesk",
+      "source": "google",
+      "license": "OFL-1.1",
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "location": {
+        "wght": 400
+      }
+    }
+  },
+  "logo": {
+    "type": "symbol+wordmark",
+    "concept": "A seal block with the tree character of the founder's surname cut clean out of it, one corner chamfered where a carver's blade would leave the stone.",
+    "symbol": "logo/symbol.svg",
+    "wordmark": {
+      "text": "Tre Muraki",
+      "case": "as-is",
+      "tracking": -8
+    },
+    "colors": {
+      "block": "primary"
+    },
+    "defect": "At 16-32 px the cut read as a Latin cross: the crossbar sat at mid-height and the two diagonals were too short and too light to survive. The bar has moved into the upper third, the stem now runs the full height, and the diagonals are heavier and reach the lower corners.",
+    "tags": [
+      "negative-space"
+    ],
+    "lockup": {
+      "symbol_scale": 1.15
+    }
+  },
+  "palette_build": {
+    "strategy": "mono",
+    "light_bg": "#f5f4eb",
+    "dark_bg": "#14181d",
+    "neutral_chroma": 0.012
+  },
+  "card": {
+    "ground": "light"
+  },
+  "defaults_used": [
+    {
+      "id": "cream-ground",
+      "why": "site extract measured #f5f4eb as the existing ground on tremuraki.webflow.io at 0.97 confidence and 2.0 area share; the palette state is refresh, so this ground is a kept asset rather than a chosen warm neutral."
+    },
+    {
+      "id": "navy-primary",
+      "why": "site extract measured #0073ba (OKLCH H246) as the only chromatic colour on the current site; #1e4a74 is that hue darkened, at dE2000 15.4 from it, which is evolution distance on a refresh rather than a finance-sector reflex. No gold or brass accompanies it."
+    },
+    {
+      "id": "logo-negative-space",
+      "why": "a hanko is cut, not printed: the removed material is the object being referenced, and the brand's name-stamp exists physically. The mark survives as a filled block if the cut is closed, so the idea does not depend on the reading."
+    }
+  ],
+  "rationale": [
+    {
+      "claim": "The cream ground is the current site's measured background #f5f4eb (0.97 confidence).",
+      "evidence": "measured"
+    },
+    {
+      "claim": "Deep ink blue #1e4a74 clears all three reference primaries by dE2000 30.8 or more.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "Newsreader and Schibsted Grotesk both pass licence, English coverage and tabular-figure gates with no warnings.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "An old-style serif display is an empty cell against the three references, which use neo-grotesque, geometric sans and vintage display for headings.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "A carved seal reads as classic without a period costume, which suits a studio that wants classic bones and modern hands.",
+      "evidence": "judgement"
+    }
+  ]
+}

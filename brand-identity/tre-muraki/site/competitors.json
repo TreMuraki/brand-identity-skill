@@ -1,0 +1,316 @@
+{
+  "schema": "brand-identity/competitors@1",
+  "measuredAt": "2026-12-19T11:53:11.304Z",
+  "note": "Measured hex values approximate public websites; roles are unconfirmed proposals.",
+  "sites": [
+    {
+      "url": "https://monument.tv/",
+      "host": "monument.tv",
+      "status": "ok",
+      "untrusted_text": {
+        "title": "Homepage - Monument",
+        "description": "Monument is an independent creative production company specializing in unscripted television, documentary, and reality tv. We deliver innovative and impactful experiences that connect audiences to purpose and storytelling.",
+        "siteName": "Monument",
+        "font_families": [
+          "neue-haas-grotesk-text",
+          "sans-serif",
+          "Arial"
+        ],
+        "final_url": "https://monument.tv/"
+      },
+      "lang": "en-US",
+      "themeColor": "#000000",
+      "darkModeSupport": false,
+      "roles": {
+        "background": "#760000",
+        "primary": "#760000"
+      },
+      "confidence": {
+        "background": 0.97,
+        "primary": 0.51
+      },
+      "notes": [],
+      "brandColors": [
+        "#760000"
+      ],
+      "topColors": [
+        {
+          "hex": "#760000",
+          "oklch": "oklch(35.5% 0.146 29)",
+          "score": 100,
+          "areaShare": 1,
+          "roles": [
+            "background",
+            "primary"
+          ]
+        }
+      ],
+      "nHues": 1,
+      "hues": [
+        29
+      ],
+      "lightnessRange": [
+        0.36,
+        0.36
+      ],
+      "strategy": "computed",
+      "fonts": {
+        "heading": "neue-haas-grotesk-text, sans-serif",
+        "body": "neue-haas-grotesk-text, sans-serif",
+        "paragraph": "neue-haas-grotesk-text, sans-serif",
+        "loaded": []
+      },
+      "screenshot": "competitors/monument-tv.png"
+    },
+    {
+      "url": "https://www.casamomo.at/",
+      "host": "casamomo.at",
+      "status": "ok",
+      "untrusted_text": {
+        "title": "Casa Momo • Boutique Apartments in Graz",
+        "description": "Personally designed apartments for short and longer stays, between quiet minimalism and warm coziness. Discover boutique, garden, loft and urban apartments.",
+        "siteName": "Casa Momo",
+        "font_families": [
+          "Inter",
+          "Inter Placeholder",
+          "sans-serif",
+          "EL PACRE Regular",
+          "EL PACRE Regular Placeholder"
+        ],
+        "final_url": "https://www.casamomo.at/"
+      },
+      "lang": "en",
+      "themeColor": null,
+      "darkModeSupport": false,
+      "roles": {
+        "background": "#0e1201",
+        "text": "#fff0ca",
+        "primary": "#fff0ca",
+        "onPrimary": "#0e1201",
+        "accent": "#bc6f45",
+        "onAccent": "#fff0ca"
+      },
+      "confidence": {
+        "background": 0.97,
+        "text": 0.35,
+        "primary": 0.5,
+        "onPrimary": 0.97,
+        "accent": 0.75,
+        "onAccent": 0.97
+      },
+      "notes": [
+        "primary/accent ambiguous: CTA colour #fff0ca taken as primary; large brand surface #bc6f45 (5.0% of page area) is a strong alternative. Confirm with the user."
+      ],
+      "brandColors": [
+        "#fff0ca",
+        "#bc6f45"
+      ],
+      "topColors": [
+        {
+          "hex": "#0e1201",
+          "oklch": "oklch(17.2% 0.037 119)",
+          "score": 4172.64,
+          "areaShare": 1.8803,
+          "roles": [
+            "background",
+            "onPrimary"
+          ]
+        },
+        {
+          "hex": "#fff0ca",
+          "oklch": "oklch(95.7% 0.052 89)",
+          "score": 287.05,
+          "areaShare": 0.0709,
+          "roles": [
+            "text",
+            "primary",
+            "onAccent"
+          ]
+        },
+        {
+          "hex": "#bc6f45",
+          "oklch": "oklch(61.8% 0.113 48)",
+          "score": 114.65,
+          "areaShare": 0.0496,
+          "roles": [
+            "accent"
+          ]
+        },
+        {
+          "hex": "#000000",
+          "oklch": "oklch(0.0% 0.000 0)",
+          "score": 5.59,
+          "areaShare": 0,
+          "roles": []
+        },
+        {
+          "hex": "#bd8346",
+          "oklch": "oklch(65.6% 0.106 65)",
+          "score": 4.64,
+          "areaShare": 0.0022,
+          "roles": []
+        }
+      ],
+      "nHues": 1,
+      "hues": [
+        48
+      ],
+      "lightnessRange": [
+        0,
+        0.96
+      ],
+      "strategy": "computed",
+      "fonts": {
+        "heading": "Inter, \"Inter Placeholder\", sans-serif",
+        "body": "sans-serif",
+        "paragraph": "\"EL PACRE Regular\", \"EL PACRE Regular Placeholder\", sans-serif",
+        "loaded": []
+      },
+      "screenshot": "competitors/casamomo-at.png"
+    },
+    {
+      "url": "https://sereinwealth.com/",
+      "host": "sereinwealth.com",
+      "status": "ok",
+      "untrusted_text": {
+        "title": "Serein Wealth Advisors | Wealth management, built around you",
+        "description": "Wealth management, built around you. We bring your financial plan, investments, and long-term priorities together in one coordinated approach.",
+        "siteName": "Serein Wealth",
+        "font_families": [
+          "Country Club",
+          "sans-serif",
+          "-apple-system",
+          "BlinkMacSystemFont",
+          "Segoe UI",
+          "Roboto",
+          "Helvetica Neue",
+          "Arial",
+          "Noto Sans",
+          "Apple Color Emoji",
+          "Segoe UI Emoji",
+          "Segoe UI Symbol",
+          "Noto Color Emoji",
+          "Geist"
+        ],
+        "final_url": "https://sereinwealth.com/"
+      },
+      "lang": "en-US",
+      "themeColor": null,
+      "darkModeSupport": false,
+      "roles": {
+        "background": "#fdfff3",
+        "surface": "#e0eaec",
+        "border": "#69727d",
+        "text": "#170d09",
+        "primary": "#8b5d4d",
+        "onPrimary": "#e1d9c9",
+        "link": "#141414"
+      },
+      "confidence": {
+        "background": 0.87,
+        "surface": 0.77,
+        "border": 0.93,
+        "text": 0.9,
+        "primary": 0.77,
+        "onPrimary": 0.72,
+        "link": 0.77
+      },
+      "notes": [],
+      "brandColors": [
+        "#8b5d4d"
+      ],
+      "topColors": [
+        {
+          "hex": "#fdfff3",
+          "oklch": "oklch(99.5% 0.016 114)",
+          "score": 925.83,
+          "areaShare": 0.8225,
+          "roles": [
+            "background"
+          ]
+        },
+        {
+          "hex": "#8b5d4d",
+          "oklch": "oklch(52.4% 0.066 40)",
+          "score": 134.39,
+          "areaShare": 0.1225,
+          "roles": [
+            "primary"
+          ]
+        },
+        {
+          "hex": "#170d09",
+          "oklch": "oklch(17.2% 0.019 43)",
+          "score": 109.25,
+          "areaShare": 0.0175,
+          "roles": [
+            "text"
+          ]
+        },
+        {
+          "hex": "#858470",
+          "oklch": "oklch(60.8% 0.029 105)",
+          "score": 98.3,
+          "areaShare": 0.091,
+          "roles": []
+        },
+        {
+          "hex": "#e0eaec",
+          "oklch": "oklch(93.0% 0.011 211)",
+          "score": 55.14,
+          "areaShare": 0.051,
+          "roles": [
+            "surface"
+          ]
+        },
+        {
+          "hex": "#e1d9c9",
+          "oklch": "oklch(88.7% 0.023 85)",
+          "score": 33.71,
+          "areaShare": 0.0002,
+          "roles": [
+            "onPrimary"
+          ]
+        },
+        {
+          "hex": "#69727d",
+          "oklch": "oklch(54.8% 0.020 253)",
+          "score": 4.45,
+          "areaShare": 0,
+          "roles": [
+            "border"
+          ]
+        },
+        {
+          "hex": "#e6c9c9",
+          "oklch": "oklch(86.0% 0.033 18)",
+          "score": 3.68,
+          "areaShare": 0.0034,
+          "roles": []
+        }
+      ],
+      "nHues": 1,
+      "hues": [
+        40
+      ],
+      "lightnessRange": [
+        0.17,
+        1
+      ],
+      "strategy": "tokens",
+      "fonts": {
+        "heading": "\"Country Club\", sans-serif",
+        "body": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "paragraph": "Geist, sans-serif",
+        "loaded": [
+          "Geist normal normal",
+          "Geist bold normal",
+          "Country Club normal normal",
+          "Country Club normal italic"
+        ]
+      },
+      "screenshot": "competitors/sereinwealth-com.png"
+    }
+  ],
+  "errors": []
+}

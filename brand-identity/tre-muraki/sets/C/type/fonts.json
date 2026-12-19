@@ -1,0 +1,29 @@
+{
+  "display": {
+    "family": "Archivo",
+    "file": "/root/.cache/brand-identity/fonts/instances/Archivo-e8efadaa5f19c354.ttf",
+    "location": {
+      "wght": 900,
+      "wdth": 125
+    },
+    "weights": [
+      700,
+      800,
+      900
+    ],
+    "features": []
+  },
+  "text": {
+    "family": "IBM Plex Mono",
+    "file": "/root/.cache/brand-identity/fonts/google/ofl/ibmplexmono/IBMPlexMono-Regular.ttf",
+    "location": {
+      "wght": 400
+    },
+    "weights": [
+      400,
+      500,
+      600
+    ],
+    "features": []
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "schema": "brand-identity/site-apply@1",
+  "url": "https://tremuraki.webflow.io/",
+  "set": "C",
+  "name": "Landmark",
+  "slug": "c-landmark",
+  "identity": "/home/user/brand-identity-skill/brand-identity/tre-muraki/sets/C/identity.json",
+  "mode": "light",
+  "pageScheme": "light",
+  "oldRoles": {
+    "background": "#f5f4eb",
+    "text": "#000000",
+    "textMuted": "#333333",
+    "primary": "#0073ba"
+  },
+  "roles": {
+    "background": "#edf1f1",
+    "surface": "#ffffff",
+    "surfaceAlt": "#e3e7e7",
+    "border": "#c9d1d1",
+    "text": "#141e20",
+    "textMuted": "#4e5759",
+    "primary": "#10595c",
+    "onPrimary": "#ffffff",
+    "accent": "#1fa7a7",
+    "onAccent": "#091112",
+    "link": "#10595c",
+    "focus": "#10595c",
+    "success": "#08795e",
+    "warning": "#8f5a06",
+    "danger": "#b4312b",
+    "info": "#196aaf"
+  },
+  "oldFonts": {
+    "display": null,
+    "text": "Lexend, sans-serif",
+    "mono": null
+  },
+  "fonts": {
+    "display": {
+      "family": "Archivo",
+      "location": {
+        "wght": 900,
+        "wdth": 125
+      },
+      "variationSettings": null,
+      "static": true,
+      "files": [
+        "/root/.cache/brand-identity/fonts/instances/Archivo-e8efadaa5f19c354.ttf"
+      ]
+    },
+    "text": {
+      "family": "IBM Plex Mono",
+      "location": {
+        "wght": 400
+      },
+      "variationSettings": null,
+      "static": true,
+      "files": [
+        "/root/.cache/brand-identity/fonts/google/ofl/ibmplexmono/IBMPlexMono-Regular.ttf"
+      ]
+    }
+  },
+  "fontsLoaded": true,
+  "logoVariants": [
+    "full-color.svg",
+    "full-color-dark.svg",
+    "symbol-only.svg"
+  ],
+  "notes": [],
+  "layoutStress": {
+    "desktop": 3,
+    "mobile": 6
+  },
+  "viewports": {
+    "desktop": {
+      "contrastGuard": {
+        "checked": 30,
+        "fixed": 0,
+        "skippedUnmeasurable": 7,
+        "skippedBaseline": 0,
+        "samples": []
+      },
+      "fonts": {
+        "roles": {
+          "display": {
+            "family": "Archivo",
+            "name": "__bi_display_c",
+            "files": 1,
+            "loaded": 1,
+            "sizeAdjust": null,
+            "xHeight": null,
+            "check": true,
+            "computed": null,
+            "ok": true,
+            "applied": false
+          },
+          "text": {
+            "family": "IBM Plex Mono",
+            "name": "__bi_text_c",
+            "files": 1,
+            "loaded": 1,
+            "sizeAdjust": 1.0192307692307692,
+            "xHeight": {
+              "old": 0.53,
+              "new": 0.52
+            },
+            "check": true,
+            "computed": "__bi_text_c",
+            "ok": true,
+            "applied": true
+          }
+        },
+        "displayMarked": 0,
+        "monoMarked": 0
+      },
+      "logo": {
+        "replaced": true,
+        "kind": "text",
+        "scope": "logo",
+        "copies": 1,
+        "variant": "symbol-only.svg",
+        "ground": "light",
+        "oldBox": {
+          "w": 97.8,
+          "h": 21
+        },
+        "newBox": {
+          "w": 59.8,
+          "h": 21
+        },
+        "fill": 0.61
+      },
+      "layoutStress": {
+        "count": 3,
+        "overflow": 0,
+        "gainedLines": 3,
+        "samples": [
+          "div \"A website redesign for Sampino\" 4->6 lines",
+          "div \"AI-powered feature that helps \" 2->3 lines",
+          "div \"Monk helps high-tech professio\" 2->3 lines"
+        ]
+      }
+    },
+    "mobile": {
+      "contrastGuard": {
+        "checked": 27,
+        "fixed": 0,
+        "skippedUnmeasurable": 7,
+        "skippedBaseline": 0,
+        "samples": []
+      },
+      "fonts": {
+        "roles": {
+          "display": {
+            "family": "Archivo",
+            "name": "__bi_display_c",
+            "files": 1,
+            "loaded": 1,
+            "sizeAdjust": null,
+            "xHeight": null,
+            "check": true,
+            "computed": null,
+            "ok": true,
+            "applied": false
+          },
+          "text": {
+            "family": "IBM Plex Mono",
+            "name": "__bi_text_c",
+            "files": 1,
+            "loaded": 1,
+            "sizeAdjust": 1.0192307692307692,
+            "xHeight": {
+              "old": 0.53,
+              "new": 0.52
+            },
+            "check": true,
+            "computed": "__bi_text_c",
+            "ok": true,
+            "applied": true
+          }
+        },
+        "displayMarked": 0,
+        "monoMarked": 0
+      },
+      "logo": {
+        "replaced": false,
+        "reason": "no logo found on this page"
+      },
+      "layoutStress": {
+        "count": 6,
+        "overflow": 0,
+        "gainedLines": 6,
+        "samples": [
+          "div \"I’m a  at Ketchup living in Sa\" 6->7 lines",
+          "div \"A website redesign for Sampino\" 6->8 lines",
+          "div \"Social Restaurant Discovery Ap\" 3->4 lines",
+          "div \"AI-powered feature that helps \" 2->3 lines",
+          "div \"Assisted in collecting valuabl\" 2->3 lines",
+          "div \"Helped users compare medical b\" 2->3 lines"
+        ]
+      }
+    }
+  },
+  "shots": {
+    "desktop": "c-landmark/desktop.png",
+    "mobile": "c-landmark/mobile.png",
+    "full": "c-landmark/full.png",
+    "header": "c-landmark/header.png"
+  },
+  "appliedAt": "2026-12-19T12:07:14.403Z"
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "sha256": "45da180544ef7c058126edcbf58eed740347155eb91ae2d13a00e704c5c1f194",
+    "anchors": 25,
+    "defect": ""
+  },
+  {
+    "sha256": "bda27a526d20527160c5eebb672e09f98ccee73a9257cdbddac9b2f456472fed",
+    "anchors": 23,
+    "defect": "At 16-32 px the cut read as a Latin cross: the crossbar sat at mid-height and the two diagonals were too short and too light to survive. The bar has moved into the upper third, the stem now runs the full height, and the diagonals are heavier and reach the lower corners."
+  }
+]

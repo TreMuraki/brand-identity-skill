@@ -1,0 +1,185 @@
+{
+  "schema": "brand-identity/site-apply@1",
+  "createdAt": "2026-12-19T12:08:38+00:00",
+  "source": "site",
+  "url": "https://tremuraki.webflow.io",
+  "current": {
+    "desktop": "site/current/desktop.png",
+    "mobile": "site/current/mobile.png",
+    "full": "site/current/full.png",
+    "header": "site/current/header.png"
+  },
+  "sets": {
+    "A": {
+      "name": "Seal & Rule",
+      "dir": "site/a-seal-rule",
+      "shots": {
+        "desktop": "site/a-seal-rule/desktop.png",
+        "mobile": "site/a-seal-rule/mobile.png",
+        "full": "site/a-seal-rule/full.png",
+        "header": "site/a-seal-rule/header.png"
+      },
+      "layoutStress": {
+        "desktop": 0,
+        "mobile": 0
+      },
+      "fontsLoaded": true,
+      "logo": {
+        "desktop": "full-color.svg",
+        "mobile": null
+      },
+      "notes": [],
+      "findings": [
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "desktop: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-logo-kept-mobile",
+          "component": "site",
+          "severity": "info",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: site logo not replaced (no logo found on this page)",
+          "suggested_fix": null
+        }
+      ]
+    },
+    "B": {
+      "name": "Two Rooms",
+      "dir": "site/b-two-rooms",
+      "shots": {
+        "desktop": "site/b-two-rooms/desktop.png",
+        "mobile": "site/b-two-rooms/mobile.png",
+        "full": "site/b-two-rooms/full.png",
+        "header": "site/b-two-rooms/header.png"
+      },
+      "layoutStress": {
+        "desktop": 0,
+        "mobile": 1
+      },
+      "fontsLoaded": true,
+      "logo": {
+        "desktop": "full-color.svg",
+        "mobile": null
+      },
+      "notes": [],
+      "findings": [
+        {
+          "id": "site-layout-stress",
+          "component": "site",
+          "severity": "warn",
+          "measured": {
+            "desktop": 0,
+            "mobile": 1
+          },
+          "threshold": 0,
+          "message": "1 element(s) (desktop + mobile) overflow or gain lines with the new faces/logo (heuristic, uncalibrated): span \"System Integration\" 1->2 lines",
+          "suggested_fix": "look at the screenshots; x-height is already matched with size-adjust, so this is the face's width - consider a narrower text face or a looser site layout"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "desktop: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-logo-kept-mobile",
+          "component": "site",
+          "severity": "info",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: site logo not replaced (no logo found on this page)",
+          "suggested_fix": null
+        }
+      ]
+    },
+    "C": {
+      "name": "Landmark",
+      "dir": "site/c-landmark",
+      "shots": {
+        "desktop": "site/c-landmark/desktop.png",
+        "mobile": "site/c-landmark/mobile.png",
+        "full": "site/c-landmark/full.png",
+        "header": "site/c-landmark/header.png"
+      },
+      "layoutStress": {
+        "desktop": 3,
+        "mobile": 6
+      },
+      "fontsLoaded": true,
+      "logo": {
+        "desktop": "symbol-only.svg",
+        "mobile": null
+      },
+      "notes": [],
+      "findings": [
+        {
+          "id": "site-layout-stress",
+          "component": "site",
+          "severity": "warn",
+          "measured": {
+            "desktop": 3,
+            "mobile": 6
+          },
+          "threshold": 0,
+          "message": "9 element(s) (desktop + mobile) overflow or gain lines with the new faces/logo (heuristic, uncalibrated): div \"A website redesign for Sampino\" 4->6 lines; div \"AI-powered feature that helps \" 2->3 lines; div \"Monk helps high-tech professio\" 2->3 lines",
+          "suggested_fix": "look at the screenshots; x-height is already matched with size-adjust, so this is the face's width - consider a narrower text face or a looser site layout"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "desktop: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-font-unused-display",
+          "component": "site",
+          "severity": "warn",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: the display face loaded but no display text on the site uses it (the site's family was not matched)",
+          "suggested_fix": "correct fonts in site/extract.json"
+        },
+        {
+          "id": "site-logo-kept-mobile",
+          "component": "site",
+          "severity": "info",
+          "measured": null,
+          "threshold": null,
+          "message": "mobile: site logo not replaced (no logo found on this page)",
+          "suggested_fix": null
+        }
+      ]
+    }
+  }
+}

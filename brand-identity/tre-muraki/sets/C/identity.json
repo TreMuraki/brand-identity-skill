@@ -20,6 +20,10 @@
         "Journal"
       ],
       "cta": "Start a project"
+    },
+    "card": {
+      "name": "Tre Muraki",
+      "title": "Brand & web designer"
     }
   },
   "components": {
@@ -50,7 +54,7 @@
         "type",
         "palette"
       ],
-      "inputs_sha256": "27d3e0b311cff64d0cd9d9928541ba9d4cc8cdf97ae9d6a185a6903b279fff97"
+      "inputs_sha256": "3e64915fcc51dc8d98288524ef1d06f03510a07ecb4ebedd9f41737478257828"
     }
   ],
   "audit": {

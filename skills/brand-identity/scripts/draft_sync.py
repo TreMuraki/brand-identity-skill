@@ -27,7 +27,7 @@ __all__ = ["sync", "sync_logo", "merge_identity", "component_states", "read_draf
 PIPELINE_KEYS = ("schema", "brand", "components", "derived", "audit")
 # brief.json key -> identity brand key
 BRAND_FIELDS = (("brand", "name"), ("tagline", "tagline"), ("languages", "languages"), ("doc_lang", "doc_lang"),
-                ("sector", "sector"), ("numbers", "numbers"), ("copy", "copy"))
+                ("sector", "sector"), ("numbers", "numbers"), ("copy", "copy"), ("card", "card"))
 SVG_FILES = (("symbol_svg", "symbol.svg"), ("symbol_small_svg", "symbol-small.svg"),
              ("wordmark_detail_svg", "wordmark-detail.svg"), ("app_icon_svg", "app-icon.svg"))
 OPTIONAL_SVGS = ("wordmark_detail_svg", "app_icon_svg")  # dropping one from the draft removes its file

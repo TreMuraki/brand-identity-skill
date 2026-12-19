@@ -724,12 +724,20 @@ def page_applications(k):
     front = k.mark("primary", mono=on, height=min(0.30 * 177, 0.75 * 274 / asp)) if k.has("logo") else ""
     back_mark = k.mark("primary", height=min(16.0, 0.6 * 240 / asp)) if k.has("logo") else ""
     # the back carries no invented contact data: name and title are labelled samples, the address line is the
-    # brand's own site when the brief has one, else a reserved example.com address
+    # brand's own site when the brief has one, else a reserved example.com address. identity.brand.card
+    # {"name", "title"} overrides the samples with details the brand supplied; the caption then drops "sample".
+    card = k.ident.get("brand", {}).get("card") or {}
+    card_name = (card.get("name") or "").strip()
+    card_title = (card.get("title") or "").strip()
+    real = bool(card_name or card_title)
     contact = site_domain(k.info.get("work")) or tr("kit.app.email")
+    cap_back = tr("kit.app.bc_back") if real else f'{tr("kit.app.bc_back")} · {tr("kit.app.sample")}'
     bc = (f'<div class="bc"><div><div class="card front">{front}</div><div class="cap">{e(tr("kit.app.bc_front"))}'
-          f'</div></div><div><div class="card back" data-sample><b>{e(tr("kit.app.name"))}</b>'
-          f'<span>{e(tr("kit.app.job"))}</span><span style="margin-top:6px">{e(contact)}</span>{back_mark}</div>'
-          f'<div class="cap">{e(tr("kit.app.bc_back"))} · {e(tr("kit.app.sample"))}</div></div></div>')
+          f'</div></div><div><div class="card back"{"" if real else " data-sample"}>'
+          f'<b>{e(card_name or tr("kit.app.name"))}</b>'
+          f'<span>{e(card_title or tr("kit.app.job"))}</span>'
+          f'<span style="margin-top:6px">{e(contact)}</span>{back_mark}</div>'
+          f'<div class="cap">{e(cap_back)}</div></div></div>')
     # avatar and app icon are 150 px: the full symbol (the small cut is drawn for 16-48 px); the mark fills
     # <= 56% of the height and <= 66% of the width (a wordmark gets smaller)
     av = icon_key(k.logos, 150)

@@ -457,5 +457,23 @@
   "swatch.warns.other": "{n} warnings",
   "swatch.notes.one": "{n} note",
   "swatch.notes.other": "{n} notes",
-  "lint.second_person": ["you", "your", "yours", "you're", "you've"]
+  "lint.second_person": [
+    "you",
+    "your",
+    "yours",
+    "you're",
+    "you've"
+  ],
+  "kit.sec.registers": "Registers",
+  "kit.sec.loud": "Loud register",
+  "kit.head.registers": "Two registers",
+  "kit.reg.lede": "The brand speaks quietly nearly everywhere, and loudly in one sanctioned place.",
+  "kit.reg.quiet": "Quiet · the default",
+  "kit.reg.quiet_p": "Celadon and ink on stone. Every page, every document, every screen of the product.",
+  "kit.reg.loud": "Loud · seal red ground",
+  "kit.reg.loud_p": "Seal red carries the whole surface. The mark and the words reverse out of it in white.",
+  "kit.reg.r1": "One loud surface per piece. A second cancels the first.",
+  "kit.reg.r2": "Use it to open or to close, never in the middle of a reading sequence.",
+  "kit.reg.r3": "On the red ground, white only: no celadon, no tints, no second accent.",
+  "kit.reg.r4": "The quiet register is the default; the loud one is earned, not decorative."
 }

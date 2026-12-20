@@ -54,7 +54,7 @@
         "type",
         "palette"
       ],
-      "inputs_sha256": "82fd36b78ff84502016844129c6d2f8e6a28e6bdf51b51c289c241a2e0c1af1d"
+      "inputs_sha256": "c4c9e8e9eed3545750c372dde8b55fd89d813dc8c3f6e33495a041158ebf94ce"
     }
   ],
   "audit": {
@@ -246,7 +246,7 @@
   "axes": {
     "warm_cool": 1,
     "classic_contemporary": -2,
-    "quiet_loud": -1,
+    "quiet_loud": 0,
     "friend_authority": 0
   },
   "type": {
@@ -382,6 +382,30 @@
     {
       "claim": "Because celadon and seal red converge under protanopia, the two are never the only thing telling two states apart; a label, an icon or a lightness step carries the difference as well.",
       "evidence": "practice"
+    },
+    {
+      "claim": "A 16Personalities retest three years apart returns the same type (ENFP-T), so the traits the identity leans on are not a single sitting: Prospecting is 78 both times and Intuitive 76 then, 74 now.",
+      "evidence": "limited"
+    },
+    {
+      "claim": "The test is self-description, not measurement: 16Personalities has weak test-retest reliability and its dichotomies are not established categories. It is used here as a record of how the owner sees himself, which is what a personal brand encodes, and no claim is marked measured on its basis.",
+      "evidence": "judgement"
+    },
+    {
+      "claim": "quiet_loud moved from -1 to 0 because the owner reports 63 percent Extraverted, up from about 52 three years ago, while the brief's stated wish for a classic, non-trend-chasing system is unchanged. A half step keeps the brief and stops the system under-representing him.",
+      "evidence": "judgement"
+    },
+    {
+      "claim": "The brand gets exactly one loud surface, the seal red ground, rather than a louder system throughout. White on the seal red measures 5.2:1, so the loud register carries body text without a contrast exception, and confining it to one surface leaves the celadon's measured ground contrast untouched.",
+      "evidence": "measured"
+    },
+    {
+      "claim": "Turbulent fell from 76 to 63 over the same three years, the direction longitudinal personality research predicts. An earlier draft argued for tight rules from the 76; that argument is withdrawn. The rules stay tight because a one-person studio has no second reviewer, not because the owner is anxious.",
+      "evidence": "limited"
     }
-  ]
+  ],
+  "registers": {
+    "default": "quiet",
+    "loud": "accent"
+  }
 }

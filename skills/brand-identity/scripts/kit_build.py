@@ -759,6 +759,36 @@ def page_applications(k):
             "content": head(tr("kit.head.apps"), "") + body}
 
 
+def page_registers(k):
+    """The quiet default and the one sanctioned loud surface, side by side on the same page."""
+    tr = k.tr
+    paper, ink, prim, acc, on_acc = k.t["paper"], k.t["ink"], k.t["primary"], k.t["accent"], k.t["onAccent"]
+    line = tr("kit.reg.lede")
+    q_mark = k.mark("primary", height=22) if k.has("logo") else ""
+    l_mark = k.mark("primary", mono=on_acc, height=26) if k.has("logo") else ""
+    pane = ('display:flex;flex-direction:column;justify-content:space-between;padding:34px;height:470px')
+    quiet = (f'<div style="background:{paper};box-shadow:inset 0 0 0 1px var(--line);{pane}">'
+             f'<div>{q_mark}</div>'
+             f'<div class="disp" data-role="display" style="font-size:34px;line-height:1.08;color:{prim}">'
+             f'{e(k.brand.get("tagline") or k.brand["name"])}</div>'
+             f'<span class="lab" style="color:{ink}">{e(tr("kit.reg.quiet"))}</span></div>')
+    loud = (f'<div style="background:{acc};{pane}">'
+            f'<div>{l_mark}</div>'
+            f'<div class="disp" data-role="display" style="font-size:40px;line-height:1.05;color:{on_acc}">'
+            f'{e(k.brand.get("tagline") or k.brand["name"])}</div>'
+            f'<span class="lab" style="color:{on_acc}">{e(tr("kit.reg.loud"))}</span></div>')
+    caps = (f'<p class="p" data-role="text" style="margin-top:14px">{e(tr("kit.reg.quiet_p"))}</p>',
+            f'<p class="p" data-role="text" style="margin-top:14px">{e(tr("kit.reg.loud_p"))}</p>')
+    side = ('<div class="side"><ul class="rule-list">'
+            + "".join(f"<li>{e(tr(f'kit.reg.r{i}'))}</li>" for i in range(1, 5)) + "</ul></div>")
+    body = (f'<div class="body g12">{side}<div style="grid-column:5/13;display:grid;'
+            f'grid-template-columns:1fr 1fr;gap:24px;align-content:start">'
+            f'<div>{quiet}{caps[0]}</div><div>{loud}{caps[1]}</div></div></div>')
+    return {"name": "registers", "section": tr("kit.sec.registers"),
+            "subs": [tr("kit.sec.registers"), tr("kit.sec.loud")],
+            "content": head(tr("kit.head.registers"), e(line)) + body}
+
+
 # --- full kit extras
 
 def page_grid(k):
@@ -872,6 +902,8 @@ def plan(k, full=False):
     pages = [("cover", page_cover), ("idea", page_idea)]
     pages += [p for p in comp_pages if p[0] != "more"]
     pages += [("apps", page_applications)]
+    if k.ident.get("registers"):  # opt-in: a brand that declares a loud register gets the page
+        pages += [("voice", page_registers)]
     if full:
         pages += [("more", page_grid)]
         pages += [p for p in comp_pages if p[0] == "more"]

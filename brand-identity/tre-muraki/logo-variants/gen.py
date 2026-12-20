@@ -34,26 +34,48 @@ KI_SMALL = [rect(42, 16, 16, 68),
             poly([(58, 38), (58, 52), (74, 78), (86, 70)])]
 
 # --- 村 mura = 木偏 (left) + 寸 (right) -------------------------------------
-# 木偏: the right diagonal shortens to a flick, because 寸 takes that space.
-# 寸: a top bar, a vertical hooking LEFT at the foot, and a dot left of the vertical.
-MURA = [rect(27, 18, 9, 66),                              # kihen stem
-        rect(12, 34, 32, 9),                              # kihen bar
-        poly([(27, 42), (27, 51), (16, 72), (8, 67)]),    # kihen left diagonal
-        poly([(36, 41), (36, 48), (44, 55), (49, 49)]),   # kihen right flick
-        rect(52, 32, 38, 9),                              # 寸 top bar
-        poly([(70, 32), (79, 32), (79, 70),
-              (60, 70), (60, 61), (70, 61)]),             # 寸 vertical + left hook
-        poly([(55, 47), (64, 50), (61, 58), (52, 55)])]   # 寸 dot
+# Drawn over IPAGothic's 村, measured rather than guessed. The four things an
+# earlier version got wrong, each of which stopped it reading as the character:
+#   - 寸's vertical must reach the same depth as the kihen's stem. Stopped short,
+#     the right half reads as a small sign parked beside a tall tree.
+#   - the hook at its foot is a short leftward tick, not an arm. At arm length
+#     the component reads as ⊐.
+#   - the dot is a steep short diagonal tucked under the bar, left of the
+#     vertical, not a flat slab floating at mid-height.
+#   - both of the kihen's diagonals spring from the bar-and-stem junction; the
+#     left one sweeps to the bottom-left corner rather than stopping halfway.
+
+
+def bar(x1, y1, x2, y2, w=9):
+    """A straight stroke of width w from (x1,y1) to (x2,y2), squared at both ends."""
+    dx, dy = x2 - x1, y2 - y1
+    n = (dx * dx + dy * dy) ** 0.5
+    ox, oy = dy / n * w / 2, -dx / n * w / 2
+    return poly([(x1 - ox, y1 - oy), (x1 + ox, y1 + oy),
+                 (x2 + ox, y2 + oy), (x2 - ox, y2 - oy)])
+
+
+MURA = [rect(22, 14, 9, 74),                              # kihen stem, full height
+        rect(8, 28, 35, 8),                               # kihen bar
+        bar(24, 34, 11, 82),                              # kihen left-falling sweep
+        bar(29, 34, 44, 54),                              # kihen right flick
+        rect(49, 28, 43, 8),                              # 寸 bar
+        poly([(70, 28), (79, 28), (79, 88),
+              (58, 88), (58, 79), (70, 79)]),             # 寸 vertical, ticked left at the foot
+        bar(52, 43, 58, 57)]                              # 寸 dot
 
 # --- 村 simplified for small sizes: fatter strokes, the 寸 dot absorbed ------
 # The kihen's right flick stays. Without it 木偏 becomes 才, a different radical,
-# and the mark stops being 村 at all.
-MURA_SMALL = [rect(24, 16, 13, 68),
-              rect(8, 32, 36, 13),
-              poly([(24, 44), (24, 57), (14, 76), (3, 69)]),
-              poly([(37, 42), (37, 54), (47, 62), (51, 51)]),
-              rect(50, 30, 42, 13),
-              poly([(68, 30), (81, 30), (81, 74), (58, 74), (58, 61), (68, 61)])]
+# and the mark stops being 村 at all. The 寸 dot is the one stroke that can go:
+# it is the shortest, and it is the only one whose absence does not change
+# which character this is.
+MURA_SMALL = [rect(20, 12, 12, 78),                       # kihen stem
+              rect(4, 28, 36, 11),                        # kihen bar
+              bar(23, 34, 10, 84, 12),                    # kihen left-falling sweep
+              bar(28, 34, 44, 56, 12),                    # kihen right flick
+              rect(50, 28, 44, 11),                       # 寸 bar
+              poly([(68, 28), (80, 28), (80, 90),
+                    (54, 90), (54, 79), (68, 79)])]       # 寸 vertical and foot
 
 
 def mask_mark(strokes, w=100, h=100, cham=14, colour="#3e5a4b", mid="m"):

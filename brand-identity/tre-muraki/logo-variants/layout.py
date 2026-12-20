@@ -79,6 +79,14 @@ h2{{font:400 13px/1 SG,sans-serif;letter-spacing:.14em;text-transform:uppercase;
 .r span{{display:block;margin-top:7px;font-size:10px}}
 .ok{{color:#4f5853}} .no{{color:#b4312b}}
 .floor{{margin-top:12px;font-size:12px;color:#4f5853}} .floor b{{color:#151e19}}
+.ref{{display:grid;grid-template-columns:150px 150px 150px 1fr;gap:26px;align-items:start;
+  background:#fff;border:1px solid #cec4b2;padding:24px 26px}}
+.rp img,.rp svg{{display:block;width:100%;height:auto;border:1px solid #e2dbce}}
+.rp svg{{border:0}}
+.rc{{margin-top:9px;font-size:11.5px;color:#8a918c;letter-spacing:.04em}}
+.rn p{{margin:0 0 10px;color:#4f5853;font-size:13px}}
+.rn ul{{margin:0 0 12px;padding-left:17px;color:#4f5853;font-size:13px}}
+.rn li{{margin-bottom:5px}} .rn b{{color:#151e19;font-weight:600}}
 .locks{{display:flex;flex-direction:column;gap:26px}}
 .lk{{background:#fff;border:1px solid #cec4b2;padding:26px 30px;display:flex;align-items:center;gap:26px}}
 .lkm{{width:62px;flex:none}} .lkm svg{{display:block;width:100%;height:auto}}
@@ -100,7 +108,25 @@ a mark stops reading was read off the renders, not assumed.</p>
 <h2>The marks</h2>
 <div class="grid">{cards}</div>
 
-<h2>In a lockup</h2>
+<h2>Drawn over the character</h2>
+<div class="ref">
+ <div class="rp"><img src="ref-mura.png"><div class="rc">村 · IPAGothic</div></div>
+ <div class="rp">{SVG['b-mura']}<div class="rc">B · the full cut</div></div>
+ <div class="rp">{SVG['c-mura-small']}<div class="rc">C · the small cut</div></div>
+ <div class="rn"><p>The first 村 was drawn from memory and did not read as the character. Set
+ against the font, four things were wrong, and each one on its own was enough to break it:</p>
+ <ul><li><b>寸's vertical stopped halfway down.</b> It has to reach the same depth as the
+   kihen's stem, or the right half reads as a small sign parked beside a tall tree.</li>
+ <li><b>The hook at its foot was an arm, not a tick.</b> At arm length the component reads as a bracket.</li>
+ <li><b>The dot was a flat slab at mid-height.</b> It is a steep short stroke tucked under the
+   bar, left of the vertical, and it must not echo the kihen's flick beside it.</li>
+ <li><b>Both of the kihen's diagonals were stubs.</b> They spring from the bar-and-stem
+   junction, and the left one sweeps to the bottom-left corner.</li></ul>
+ <p class="cost">The seal squares off what the brush tapers, so the weight is even and the
+ hook turns a corner instead of rising. The skeleton underneath is the font's.</p></div>
+</div>
+
+<h2 class="lockhead">In a lockup</h2>
 <div class="locks">{lock}</div>
 
 <h2>Three ways to run it</h2>

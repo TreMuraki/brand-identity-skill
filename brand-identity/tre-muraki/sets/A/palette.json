@@ -1,7 +1,7 @@
 {
   "schema": "brand-identity/palette@1",
-  "name": "Celadon and Seal",
-  "direction": "A glazed celadon green on a warm stone ground, with the seal red kept for the stamp and small marks of emphasis.",
+  "name": "Celadon and Murasaki",
+  "direction": "A glazed celadon green on a warm stone ground, with a deep murasaki violet for the stamp, the loud surface and small marks of emphasis.",
   "brand": [
     {
       "id": "brand-1",
@@ -18,12 +18,12 @@
     },
     {
       "id": "brand-3",
-      "hex": "#c8362a",
+      "hex": "#4e3049",
       "print": {
         "lab_d50": [
-          46.5,
-          57.5,
-          42.9
+          24.4,
+          17.4,
+          -9.7
         ],
         "cmyk": null,
         "pantone_ref": null
@@ -77,35 +77,35 @@
       }
     },
     "accent": {
-      "anchor": "600",
+      "anchor": "900",
       "steps": {
-        "50": "#fff5f3",
-        "100": "#ffe8e4",
-        "200": "#fed0c8",
-        "300": "#feab9e",
-        "400": "#f18071",
-        "500": "#e95e4e",
-        "600": "#c8362a",
-        "700": "#ab251c",
-        "800": "#8f1e16",
-        "900": "#791b14",
-        "950": "#461712"
+        "50": "#fbf5fa",
+        "100": "#f3ebf2",
+        "200": "#e5d9e2",
+        "300": "#d5bcd0",
+        "400": "#c298ba",
+        "500": "#ad85a5",
+        "600": "#8e6787",
+        "700": "#75506e",
+        "800": "#603d5a",
+        "900": "#4e3049",
+        "950": "#30242e"
       }
     },
     "success": {
-      "hue": 139.0,
+      "hue": 171.0,
       "steps": {
-        "50": "#effcec",
-        "100": "#e0f7da",
-        "200": "#b6f2a7",
-        "300": "#8ae272",
-        "400": "#6cc652",
-        "500": "#5cb242",
-        "600": "#44932b",
-        "700": "#357a1e",
-        "800": "#2a6416",
-        "900": "#235412",
-        "950": "#15300d"
+        "50": "#ecfcf6",
+        "100": "#d6f8eb",
+        "200": "#98f4d6",
+        "300": "#66e2be",
+        "400": "#3fc6a2",
+        "500": "#2bb290",
+        "600": "#0d9375",
+        "700": "#087960",
+        "800": "#06644f",
+        "900": "#045341",
+        "950": "#073025"
       }
     },
     "warning": {
@@ -125,19 +125,19 @@
       }
     },
     "danger": {
-      "hue": 12.0,
+      "hue": 27.0,
       "steps": {
-        "50": "#fff5f5",
-        "100": "#ffe9ea",
-        "200": "#fed2d6",
-        "300": "#feb0b8",
-        "400": "#fe7f93",
-        "500": "#f85b7a",
-        "600": "#dc305d",
-        "700": "#b1304e",
-        "800": "#922840",
-        "900": "#7a2135",
-        "950": "#47151e"
+        "50": "#fff5f3",
+        "100": "#ffe9e6",
+        "200": "#fed3cd",
+        "300": "#feb2a8",
+        "400": "#fe8477",
+        "500": "#f86156",
+        "600": "#e0312e",
+        "700": "#b4312b",
+        "800": "#922c27",
+        "900": "#7a2520",
+        "950": "#471713"
       }
     },
     "info": {
@@ -167,13 +167,13 @@
       "textMuted": "#4f5853",
       "primary": "#3e5a4b",
       "onPrimary": "#ffffff",
-      "accent": "#c8362a",
+      "accent": "#4e3049",
       "onAccent": "#ffffff",
       "link": "#4d6e5c",
       "focus": "#3e5a4b",
-      "success": "#2a6416",
+      "success": "#06644f",
       "warning": "#8f5a06",
-      "danger": "#b1304e",
+      "danger": "#b4312b",
       "info": "#196aaf"
     },
     "dark": {
@@ -185,13 +185,13 @@
       "textMuted": "#d1d5d3",
       "primary": "#7fa28f",
       "onPrimary": "#0a110d",
-      "accent": "#f18071",
+      "accent": "#c298ba",
       "onAccent": "#0a110d",
       "link": "#7fa28f",
       "focus": "#7fa28f",
-      "success": "#6cc652",
+      "success": "#3fc6a2",
       "warning": "#e59b37",
-      "danger": "#fe7f93",
+      "danger": "#fe8477",
       "info": "#66b2fd"
     }
   },
@@ -215,18 +215,18 @@
     ],
     "counts": {
       "gate": 0,
-      "warn": 1,
-      "info": 6
+      "warn": 2,
+      "info": 5
     },
     "metrics": {
       "dark_surface_white_ratio": 17.58,
       "lightness_range": [
-        35.7,
+        24.4,
         75.7
       ],
       "brand_hues": 2,
-      "hue_entropy": 5.28,
-      "ou_luo_primary_accent": -0.85,
+      "hue_entropy": 5.29,
+      "ou_luo_primary_accent": -0.61,
       "neutral_chroma": [
         0.0025,
         0.0166
@@ -277,13 +277,13 @@
         "fg": "onAccent",
         "bg": "accent",
         "fg_hex": "#ffffff",
-        "bg_hex": "#c8362a",
-        "ratio": 5.23,
+        "bg_hex": "#4e3049",
+        "ratio": 11.39,
         "target": 4.5,
         "kind": "text",
         "severity": "gate",
         "pass": true,
-        "delta_l": 54.2
+        "delta_l": 75.6
       },
       {
         "mode": "light",
@@ -328,14 +328,14 @@
         "mode": "light",
         "fg": "success",
         "bg": "background",
-        "fg_hex": "#2a6416",
+        "fg_hex": "#06644f",
         "bg_hex": "#ece5d8",
-        "ratio": 5.72,
+        "ratio": 5.7,
         "target": 3.0,
         "kind": "ui",
         "severity": "gate",
         "pass": true,
-        "delta_l": 53.9
+        "delta_l": 53.8
       },
       {
         "mode": "light",
@@ -354,14 +354,14 @@
         "mode": "light",
         "fg": "danger",
         "bg": "background",
-        "fg_hex": "#b1304e",
+        "fg_hex": "#b4312b",
         "bg_hex": "#ece5d8",
-        "ratio": 4.93,
+        "ratio": 4.91,
         "target": 3.0,
         "kind": "ui",
         "severity": "gate",
         "pass": true,
-        "delta_l": 49.9
+        "delta_l": 49.8
       },
       {
         "mode": "light",
@@ -380,14 +380,14 @@
         "mode": "light",
         "fg": "success",
         "bg": "background",
-        "fg_hex": "#2a6416",
+        "fg_hex": "#06644f",
         "bg_hex": "#ece5d8",
-        "ratio": 5.72,
+        "ratio": 5.7,
         "target": 4.5,
         "kind": "text",
         "severity": "warn",
         "pass": true,
-        "delta_l": 53.9
+        "delta_l": 53.8
       },
       {
         "mode": "light",
@@ -406,14 +406,14 @@
         "mode": "light",
         "fg": "danger",
         "bg": "background",
-        "fg_hex": "#b1304e",
+        "fg_hex": "#b4312b",
         "bg_hex": "#ece5d8",
-        "ratio": 4.93,
+        "ratio": 4.91,
         "target": 4.5,
         "kind": "text",
         "severity": "warn",
         "pass": true,
-        "delta_l": 49.9
+        "delta_l": 49.8
       },
       {
         "mode": "light",
@@ -445,14 +445,14 @@
         "mode": "light",
         "fg": "accent",
         "bg": "background",
-        "fg_hex": "#c8362a",
+        "fg_hex": "#4e3049",
         "bg_hex": "#ece5d8",
-        "ratio": 4.17,
+        "ratio": 9.1,
         "target": 3.0,
         "kind": "ui",
         "severity": "warn",
         "pass": true,
-        "delta_l": 45.4
+        "delta_l": 66.8
       },
       {
         "mode": "light",
@@ -524,13 +524,13 @@
         "fg": "onAccent",
         "bg": "accent",
         "fg_hex": "#0a110d",
-        "bg_hex": "#f18071",
-        "ratio": 7.34,
+        "bg_hex": "#c298ba",
+        "ratio": 7.73,
         "target": 4.5,
         "kind": "text",
         "severity": "gate",
         "pass": true,
-        "delta_l": 61.5
+        "delta_l": 63.2
       },
       {
         "mode": "dark",
@@ -575,14 +575,14 @@
         "mode": "dark",
         "fg": "success",
         "bg": "background",
-        "fg_hex": "#6cc652",
+        "fg_hex": "#3fc6a2",
         "bg_hex": "#161a17",
-        "ratio": 8.24,
+        "ratio": 8.21,
         "target": 3.0,
         "kind": "ui",
         "severity": "gate",
         "pass": true,
-        "delta_l": 63.6
+        "delta_l": 63.5
       },
       {
         "mode": "dark",
@@ -601,14 +601,14 @@
         "mode": "dark",
         "fg": "danger",
         "bg": "background",
-        "fg_hex": "#fe7f93",
+        "fg_hex": "#fe8477",
         "bg_hex": "#161a17",
-        "ratio": 7.26,
+        "ratio": 7.35,
         "target": 3.0,
         "kind": "ui",
         "severity": "gate",
         "pass": true,
-        "delta_l": 59.5
+        "delta_l": 59.9
       },
       {
         "mode": "dark",
@@ -627,14 +627,14 @@
         "mode": "dark",
         "fg": "success",
         "bg": "background",
-        "fg_hex": "#6cc652",
+        "fg_hex": "#3fc6a2",
         "bg_hex": "#161a17",
-        "ratio": 8.24,
+        "ratio": 8.21,
         "target": 4.5,
         "kind": "text",
         "severity": "warn",
         "pass": true,
-        "delta_l": 63.6
+        "delta_l": 63.5
       },
       {
         "mode": "dark",
@@ -653,14 +653,14 @@
         "mode": "dark",
         "fg": "danger",
         "bg": "background",
-        "fg_hex": "#fe7f93",
+        "fg_hex": "#fe8477",
         "bg_hex": "#161a17",
-        "ratio": 7.26,
+        "ratio": 7.35,
         "target": 4.5,
         "kind": "text",
         "severity": "warn",
         "pass": true,
-        "delta_l": 59.5
+        "delta_l": 59.9
       },
       {
         "mode": "dark",
@@ -692,14 +692,14 @@
         "mode": "dark",
         "fg": "accent",
         "bg": "background",
-        "fg_hex": "#f18071",
+        "fg_hex": "#c298ba",
         "bg_hex": "#161a17",
-        "ratio": 6.75,
+        "ratio": 7.11,
         "target": 3.0,
         "kind": "ui",
         "severity": "warn",
         "pass": true,
-        "delta_l": 57.3
+        "delta_l": 58.9
       },
       {
         "mode": "dark",
@@ -738,13 +738,13 @@
         "kind": "protan",
         "hex": [
           "#3e5a4b",
-          "#c8362a"
+          "#4e3049"
         ],
         "sim": [
           "#59564a",
-          "#625827"
+          "#30374a"
         ],
-        "delta_e2000": 12.08,
+        "delta_e2000": 20.34,
         "pass": true
       },
       {
@@ -756,13 +756,13 @@
         "kind": "deutan",
         "hex": [
           "#3e5a4b",
-          "#c8362a"
+          "#4e3049"
         ],
         "sim": [
           "#54534c",
-          "#867823"
+          "#373b48"
         ],
-        "delta_e2000": 24.02,
+        "delta_e2000": 14.35,
         "pass": true
       },
       {
@@ -774,13 +774,13 @@
         "kind": "tritan",
         "hex": [
           "#3e5a4b",
-          "#c8362a"
+          "#4e3049"
         ],
         "sim": [
           "#43575f",
-          "#c92f4e"
+          "#4b3436"
         ],
-        "delta_e2000": 37.7,
+        "delta_e2000": 25.2,
         "pass": true
       },
       {
@@ -791,15 +791,15 @@
         ],
         "kind": "protan",
         "hex": [
-          "#2a6416",
-          "#b1304e"
+          "#06644f",
+          "#b4312b"
         ],
         "sim": [
-          "#675b07",
-          "#51504e"
+          "#615c4e",
+          "#584f29"
         ],
-        "delta_e2000": 21.51,
-        "pass": true
+        "delta_e2000": 9.81,
+        "pass": false
       },
       {
         "mode": "light",
@@ -809,14 +809,14 @@
         ],
         "kind": "deutan",
         "hex": [
-          "#2a6416",
-          "#b1304e"
+          "#06644f",
+          "#b4312b"
         ],
         "sim": [
-          "#60561e",
-          "#726b4b"
+          "#565550",
+          "#786c26"
         ],
-        "delta_e2000": 10.07,
+        "delta_e2000": 20.44,
         "pass": true
       },
       {
@@ -827,14 +827,14 @@
         ],
         "kind": "tritan",
         "hex": [
-          "#2a6416",
-          "#b1304e"
+          "#06644f",
+          "#b4312b"
         ],
         "sim": [
-          "#3c5c67",
-          "#b13149"
+          "#225f70",
+          "#b52b47"
         ],
-        "delta_e2000": 40.36,
+        "delta_e2000": 49.46,
         "pass": true
       },
       {
@@ -900,14 +900,14 @@
         "kind": "protan",
         "hex": [
           "#7fa28f",
-          "#f18071"
+          "#c298ba"
         ],
         "sim": [
           "#a19d8e",
-          "#9b926f"
+          "#98a1bb"
         ],
-        "delta_e2000": 7.88,
-        "pass": false
+        "delta_e2000": 19.44,
+        "pass": true
       },
       {
         "mode": "dark",
@@ -918,13 +918,13 @@
         "kind": "deutan",
         "hex": [
           "#7fa28f",
-          "#f18071"
+          "#c298ba"
         ],
         "sim": [
           "#9b9890",
-          "#b7aa6f"
+          "#a1a7b9"
         ],
-        "delta_e2000": 16.12,
+        "delta_e2000": 13.7,
         "pass": true
       },
       {
@@ -936,13 +936,13 @@
         "kind": "tritan",
         "hex": [
           "#7fa28f",
-          "#f18071"
+          "#c298ba"
         ],
         "sim": [
           "#849ea9",
-          "#f37c8b"
+          "#be9da0"
         ],
-        "delta_e2000": 36.08,
+        "delta_e2000": 27.45,
         "pass": true
       },
       {
@@ -953,14 +953,14 @@
         ],
         "kind": "protan",
         "hex": [
-          "#6cc652",
-          "#fe7f93"
+          "#3fc6a2",
+          "#fe8477"
         ],
         "sim": [
-          "#cbb646",
-          "#989793"
+          "#c0b9a0",
+          "#a19875"
         ],
-        "delta_e2000": 25.35,
+        "delta_e2000": 10.27,
         "pass": true
       },
       {
@@ -971,14 +971,14 @@
         ],
         "kind": "deutan",
         "hex": [
-          "#6cc652",
-          "#fe7f93"
+          "#3fc6a2",
+          "#fe8477"
         ],
         "sim": [
-          "#bfae5b",
-          "#b8b090"
+          "#aeaca4",
+          "#bfb175"
         ],
-        "delta_e2000": 11.29,
+        "delta_e2000": 15.52,
         "pass": true
       },
       {
@@ -989,14 +989,14 @@
         ],
         "kind": "tritan",
         "hex": [
-          "#6cc652",
-          "#fe7f93"
+          "#3fc6a2",
+          "#fe8477"
         ],
         "sim": [
-          "#86b8cc",
-          "#fe7f90"
+          "#5cbddb",
+          "#ff8091"
         ],
-        "delta_e2000": 45.42,
+        "delta_e2000": 56.76,
         "pass": true
       },
       {
@@ -1058,20 +1058,37 @@
     "extended": null,
     "findings": [
       {
-        "id": "cvd.dark.protan.primary-accent",
+        "id": "distinct.light.success-primary",
         "severity": "warn",
         "roles": [
-          "dark.primary",
-          "dark.accent"
+          "light.success",
+          "light.primary"
         ],
-        "measured": 7.88,
+        "measured": 9.16,
         "threshold": 10.0,
-        "message": "dark: primary and accent collapse to CIEDE2000 7.9 for protanopia (#a19d8e vs #9b926f)",
+        "message": "light: success #06644f and primary #3e5a4b are only CIEDE2000 9.2 apart; users may read one as the other",
         "suggested_fix": {
-          "change": "modes.dark.accent",
-          "from": "#f18071",
-          "to": "#e57567",
-          "how": "never carry meaning by colour alone (icon/label); or darken by OKLCH L -0.04, same hue"
+          "change": "modes.light.success",
+          "from": "#06644f",
+          "to": "#176d57",
+          "how": "lighten by OKLCH L +0.03, same hue"
+        }
+      },
+      {
+        "id": "cvd.light.protan.success-danger",
+        "severity": "warn",
+        "roles": [
+          "light.success",
+          "light.danger"
+        ],
+        "measured": 9.81,
+        "threshold": 10.0,
+        "message": "light: success and danger collapse to CIEDE2000 9.8 for protanopia (#615c4e vs #584f29)",
+        "suggested_fix": {
+          "change": "modes.light.danger",
+          "from": "#b4312b",
+          "to": "#b22f2a",
+          "how": "never carry meaning by colour alone (icon/label); or darken by OKLCH L -0.01, same hue"
         }
       },
       {
@@ -1129,34 +1146,15 @@
         }
       },
       {
-        "id": "structure.lightness-range",
-        "severity": "info",
-        "roles": [
-          "brand",
-          "light.primary",
-          "light.accent"
-        ],
-        "measured": [
-          35.7,
-          75.7
-        ],
-        "threshold": [
-          30,
-          85
-        ],
-        "message": "no brand/action colour is very light (L* >= 85) and none is very dark (L* <= 30); the neutrals carry the extremes, which is fine for most identities",
-        "suggested_fix": null
-      },
-      {
         "id": "structure.greyscale.brand-1-brand-3",
         "severity": "info",
         "roles": [
           "brand-1",
           "brand-3"
         ],
-        "measured": 10.1,
+        "measured": 11.3,
         "threshold": 15.0,
-        "message": "#3e5a4b and #c8362a differ by only Delta L* 10.1; side by side in a logo they merge in greyscale/one-colour print",
+        "message": "#3e5a4b and #4e3049 differ by only Delta L* 11.3; side by side in a logo they merge in greyscale/one-colour print",
         "suggested_fix": null
       },
       {
@@ -1166,9 +1164,9 @@
           "light.primary",
           "light.accent"
         ],
-        "measured": -0.85,
+        "measured": -0.61,
         "threshold": -0.3,
-        "message": "Ou-Luo two-colour model scores #3e5a4b + #c8362a at -0.85 (negative = less harmonious on a grey CRT test, no context): model signal only; the pairing table in references/pairing.md takes precedence",
+        "message": "Ou-Luo two-colour model scores #3e5a4b + #4e3049 at -0.61 (negative = less harmonious on a grey CRT test, no context): model signal only; the pairing table in references/pairing.md takes precedence",
         "suggested_fix": null
       }
     ],
@@ -1178,7 +1176,7 @@
     "generator": "brand-identity/palette_build.py",
     "seed": "#3e5a4b",
     "accent": {
-      "hex": "#c8362a",
+      "hex": "#4e3049",
       "how": "given",
       "strategy": null
     },
@@ -1203,9 +1201,9 @@
         "mode": "dark",
         "role": "accent",
         "scale": "accent",
-        "from_step": "600",
+        "from_step": "900",
         "to_step": "400",
-        "reason": "step 600 is below 4.5:1 on the dark background (lightened derivative)"
+        "reason": "step 900 is below 4.5:1 on the dark background (lightened derivative)"
       },
       {
         "mode": "dark",
@@ -1220,18 +1218,11 @@
     "findings": [],
     "semantic_shifts": [
       {
-        "scale": "danger",
-        "hue_from": 27.0,
-        "hue_to": 12.0,
-        "min_delta_e2000": 10.65,
-        "reason": "role colour too close to a brand role (CIEDE2000 < 10)"
-      },
-      {
         "scale": "success",
         "hue_from": 170.0,
-        "hue_to": 139.0,
-        "min_delta_e2000": 10.07,
-        "reason": "role colour too close to a brand role (CIEDE2000 < 10); success and danger collapse under colour-vision-deficiency simulation (< 10)"
+        "hue_to": 171.0,
+        "min_delta_e2000": 9.16,
+        "reason": "role colour too close to a brand role (CIEDE2000 < 10); success and danger collapse under colour-vision-deficiency simulation (< 10); no hue in the family fully clears it"
       }
     ]
   }

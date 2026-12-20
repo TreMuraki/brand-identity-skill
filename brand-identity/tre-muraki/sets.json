@@ -91,7 +91,7 @@
         },
         "palette_build": {
           "strategy": "complement",
-          "accent": "#c8362a",
+          "accent": "#4e3049",
           "light_bg": "#ece5d8",
           "dark_bg": "#161a17",
           "neutral_tint": "primary",
@@ -116,15 +116,15 @@
             "evidence": "measured"
           },
           {
-            "claim": "Celadon and the seal red measure 45.0 apart, so the pairing separates cleanly despite being a green and a red.",
+            "claim": "Celadon #3e5a4b and murasaki #4e3049 measure dE2000 31.8 apart, and stay apart under all three forms of colour blindness: 20.3 protan, 14.3 deutan, 25.2 tritan. The build reports no primary-accent collapse in either mode.",
             "evidence": "measured"
           },
           {
-            "claim": "Deepening the celadon from #4f6b5c widened its lightness gap to the seal red from 5.3 to 11.4 and raised its ground contrast to 6.06:1, but it did not clear the protanopia collapse, which measurement puts at 7.9 and which is inherent to a green and red pairing.",
+            "claim": "Deepening the celadon from #4f6b5c to #3e5a4b raised its contrast on the stone ground from 4.67:1 to 6.06:1. That change was made while the accent was still a red, to widen a lightness gap; it is kept because the ground contrast is worth having on its own.",
             "evidence": "measured"
           },
           {
-            "claim": "Celadon reads 6.06:1 and seal red 4.17:1 on the stone ground; the red is therefore for fills and display sizes, not body text.",
+            "claim": "Celadon reads 6.06:1 and murasaki 9.10:1 on the stone ground, so both clear 4.5:1 and either can set body text.",
             "evidence": "measured"
           },
           {
@@ -144,12 +144,12 @@
             "evidence": "judgement"
           },
           {
-            "claim": "At low chroma the celadon reads as a tinted neutral rather than a colour, which is what keeps a green and a red from reading as a holiday pairing.",
+            "claim": "An earlier draft argued that the celadon's low chroma would stop a green and a red reading as a holiday pairing. That judgement was wrong: shown the built system, the owner's first reaction was that the two colours sat badly together. The accent moved to murasaki for that reason, and the measurements followed.",
             "evidence": "judgement"
           },
           {
-            "claim": "Because celadon and seal red converge under protanopia, the two are never the only thing telling two states apart; a label, an icon or a lightness step carries the difference as well.",
-            "evidence": "practice"
+            "claim": "Sixteen accents were measured against the celadon before this one. Deep plum collapses to dE 2.6 under deuteranopia, indigo to 1.07 under tritanopia in dark mode, saffron reads 2.36:1 on stone and vermilion sits 10 from Casa Momo's accent. Murasaki was the strongest of three violets that cleared every test.",
+            "evidence": "measured"
           },
           {
             "claim": "A 16Personalities retest three years apart returns the same type (ENFP-T), so the traits the identity leans on are not a single sitting: Prospecting is 78 both times and Intuitive 76 then, 74 now.",
@@ -164,12 +164,20 @@
             "evidence": "judgement"
           },
           {
-            "claim": "The brand gets exactly one loud surface, the seal red ground, rather than a louder system throughout. White on the seal red measures 5.2:1, so the loud register carries body text without a contrast exception, and confining it to one surface leaves the celadon's measured ground contrast untouched.",
+            "claim": "The brand gets exactly one loud surface, the murasaki ground, rather than a louder system throughout. White on murasaki measures 11.39:1, so the loud register carries body text with room to spare, and confining it to one surface leaves the celadon's ground contrast untouched.",
             "evidence": "measured"
           },
           {
             "claim": "Turbulent fell from 76 to 63 over the same three years, the direction longitudinal personality research predicts. An earlier draft argued for tight rules from the 76; that argument is withdrawn. The rules stay tight because a one-person studio has no second reviewer, not because the owner is anxious.",
             "evidence": "limited"
+          },
+          {
+            "claim": "Murasaki replaces cinnabar as the stamp colour. The cinnabar reading is lost, but murasaki ranked highest in the Heian court colour system and sits with celadon glaze in Japanese material practice, which cinnabar and celadon do not.",
+            "evidence": "judgement"
+          },
+          {
+            "claim": "Two warnings remain and both concern the generated UI semantics, not the brand pair: the derived success green sits 9.2 from the celadon, and success and danger collapse to 9.8 under protanopia. A green brand colour crowds a conventional green success state, and palette_build exposes no override for the semantic roles. Status is therefore never signalled by colour alone; an icon and a label carry it.",
+            "evidence": "practice"
           }
         ],
         "registers": {
@@ -179,8 +187,8 @@
       },
       "palette": {
         "schema": "brand-identity/palette@1",
-        "name": "Celadon and Seal",
-        "direction": "A glazed celadon green on a warm stone ground, with the seal red kept for the stamp and small marks of emphasis.",
+        "name": "Celadon and Murasaki",
+        "direction": "A glazed celadon green on a warm stone ground, with a deep murasaki violet for the stamp, the loud surface and small marks of emphasis.",
         "brand": [
           {
             "id": "brand-1",
@@ -192,7 +200,7 @@
           },
           {
             "id": "brand-3",
-            "hex": "#c8362a"
+            "hex": "#4e3049"
           }
         ]
       },

@@ -1,6 +1,6 @@
 {
  "schema": "brand-identity/kit-manifest@1",
- "inputs_sha256": "baab571619a72ef7a9a8721d0c1d20620abaad9d8b2c5b6a0474851ab91ec374",
+ "inputs_sha256": "ad0fdf0f3215281986fcacdee6c5178aada33de44575f5c19e42a91c85f49402",
  "full": false,
  "files": [
   "fonts.md",
@@ -122,7 +122,7 @@
  },
  "targets": {
   "pages": {
-   "inputs_sha256": "baab571619a72ef7a9a8721d0c1d20620abaad9d8b2c5b6a0474851ab91ec374",
+   "inputs_sha256": "ad0fdf0f3215281986fcacdee6c5178aada33de44575f5c19e42a91c85f49402",
    "files": [
     "pages/01-cover.png",
     "pages/02-idea.png",
@@ -182,7 +182,7 @@
    "i18n_missing": []
   },
   "fonts": {
-   "inputs_sha256": "baab571619a72ef7a9a8721d0c1d20620abaad9d8b2c5b6a0474851ab91ec374",
+   "inputs_sha256": "ad0fdf0f3215281986fcacdee6c5178aada33de44575f5c19e42a91c85f49402",
    "files": [
     "fonts.md"
    ],
@@ -193,7 +193,7 @@
    "i18n_missing": []
   },
   "tokens": {
-   "inputs_sha256": "baab571619a72ef7a9a8721d0c1d20620abaad9d8b2c5b6a0474851ab91ec374",
+   "inputs_sha256": "ad0fdf0f3215281986fcacdee6c5178aada33de44575f5c19e42a91c85f49402",
    "files": [
     "tokens/fonts.css",
     "tokens/palette.gpl",
@@ -218,7 +218,7 @@
    "i18n_missing": []
   },
   "logo": {
-   "inputs_sha256": "baab571619a72ef7a9a8721d0c1d20620abaad9d8b2c5b6a0474851ab91ec374",
+   "inputs_sha256": "ad0fdf0f3215281986fcacdee6c5178aada33de44575f5c19e42a91c85f49402",
    "files": [
     "logo/app-icon-512.png",
     "logo/app-icon-512.svg",
